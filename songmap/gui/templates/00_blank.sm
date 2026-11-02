@@ -1,0 +1,7 @@
+# template: Blank
+# about: The smallest song that plays: a header, one chord and one section. Start here and write the rest.
+song "Untitled" 100 4/4 C fps=30 seed=1 tail=3
+chords C
+
+# name  bars | parts and settings
+start      4 | keys:hold dyn=mp

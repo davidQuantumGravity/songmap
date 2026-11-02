@@ -1,0 +1,10 @@
+# template: Sketch
+# about: Four chords, an intro and a verse with keys, bass, drums and a short melody: enough to hear an idea and grow it.
+song "Untitled" 100 4/4 C fps=30 seed=1 tail=3
+chords C Am F G
+
+tune = {deg: "=mf 4/4^ 2 0 2 | 4/2^ 5/2 | 4/4^ 2 0/2 | 1/1", oct: 1}
+
+# name  bars | parts and settings
+intro      4 | keys:hold dyn=p<mp
+verse      8 | keys:comp bass:sub drums:half lead:tune dyn=mp<mf

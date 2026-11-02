@@ -502,3 +502,28 @@ button.small { font-size: 11px; padding: 0 6px; }
 .formula-field { display: grid; grid-template-columns: 1fr; gap: 2px; margin: 6px 0; font-size: 11px; color: var(--muted); }
 .formula-field input { font-family: var(--mono); font-size: 12px; color: var(--ink); }
 .formula-field button { justify-self: end; }
+
+/* New song / Save as dialog (NewSong.tsx) */
+.modal-back { position: fixed; inset: 0; z-index: 50; background: rgba(20, 14, 4, .35); display: grid; place-items: center; padding: 16px; }
+.modal { background: var(--panel); border: 1px solid var(--line2); border-radius: 12px; box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+  width: min(860px, 100%); max-height: calc(100vh - 32px); display: flex; flex-direction: column; }
+.modal-head, .modal-foot { display: flex; align-items: center; gap: 8px; padding: 10px 14px; }
+.modal-head { border-bottom: 1px solid var(--line); }
+.modal-head h3 { margin: 0; font-size: 15px; font-weight: 600; flex: 1; }
+.modal-foot { border-top: 1px solid var(--line); }
+.modal-body { padding: 12px 14px; overflow: auto; display: flex; flex-direction: column; gap: 10px; }
+.modal-body .label { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tpl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.tpl { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 9px 11px; border-radius: 9px; background: var(--panel2); }
+.tpl .muted { font-size: 12px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tpl.sel { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.tpl.sel .muted { -webkit-line-clamp: unset; }
+.tpl-facts { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.ns-fields { display: flex; flex-wrap: wrap; gap: 8px; }
+.ns-fields label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: var(--muted); min-width: 90px; flex: 1; }
+.ns-fields label.grow { flex: 2; min-width: 180px; }
+.ns-fields input, .ns-fields select { font-size: 13px; color: var(--ink); background: var(--panel); border: 1px solid var(--line2); border-radius: 6px; padding: 5px 7px; outline: none; }
+.ns-path code { font-family: var(--mono); font-size: 12px; background: var(--band2); padding: 2px 6px; border-radius: 5px; }
+.ns-path .bad, .ns-note.bad { color: var(--bad); }
+.ns-note { font-size: 12px; color: var(--muted); background: var(--panel2); border-left: 3px solid var(--accent); padding: 6px 9px; border-radius: 0 6px 6px 0; }
+.welcome button.primary { margin-top: 8px; }

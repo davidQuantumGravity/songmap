@@ -200,6 +200,7 @@ everywhere (rack, mixer strip, piano-roll lane, code line).
 
 | Screen | What it does | Writes back to |
 |---|---|---|
+| **New song / Save as** | start from a template (`songmap/gui/templates/*.sm`: blank, sketch, pop song, beat, golden harmony, instrument playground and three worked examples) or a copy of the open song; set title, tempo, meter, key, folder and file name. A new key moves the chords by scale degree | a new file under `songs/` |
 | **Code** | the `.sm`/YAML source with syntax colouring, live `check` diagnostics (line + suggestion), `fmt` | the file |
 | **Arrangement** | sections as blocks (drag to resize/reorder), part lanes, events and cues on a frame/bar ruler | section lines, events, cues |
 | **Piano roll** | notes of one part (or all, coloured); 12- or 36-row grid; draw, move, resize, velocity lane; bake/un-bake | clips (`notes:`) |
@@ -217,6 +218,8 @@ everywhere (rack, mixer strip, piano-roll lane, code line).
 | Method | Path | Purpose |
 |---|---|---|
 | GET | `/api/files` | songs, presets, patches, views in the repo |
+| GET | `/api/templates` | new-song templates: id, title, about, tempo, meter, key, text |
+| POST | `/api/new` | create a song from `template` or `text` (a copy), overriding `title`, `tempo`, `meter`, `key`; 409 if the file exists |
 | GET/PUT | `/api/project?path=` | load a song: source text, tree (JSON), arrangement summary, diagnostics; save text |
 | POST | `/api/check` | source text → diagnostics + summary (fast, no audio) |
 | POST | `/api/op` | apply an operation to the tree → new source text + tree |

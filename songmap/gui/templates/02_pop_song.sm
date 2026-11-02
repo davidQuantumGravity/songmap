@@ -1,0 +1,25 @@
+# template: Pop song
+# about: A full form, about 2:10 at 120 BPM: intro, verse, pre-chorus, chorus, a second verse and chorus, a bridge, a last chorus and an outro. The chorus lifts with the drums, the bass and a higher melody.
+song "Untitled" 120 4/4 G fps=30 seed=3 tail=3
+inst lead=clean/lead pad=pad/warm
+chords G D Em C
+
+# The verse melody asks, the chorus answers higher. deg 0 is the tonic; strong beats land on chord tones.
+verse_tune = {deg: "=mp 4/8 4 2 4 5/4^ 4/8 2 | 4/2 r/4 1/8 3 | 4/8 4 2 0 2/4^ 0/8 -1 | 0/2. r/4"}
+chorus_tune = {deg: "=f 7/4^ 6/8 5 4/4 5 | 8/4.^ 9/8 8/2 | 6/4^ 5/8 4 5/4 4/8 2 | 2/1"}
+pre_tune = {deg: "=mf 2/4 4 5 6 | 7/2 6/4 5"}
+halo = hold(oct=1)                    # the pad an octave above the keys, so they don't mask each other
+
+# name   bars | parts and settings                                                              | events
+intro       4 | pad:halo keys:hold dyn=p<mp
+verse       8 | keys:comp bass:roots(oct=1) drums:pocket lead:verse_tune dyn=mp<mf
+pre         4 | keys:pulse bass:eighths(oct=1) drums:half+fill lead:pre_tune prog="Am:1 C:1 D:2" dyn=mp<f | !riser:1
+chorus      8 | keys:comp bass:pocket(oct=1) drums:full+hats16 lead:chorus_tune prog="C:1 G:1 D:1 Em:1" dyn=f>mf<f | !impact
+verse_2     8 | like=verse drums:half+ghosts dyn=mp<mf
+pre_2       4 | like=pre                                                                           | !riser:1
+chorus_2    8 | like=chorus                                                                        | !impact
+bridge      8 | pad:halo keys:hold bass:sub(oct=1) lead:{deg: "=mp 2/1 | 0/2 2/2 | 0/1 | -1/1"} prog="Em:2 C:2 Am:2 D:2" dyn=mp>p<mp
+chorus_3    8 | like=chorus dyn=f<ff                                                              | !impact
+outro       4 | pad:halo keys:hold prog="C:2 G:2" dyn=mp>pp
+
+mix lead 4 hall=.25 | pad -6 hall=.3

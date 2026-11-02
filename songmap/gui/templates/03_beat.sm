@@ -1,0 +1,13 @@
+# template: Beat
+# about: Drums and bass only, written as step strings (X accent, x hit, - soft, o ghost, . rest; 16 steps a bar). Edit the rows in the Piano roll tab's step grid.
+song "Untitled" 90 4/4 Am fps=30 seed=5 tail=2
+chords Am F
+
+groove = {kick: "X.....x...x.....", snare: "....X.......X..o", hat: "x.x-x.x-x.x-x.x-"}
+busy = {kick: "X.....x...x..x..", snare: "....X..o....X.o.", hat: "x-x-x-x-x-x-x-x-", ohat: "..............x."}
+
+# name  bars | parts and settings
+intro      2 | drums:{hat: "x.x-x.x-x.x-x.x-"} dyn=mp
+main       8 | drums:groove bass:pocket dyn=mp<mf
+lift       8 | drums:busy bass:syncopated dyn=mf<f
+out        2 | drums:{kick: "X...............", hat: "x.x.x.x.x.x....."} bass:sub prog="Am:2" dyn=mp>p

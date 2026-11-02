@@ -16,6 +16,7 @@ from fastapi import Body, FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.staticfiles import StaticFiles
 
+from . import new_song as new_song_mod
 from .project import ROOT, SONG_EXTS, Project, list_files
 
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
@@ -71,27 +72,33 @@ def save(path: str = Body(...), text: str = Body(...)):
     return {"path": pr.rel, "saved": True, "check": pr.check()}
 
 
+@app.get("/api/templates")
+def list_templates():
+    return new_song_mod.templates()
+
+
 @app.post("/api/new")
-def new_song(path: str = Body(...), text: str = Body("")):
+def new_song(path: str = Body(...), text: str = Body(""), template: str = Body(""), title: str = Body(""),
+             tempo: str = Body(""), meter: str = Body(""), key: str = Body("")):
+    """Create a song from `text` (a copy of another song), a `template` id, or the sketch template, with the
+    `song` line's title, tempo, meter and key overridden where given."""
     p = _abs(path)
     if not p.endswith(SONG_EXTS):
         raise HTTPException(400, "a song file ends in .sm or .yaml")
     if os.path.exists(p):
         raise HTTPException(409, f"{path} exists")
+    if not text:
+        t = new_song_mod.template(template or "01_sketch")
+        if t is None:
+            raise HTTPException(404, f"no template {template!r}")
+        text = t["text"]
+    text = new_song_mod.retitle(text, title, tempo, meter, key)
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    pr = Project(p, text or TEMPLATE)
+    pr = Project(p, text)
     pr.save(pr.text)
     with _plock:
         _projects[p] = pr
     return {"path": pr.rel, "text": pr.text, "check": pr.check()}
-
-
-TEMPLATE = """# A new song.
-song "Untitled" 100 4/4 C fps=30 seed=1 tail=3
-chords C Am F G
-intro 4 | keys:hold dyn=p
-verse 8 | keys:comp bass:sub drums:half lead:{deg: "=mf 4/4 2 0 2 | 4/2 5/2 | 4/4 2 0/2 | 1/1"} dyn=mf
-"""
 
 
 # ---------------------------------------------------------------------------------------------- audio
@@ -347,7 +354,7 @@ def _warm() -> None:
     try:
         from ..render import render
         from .project import parse_text
-        render(parse_text(TEMPLATE, os.path.join(ROOT, "songs", "_warm.sm")))
+        render(parse_text(new_song_mod.template("01_sketch")["text"], os.path.join(ROOT, "songs", "_warm.sm")))
     except Exception:                                   # noqa: BLE001  (warming is best-effort)
         pass
 

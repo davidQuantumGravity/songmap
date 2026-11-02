@@ -25,7 +25,7 @@ include = ["songmap*"]
 
 [tool.setuptools.package-data]
 "*" = ["*.yaml"]
-"songmap.gui" = ["static/*", "static/assets/*", "data/*.yaml"]   # Studio build and versioned reference data
+"songmap.gui" = ["static/*", "static/assets/*", "data/*.yaml", "templates/*.sm"]   # Studio build, reference data, new-song templates
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

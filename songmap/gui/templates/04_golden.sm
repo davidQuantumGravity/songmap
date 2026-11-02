@@ -1,0 +1,16 @@
+# template: Golden harmony
+# about: 36-EDO golden harmony (docs/GOLDEN_THEORY.md): golden chords (Cg: a third between minor and major) mixed with ordinary ones, played by voiced keys, a pad and a melody that leans on the golden third. The Teacher tab explains every chord.
+song "Untitled" 75 4/4 C fps=30 seed=21 tail=4 tuning=36edo
+inst keys=keys/still wash=pad/still bell=clean/glass
+chords C Cg Am F
+
+# deg 0 is the tonic; the ^ and v prefixes move a note a sixth-step (a third of a semitone)
+tune = {deg: "=mp 4/4 v2 4 2 | 0/2. r/4 | 4/4 5 v2/2 | 1/1", oct: 1}
+
+# name   bars | parts and settings
+dawn        4 | wash:hold keys:hold dyn=p
+glow        8 | wash:hold keys:comp bell:tune bass:sub dyn=mp
+turn        4 | keys:comp wash:hold prog="Fg:2 G:2" dyn=mp<mf
+home        4 | keys:hold wash:hold bell:{deg: "=mp 4/2 v2/2 | 0/1"} prog="Cg:2 C:2" dyn=mf>p
+
+mix bell -6 hall=.4 | wash -8 hall=.3

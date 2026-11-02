@@ -12,6 +12,7 @@ import { Teacher } from "./Teacher";
 import { AILab } from "./InstrumentLab";
 import { HarmonyLibrary } from "./HarmonyLibrary";
 import { Conductor } from "./Conductor";
+import { NewSong } from "./NewSong";
 import { activeConductor, bpmText } from "./musicTiming";
 import { Splitter, useStored } from "./ui";
 
@@ -128,8 +129,8 @@ export function App() {
     api.files().then(setFiles).catch((e) => setStatus(String(e)));
     api.catalog().then(setCatalog).catch((e) => setStatus(String(e)));
   }, []);
-  const open = useCallback(async (p: string) => {
-    if (dirty && !confirm("Discard unsaved changes?")) return;
+  const open = useCallback(async (p: string, force = false) => {
+    if (!force && dirty && !confirm("Discard unsaved changes?")) return;
     audio.current.pause();
     audio.current.removeAttribute("src");
     setStatus(`opening ${p}…`);
@@ -149,14 +150,12 @@ export function App() {
     if (s) open(s).catch((e) => setStatus(String(e)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const create = async () => {
-    const name = prompt("New song path (repo-relative)", "songs/untitled.sm");
-    if (!name) return;
-    try {
-      const r = await api.create(name);
-      setFiles(await api.files());
-      await open(r.path);
-    } catch (e) { alert(String(e)); }
+  // New song / Save as: the dialog creates the file; a new song from a template drops unsaved edits, a copy carries them
+  const [newSong, setNewSong] = useState<null | "new" | "saveas">(null);
+  const create = () => { if (!dirty || confirm("Discard unsaved changes to start a new song?")) setNewSong("new"); };
+  const created = async (p: string) => {
+    setFiles(await api.files());
+    await open(p, true);
   };
   const save = useCallback(async () => {
     if (!path) return;
@@ -347,8 +346,12 @@ export function App() {
         <span className="spacer" />
         {check && <span className={"pill check " + (check.ok ? "ok" : "bad")} onClick={() => setTab("problems")}>
           {check.ok ? `✓ checked · ${check.ms} ms` : `✗ ${nErr} error${nErr === 1 ? "" : "s"}`}</span>}
+        <button className="ghost" onClick={create} title="Start a new song from a template">New</button>
+        <button className="ghost" disabled={!path} onClick={() => setNewSong("saveas")} title="Save a copy under a new name, with its own title, tempo, meter and key">Save as…</button>
         <button disabled={!path || !dirty} onClick={save} title="Ctrl+S">Save</button>
       </header>
+      {newSong && <NewSong files={files} current={path} text={text} dirty={dirty} saveAs={newSong === "saveas"}
+                           onClose={() => setNewSong(null)} onCreated={created} />}
       {filesOpen ? <FileBrowser files={files} current={path} onOpen={(p) => open(p).catch((e) => setStatus(String(e)))} onNew={create} /> : <div className="files" />}
       {filesOpen ? <Splitter area="s1" dir="x" value={filesW} set={setFilesW} min={160} max={480} /> : <div style={{ gridArea: "s1" }} />}
         {summary ? (
@@ -360,6 +363,7 @@ export function App() {
               <Logo />
               <h2>{path ? "Fix the errors to see the arrangement" : "SongMap Studio"}</h2>
               {!path && <p className="muted">Open a song on the left, or start a new one. Write it as code; shape it with the mixer, arrangement and video panes; render audio, stems and video.</p>}
+              {!path && <button className="primary" onClick={create}>New song from a template</button>}
             </div>
           </div>
         )}

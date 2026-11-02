@@ -86,6 +86,8 @@ export type RenderResult =
   | { ok: false; check: Check };
 
 export type Files = Record<string, string[]>;
+// a new-song template (songmap/gui/templates/*.sm): its header lines and its song line
+export type Template = { id: string; title: string; about: string; tempo: string; meter: string; key: string; text: string };
 
 async function json<T>(r: Promise<Response>): Promise<T> {
   const res = await r;
@@ -105,7 +107,9 @@ export const api = {
   project: (path: string) => json<{ path: string; text: string; check: Check }>(fetch(`/api/project?path=${encodeURIComponent(path)}`)),
   check: (path: string, text: string) => json<Check>(post("/api/check", { path, text })),
   save: (path: string, text: string) => json<{ saved: boolean; check: Check }>(post("/api/project", { path, text }, "PUT")),
-  create: (path: string) => json<{ path: string; text: string; check: Check }>(post("/api/new", { path })),
+  templates: () => json<Template[]>(fetch("/api/templates")),
+  newSong: (body: { path: string; template?: string; text?: string; title?: string; tempo?: string; meter?: string; key?: string }) =>
+    json<{ path: string; text: string; check: Check }>(post("/api/new", body)),
   render: (path: string, text: string, mute: string[] = [], solo: string[] = []) =>
     json<RenderResult>(post("/api/render", { path, text, mute, solo })),
   op: (path: string, text: string, op: string, args: object) => json<{ text: string; check: Check }>(post("/api/op", { path, text, op, args })),
