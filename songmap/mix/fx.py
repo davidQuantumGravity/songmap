@@ -7,6 +7,7 @@ from scipy.ndimage import minimum_filter1d, uniform_filter1d
 from scipy.signal import fftconvolve
 
 from ..instruments.dsp import SR, as_stereo, n_samples, svf, t_axis
+from .parallel import blocks, each
 
 
 def reverb_ir(seconds: float = 2.2, predelay: float = 0.015, damping: float = 0.5,
@@ -37,7 +38,7 @@ def reverb_ir(seconds: float = 2.2, predelay: float = 0.015, damping: float = 0.
 
 def convolve(x: np.ndarray, ir: np.ndarray) -> np.ndarray:
     x = as_stereo(x)
-    return np.stack([fftconvolve(x[:, c], ir[:, c])[: len(x)] for c in range(2)], 1)
+    return np.stack(each(range(2), lambda c: fftconvolve(x[:, c], ir[:, c])[: len(x)]), 1)
 
 
 def sidechain_env(times: list[float], n: int, depth: float = 0.6, release: float = 0.18,
@@ -79,10 +80,25 @@ def compressor(x: np.ndarray, threshold_db=-18.0, ratio=3.0, attack=0.01, releas
                knee_db=6.0, makeup_db=0.0, key: np.ndarray | None = None) -> np.ndarray:
     """Feed-forward RMS-ish compressor (stereo-linked). `key` = external sidechain."""
     det = as_stereo(x if key is None else key)
-    lvl = 10 * np.log10(uniform_filter1d(np.max(det ** 2, 1), n_samples(0.005)) + 1e-12)
+    lvl = np.empty(len(det))
+
+    def power(i, j):
+        lvl[i:j] = np.max(det[i:j] ** 2, 1)
+    blocks(len(det), power)
+    lvl = uniform_filter1d(lvl, n_samples(0.005))
+
+    def db(i, j):
+        lvl[i:j] = 10 * np.log10(lvl[i:j] + 1e-12)
+    blocks(len(lvl), db)
     ca, cr = np.exp(-1 / (attack * SR)), np.exp(-1 / (release * SR))
     g = _comp_gain(lvl, threshold_db, ratio, max(knee_db, 1e-3), ca, cr) + makeup_db
-    return as_stereo(x) * (10 ** (g / 20))[:, None]
+    x = as_stereo(x)
+    out = np.empty(x.shape)
+
+    def apply(i, j):
+        out[i:j] = x[i:j] * (10 ** (g[i:j] / 20))[:, None]
+    blocks(len(x), apply)
+    return out
 
 
 @njit(cache=True)
@@ -100,9 +116,18 @@ def limiter(x: np.ndarray, ceiling_db: float = -1.0, lookahead: float = 0.005,
     """Look-ahead brickwall limiter (sample peak; leave ~0.3 dB for true-peak overs)."""
     x = as_stereo(x)
     ceil = 10 ** (ceiling_db / 20)
-    need = np.minimum(1.0, ceil / (np.max(np.abs(x), 1) + 1e-12))
+    need = np.empty(len(x))
+
+    def wanted(i, j):
+        need[i:j] = np.minimum(1.0, ceil / (np.max(np.abs(x[i:j]), 1) + 1e-12))
+    blocks(len(x), wanted)
     la = max(1, n_samples(lookahead))
     fwd = minimum_filter1d(need, la, origin=-(la // 2))      # min over [i, i+la)
     smooth = uniform_filter1d(fwd, la, origin=(la - 1) // 2)   # avg over (i-la, i]: never above need
     g = _release(np.minimum(smooth, fwd), 1 - np.exp(-1 / (release * SR)))
-    return x * g[:, None]
+    out = np.empty(x.shape)
+
+    def apply(i, j):
+        out[i:j] = x[i:j] * g[i:j, None]
+    blocks(len(x), apply)
+    return out

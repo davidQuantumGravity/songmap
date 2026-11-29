@@ -33,10 +33,12 @@ def master(mix: np.ndarray, target_lufs: float = -14.0, ceiling_db: float = -1.0
     y = eq(as_stereo(mix), "lowshelf", 30, -12, 0.7)          # clear sub rumble
     if glue:
         y = compressor(y, threshold_db=-20, ratio=2.0, attack=0.03, release=0.2, knee_db=8)
+    loud = lufs(y)
     for _ in range(3):                                         # converge: limiting lowers loudness
-        y = y * 10 ** ((target_lufs - lufs(y)) / 20)
+        y = y * 10 ** ((target_lufs - loud) / 20)
         y = limiter(y, ceiling_db - 0.5)
-        if abs(lufs(y) - target_lufs) < 0.3:
+        loud = lufs(y)
+        if abs(loud - target_lufs) < 0.3:
             break
     tp = true_peak_db(y)                 # sample-peak limiter lets inter-sample overs through;
     if tp > ceiling_db:                  # trim them (Phase 4: oversampled true-peak limiter)

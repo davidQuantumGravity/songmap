@@ -49,6 +49,6 @@ def test_remix_after_a_return_chain_change_matches_a_full_render(tmp_path):
     rd = pr.render(text)
     assert rd.remixed                                           # only the hall's chain changed
     ref = render(parse_text(text, str(p))).audio
-    assert np.abs(ref - rd.audio).max() < 1e-9
+    assert np.abs(ref - rd.audio).max() < 1e-6                 # the Studio keeps stems as 32-bit floats
     part = pr.render(with_chain(chain="inserts keys eq(high=-6)\n"))   # a part's chain renders in full
     assert not part.remixed

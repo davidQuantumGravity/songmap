@@ -30,14 +30,15 @@ def _arrangement(song):
 
 def write_video(song, out: str, *, fps: int = 30, size=(1280, 720), theme: str = "light",
                 page_seconds: float = 6.0, parts: list[str] | None = None, audio_wav: str | None = None,
-                master_mode: str | None = None, crf: int = 20, log=None, view: dict | None = None) -> str:
+                master_mode: str | None = None, crf: int = 20, log=None, view: dict | None = None,
+                workers: int | str = 0) -> str:
     """Write `out` (.mp4, H.264 + AAC). Returns the path. `view` (visual/view.py) overrides size, theme,
     page_seconds and parts, and chooses the layers."""
     tmp = None
     if audio_wav is None:
         from ..export.wav import write_wav24
         from ..render import render
-        r = render(song, master_mode=master_mode)
+        r = render(song, master_mode=master_mode, workers=workers)
         arr = r.arrangement
         tmp = tempfile.mkdtemp(prefix="songmap_video_")
         audio_wav = os.path.join(tmp, "song.wav")

@@ -75,7 +75,7 @@ def cmd_render(args) -> int:
     from .render import render, write_outputs
     song = _load(args.song)
     out = args.out or os.path.join("build", os.path.splitext(os.path.basename(args.song))[0].split(".")[0])
-    r = render(song, master_mode=args.master, log=print)
+    r = render(song, master_mode=args.master, log=print, workers=args.jobs)
     paths = write_outputs(r, out, stems=not args.no_stems, mp3=args.mp3)
     print(_summary(r.arrangement))
     for w in list(song.warnings) + r.arrangement.warnings + _video_check(r.arrangement):
@@ -103,7 +103,7 @@ def cmd_video(args) -> int:
     if args.poster:
         print("wrote", write_poster(song, args.poster, size=(w, h), theme=args.theme, parts=parts, view=view))
     write_video(song, out, fps=args.fps, size=(w, h), theme=args.theme, parts=parts, master_mode=args.master,
-                log=print, view=view)
+                log=print, view=view, workers=args.jobs)
     print(f"wrote {out}")
     return 0
 
@@ -189,6 +189,11 @@ def cmd_gui(args) -> int:
     return 0
 
 
+def _jobs(p) -> None:
+    p.add_argument("--jobs", default="auto", type=lambda s: s if s == "auto" else int(s), metavar="N",
+                   help="processes that synthesize notes: a number, 0 for none, or auto (the default)")
+
+
 def main(argv=None) -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -211,6 +216,7 @@ def main(argv=None) -> int:
     p.add_argument("song", help="a .sm (.sml) or .yaml song map")
     p.add_argument("-o", "--out", help="output folder (default build/<song>)")
     p.add_argument("--no-stems", action="store_true", help="skip stems/*.wav")
+    _jobs(p)
     p.add_argument("--mp3", action="store_true", help="also write song.mp3 (needs ffmpeg)")
     p.add_argument("--master", choices=["standard", "legacy", "clean"], help="override the song's master")
     p.set_defaults(fn=cmd_render)
@@ -218,6 +224,7 @@ def main(argv=None) -> int:
     p.add_argument("song", help="a .sm (.sml) or .yaml song map")
     p.add_argument("-o", "--out", help="output .mp4 (default build/<song>/<song>.mp4)")
     p.add_argument("--size", default="1280x720", help="frame size WxH (default 1280x720)")
+    _jobs(p)
     p.add_argument("--fps", type=int, default=30)
     p.add_argument("--theme", choices=["light", "dark"], default="light")
     p.add_argument("--parts", help="comma-separated parts to show (default: every pitched part)")

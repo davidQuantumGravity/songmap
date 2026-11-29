@@ -56,30 +56,33 @@ def remix(r, old: dict[str, dict], new: dict[str, dict], mute=(), solo=()) -> np
     from ..mix.fx import convolve, reverb_ir
     from ..mix.inserts import apply_chain
     from ..mix.master import master, master_clean, master_legacy
+    from ..render import _add
     song = r.arrangement.song
     ens = r.arrangement.ensemble
     parts = [k for k in r.stems if not k.startswith("return_")]
     n = len(next(iter(r.stems.values()))) if r.stems else 0
-    stems: dict[str, np.ndarray] = {}
     sends: dict[str, np.ndarray] = {}
+    mix = np.zeros((n, 2))                               # one stem at a time: a long song's stems don't fit twice
     for part in parts:
         a, b = old.get(part, {}), new.get(part, {})
         g = _undb(float(b.get("gain_db", 0)) - float(a.get("gain_db", 0)))
         ba, bb = _balance(float(a.get("pan", 0) or 0)), _balance(float(b.get("pan", 0) or 0))
         ratio = np.where(ba > 1e-6, bb / np.maximum(ba, 1e-6), 0.0)
-        buf = r.stems[part] * (g * ratio)
+        if part in mute or (solo and part not in solo):   # (what you hear in the hall follows mute/solo too)
+            buf = None
+        else:
+            buf = r.stems[part] * (g * ratio)
+            mix += buf
         for ret, amt in (b.get("send") or {}).items():
             if ret in ens.returns:
                 sends.setdefault(ret, np.zeros((n, 2)))
-                sends[ret] += buf * float(amt)
-        heard = part not in mute and (not solo or part in solo)
-        stems[part] = buf if heard else buf * 0.0
+                if buf is not None:
+                    _add(sends[ret], buf, float(amt))
+        del buf
     for ret, x in sends.items():
         rc = ens.returns[ret]
         if rc.get("type", "reverb") != "reverb":
             continue
-        if solo or mute:                                  # what you hear in the hall follows mute/solo too
-            x = sum(stems[p] * float((new.get(p, {}).get("send") or {}).get(ret, 0)) for p in parts) + np.zeros((n, 2))
         ir = reverb_ir(float(rc.get("seconds", 2.2)), predelay=float(rc.get("predelay", 0.015)),
                        damping=float(rc.get("damping", 0.5)), early=int(rc.get("early", 10)),
                        width=float(rc.get("width", 1.0)), seed=seed_for(song.seed, "return", ret) % 2**31)
@@ -87,8 +90,7 @@ def remix(r, old: dict[str, dict], new: dict[str, dict], mute=(), solo=()) -> np
         chain = (new.get(ret) or {}).get("inserts") if ret not in parts else None
         if chain:                                         # the return's own chain (`inserts hall ...`)
             wet = apply_chain(wet, chain, {"tempo": song.tempo, "seed": seed_for(song.seed, "insert", ret)})
-        stems[f"return_{ret}"] = wet
-    mix = sum(stems.values()) if stems else np.zeros((n, 2))
+        mix += wet
     if (new.get("master") or {}).get("inserts"):
         mix = apply_chain(mix, new["master"]["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert")})
     mode = r.stats.get("master") or song.master.mode

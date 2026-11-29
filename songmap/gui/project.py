@@ -16,6 +16,7 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from ..parse.errors import NotationError, SongError
+from ..render import RenderCache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SONG_EXTS = (".sm", ".sml", ".yaml", ".yml")
@@ -51,26 +52,22 @@ def wav_bytes(audio: np.ndarray, sr: int = 48000) -> bytes:
     return buf.getvalue()
 
 
-class NoteCache(dict):
-    """The Studio's note cache, shared by every render: after a render it keeps only the notes that render
-    used, so it holds at most one song's notes, and an edit re-synthesizes only the notes it changed."""
-
-    def __init__(self):
-        super().__init__()
-        self.used: set = set()
-
-    def get(self, key, default=None):
-        self.used.add(key)
-        return super().get(key, default)
-
-    def prune(self) -> None:
-        for k in [k for k in self if k not in self.used]:
-            del self[k]
-        self.used = set()
+CACHE = RenderCache()                # shared by every Studio render: it holds the last song's notes and stems
+CACHE_LOCK = threading.Lock()
+WORKERS: int | str = 0               # processes that synthesize notes; the server turns them on (server.run)
 
 
-NOTES = NoteCache()
-NOTES_LOCK = threading.Lock()
+def stem_loudness(stems: dict[str, np.ndarray], ex) -> dict[str, float]:
+    """Each stem's LUFS; a stem an edit left alone keeps the reading it had."""
+    from ..export.qa import lufs
+    with CACHE_LOCK:
+        sigs = {k: sig for k, (sig, x) in CACHE.stems.items() if stems.get(k) is x}
+        known = {k: CACHE.loudness[s] for k, s in sigs.items() if s in CACHE.loudness}
+    todo = [k for k in stems if k not in known]
+    known.update(zip(todo, ex.map(lambda k: round(lufs(stems[k]), 1), todo)))
+    with CACHE_LOCK:
+        CACHE.loudness.update({s: known[k] for k, s in sigs.items()})
+    return {k: known[k] for k in stems}
 
 
 def _mmss(t: float) -> str:
@@ -173,10 +170,9 @@ class Project:
                               mix, stripped, True, audio, tuple(mute), tuple(solo))
             else:
                 from ..render import render
-                with NOTES_LOCK:                 # one render at a time uses (and prunes) the shared cache
-                    NOTES.used = set()
-                    r = render(song, note_cache=NOTES)
-                    NOTES.prune()
+                with CACHE_LOCK:                 # one render at a time uses (and prunes) the shared cache
+                    r = render(song, note_cache=CACHE, workers=WORKERS)
+                    CACHE.prune(r.stems)
                 audio = r.audio
                 if mute or solo:
                     audio = remix(r, mix, mix, mute, solo)
@@ -191,26 +187,33 @@ class Project:
         Stems are measured once per full render; after a remix they move with their faders."""
         if rd.qa is not None:
             return rd.qa
+        from concurrent.futures import ThreadPoolExecutor
+
         from ..export.qa import k_weight, lufs, true_peak_db
         x = rd.audio
-        kw = k_weight(x)
+        full = self._full
+        fresh = full is None or full.result is not rd.result or full.stem_lufs is None
+        with ThreadPoolExecutor(4) as ex:                # the filters release Python's lock
+            peak = ex.submit(true_peak_db, x)
+            kw = k_weight(x)
+            if fresh:
+                base = stem_loudness(rd.result.stems, ex)
+                if full is not None and full.result is rd.result:
+                    full.stem_lufs = base
+            else:
+                base = full.stem_lufs
+            loud, peak = lufs(x, kw), peak.result()
         sections = []
         for name, t0, t1 in rd.result.section_spans():
             seg = kw[int(t0 * 48000):int(t1 * 48000)]
             sections.append({"name": name, "loudness": round(float(10 * np.log10(np.mean(seg ** 2) * 2 + 1e-12) - 0.691), 1)
                              if len(seg) else -99.0})
-        full = self._full
-        if full is not None and full.result is rd.result and full.stem_lufs is None:
-            full.stem_lufs = {k: round(lufs(v), 1) for k, v in rd.result.stems.items()}
-        base = full.stem_lufs if full is not None and full.result is rd.result else None
-        if base is None:
-            base = {k: round(lufs(v), 1) for k, v in rd.result.stems.items()}
         stems = {}
         for k, v in base.items():
             a, b = (full.mix if full else rd.mix).get(k, {}), rd.mix.get(k, {})
             heard = k not in rd.mute and (not rd.solo or k in rd.solo or k.startswith("return_"))
             stems[k] = round(v + float(b.get("gain_db", 0)) - float(a.get("gain_db", 0)), 1) if heard else -70.0
-        rd.qa = {"lufs": round(lufs(x), 2), "true_peak_db": round(true_peak_db(x), 2),
+        rd.qa = {"lufs": round(loud, 2), "true_peak_db": round(peak, 2),
                  "clipped": int(np.sum(np.abs(x) >= 0.999)), "sections": sections, "stems": stems}
         return rd.qa
 

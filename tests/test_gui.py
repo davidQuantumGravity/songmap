@@ -41,7 +41,7 @@ def test_remix_matches_a_full_render(tmp_path):
     rd = pr.render(text)
     assert rd.remixed
     ref = render(parse_text(text, str(p))).audio
-    assert np.abs(ref - rd.audio).max() < 1e-9
+    assert np.abs(ref - rd.audio).max() < 1e-6                 # the Studio keeps stems as 32-bit floats
     other = pr.render(text.replace("dyn=mf", "dyn=f"))                # a note change renders in full
     assert not other.remixed
     q = pr.measure(pr.render(text, mute=("bass",)))

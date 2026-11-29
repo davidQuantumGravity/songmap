@@ -5,6 +5,7 @@ written events are played as written: onset on the grid, gate from the articulat
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import time
@@ -22,6 +23,7 @@ from .instruments.sampler.library import licenses_md
 from .mix.fx import convolve, reverb_ir, sidechain_env
 from .mix.inserts import apply_chain
 from .mix.master import master, master_clean, master_legacy
+from .mix.parallel import blocks
 from .model import Song
 from .perform.pipeline import GATE
 
@@ -112,29 +114,85 @@ def inst_key(inst) -> tuple:
             getattr(inst, "fixed_pitch", None), getattr(inst, "fingerprint", None),response_fingerprint(inst))
 
 
+class RenderCache(dict):
+    """Kept across renders (the Studio's): notes, part stems and reverb returns that an edit didn't change are
+    reused instead of made again. Notes and stems are held as 32-bit floats (an error 140 dB below the signal), and
+    notes stop being added at `max_bytes`, so a long song fits in memory; after a render, `prune` keeps only what
+    that render used. A render through a cache gives the same audio whether the cache was empty or full."""
+
+    def __init__(self, max_bytes: int = 2 << 30):
+        super().__init__()
+        self.max_bytes = max_bytes
+        self.bytes = 0
+        self.used: set = set()
+        self.stems: dict[str, tuple[str, np.ndarray]] = {}      # part or return -> (signature, stem)
+        self.loudness: dict[str, float] = {}                    # stem signature -> LUFS (gui/project.py)
+
+    def get(self, key, default=None):
+        self.used.add(key)
+        return super().get(key, default)
+
+    def put(self, key, y: np.ndarray) -> np.ndarray:
+        y = y.astype(np.float32)
+        if self.bytes + y.nbytes > self.max_bytes:
+            for k in [k for k in self if k not in self.used]:   # make room from what this render doesn't need
+                self.bytes -= self.pop(k).nbytes
+        if self.bytes + y.nbytes <= self.max_bytes:
+            self[key] = y
+            self.bytes += y.nbytes
+        return y
+
+    def prune(self, stems) -> None:
+        for k in [k for k in self if k not in self.used]:
+            del self[k]
+        self.bytes = sum(y.nbytes for y in self.values())
+        self.stems = {k: v for k, v in self.stems.items() if k in stems}
+        live = {sig for sig, _ in self.stems.values()}
+        self.loudness = {k: v for k, v in self.loudness.items() if k in live}
+        self.used = set()
+
+
+def _sig(*x) -> str:
+    return hashlib.sha1(repr(x).encode("utf-8")).hexdigest()
+
+
+def _add(dst: np.ndarray, src: np.ndarray, gain: float = 1.0) -> None:
+    """dst += src * gain, in blocks: no temporary the size of the song."""
+    g = np.float64(gain)
+
+    def add(i, j):
+        dst[i:j] += src[i:j] * g
+    blocks(len(dst), add)
+
+
 def render(song: Song, *, master_mode: str | None = None, log=None, note_cache: dict | None = None,
-           preview_end: float | None = None) -> RenderResult:
-    """`note_cache`: a dict kept across renders (the Studio's) so notes that didn't change aren't synthesized
-    again; keys are (instrument identity, pitch, velocity, gate, seed, params)."""
+           preview_end: float | None = None, workers: int | str = 0) -> RenderResult:
+    """`note_cache`: kept across renders so notes that didn't change aren't synthesized again; keys are (instrument
+    identity, pitch, velocity, gate, seed, params). A `RenderCache` (the Studio's) also keeps the parts' stems.
+    `workers`: processes that synthesize notes (0: none; "auto": as many as suit this machine, see synth.py)."""
+    from . import synth
     t0 = time.time()
     arr = expand(song)
     tl, ens = arr.timeline, arr.ensemble
     # Preview from the original beginning so note seeds, expression, effect history and
     # section-relative patterns remain intact. The caller crops the desired excerpt afterward.
     n = n_samples(min(tl.seconds, max(.1, preview_end)) if preview_end is not None else tl.seconds)
-    buses: dict[str, np.ndarray] = {}
+    studio = note_cache if isinstance(note_cache, RenderCache) else None
     triggers: dict[str, list[float]] = {}
     cache: dict = {} if note_cache is None else note_cache
+    workers = synth.auto_workers() if workers == "auto" else int(workers)
+    share = note_cache is not None or workers > 1           # instruments identified by content, not by object
     ikeys: dict[int, tuple] = {}
     rendered = hits = 0
     from .perform.play import play, played_digest
     played = play(arr)                     # the performance stage (mood v0: the written notes as they are)
-    from .expression import Expression, apply as apply_expression
+    from .expression import Expression
     expression = Expression(arr)
+    # --- plan: every note's instrument, place and level -------------------------------------
+    plan: dict[str, list[tuple]] = {}      # part -> [(start, key, inst, ident, note, gain, pan, at_pan)]
     for part, evs in played.items():
-        buf = buses.setdefault(part, np.zeros((n, 2)))
+        notes = plan.setdefault(part, [])
         slot: dict = {}
-        placed: list = []
         for e in evs:
             if preview_end is not None and tl.beat_to_sec(e.beat) >= preview_end:
                 continue
@@ -153,7 +211,7 @@ def render(song: Song, *, master_mode: str | None = None, log=None, note_cache: 
             for p in e.pitches or (60.0,):
                 ik = ikeys.get(id(inst))
                 if ik is None:
-                    ik = ikeys[id(inst)] = inst_key(inst) if note_cache is not None else (id(inst),)
+                    ik = ikeys[id(inst)] = inst_key(inst) if share else (id(inst),)
                 key = (ik, round(float(p), 4), round(e.vel, 5), round(gate, 5), seed, rr,
                        tuple(sorted(e.params.items())))
                 note = Note(float(p), float(e.vel), gate, seed=seed, rr=rr, params=dict(e.params))
@@ -163,65 +221,119 @@ def render(song: Song, *, master_mode: str | None = None, log=None, note_cache: 
                 note.curves = expression.bind(part,t,{**inst.p,**note.params})
                 if note.curves:
                     key += (expression.fingerprint,part,round(t,8))
-                placed_by_instrument = hasattr(inst, "render_at_pan")
-                if placed_by_instrument:
+                at_pan = hasattr(inst, "render_at_pan")
+                if at_pan:
                     key += (pan,)
-                y = cache.get(key)
-                if y is None:
-                    y = inst.render_at_pan(note, pan, finish=declick) if placed_by_instrument else declick(inst.render(note))
-                    y = apply_expression(y,note)
-                    cache[key] = y
-                    rendered += 1
-                else:
-                    hits += 1
-                placed.append([int(round(t * SR)), y, gain, 0 if placed_by_instrument else pan, *inst.choke(note)])
+                notes.append((int(round(t * SR)), key, inst, (part, e.piece, e.patch), note, gain, pan, at_pan))
             for name in (e.piece, part):
                 if name:
                     triggers.setdefault(name, []).append(t)
-        _apply_chokes(placed)
-        for start, y, gain, pan, _, _ in placed:
-            _place(buf, start, y, gain, pan)
-    # --- mix: fader, sidechain, sends -> returns -----------------------------------------
+    # --- which parts changed ------------------------------------------------------------------
+    sigs: dict[str, str] = {}
+    if studio is not None:
+        studio.used = {x[1] for notes in plan.values() for x in notes}      # none of these may be evicted
+        for part, notes in plan.items():
+            m = ens.mix.get(part, {})
+            sc = m.get("sidechain")
+            sigs[part] = _sig(n, song.tempo, song.seed, part, [(s, k, g, p) for s, k, _, _, _, g, p, _ in notes],
+                              m.get("inserts"), m.get("gain_db"), m.get("pan"), sc,
+                              triggers.get(sc.get("from", "kick")) if sc else None)
+    kept = {p for p in plan if studio is not None and studio.stems.get(p, ("",))[0] == sigs[p]}
+    # --- synthesize ---------------------------------------------------------------------------
+    missing, seen = [], set()
+    if workers > 1:
+        for part, notes in plan.items():
+            if part in kept:
+                continue
+            for _, key, _, ident, note, _, pan, _ in notes:
+                if key not in seen and key not in cache:
+                    seen.add(key)
+                    missing.append((key, ident, key[0], note, pan))
+    batch = synth.Batch(song, missing, workers)
+    # --- place and mix: fader, sidechain, sends -> returns ------------------------------------
     sends: dict[str, np.ndarray] = {}
+    sent: dict[str, list] = {}             # return -> [(part signature, amount)]
     stems: dict[str, np.ndarray] = {}
-    for part, buf in buses.items():
+    mix = np.zeros((n, 2))
+    for part, notes in plan.items():
         m = ens.mix.get(part, {})
-        if m.get("inserts"):                          # insert effects, before the fader
-            buf = apply_chain(buf, m["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert", part)})
-        buf *= float(undb(float(m.get("gain_db", 0))))
-        if m.get("pan"):
-            p = float(m["pan"])
-            buf *= np.array([1 - max(p, 0), 1 + min(p, 0)])
-        sc = m.get("sidechain")
-        if sc and triggers.get(sc.get("from", "kick")):
-            env = sidechain_env(triggers[sc.get("from", "kick")], n, depth=float(sc.get("depth", 0.5)),
-                                release=float(sc.get("release", 0.15)), attack=float(sc.get("attack", 0.004)))
-            buf *= env[:, None]
         ens.check_sends(part, m)
+        if part in kept:
+            buf = studio.stems[part][1]
+            hits += len(notes)
+        else:
+            placed: list = []
+            for start, key, inst, _, note, gain, pan, at_pan in notes:
+                y = cache.get(key)
+                if y is None:
+                    y = batch.take(key)
+                    if y is None:
+                        y = synth.synthesize(inst, note, pan)
+                    if studio is not None:
+                        y = studio.put(key, y)
+                    else:
+                        cache[key] = y
+                    rendered += 1
+                else:
+                    hits += 1
+                placed.append([start, y, gain, 0 if at_pan else pan, *inst.choke(note)])
+            _apply_chokes(placed)
+            buf = np.zeros((n, 2))
+            for start, y, gain, pan, _, _ in placed:
+                _place(buf, start, y, gain, pan)
+            del placed
+            if note_cache is None:                        # no other part plays these: let them go
+                cache.clear()
+            if m.get("inserts"):                          # insert effects, before the fader
+                buf = apply_chain(buf, m["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert", part)})
+            buf *= float(undb(float(m.get("gain_db", 0))))
+            if m.get("pan"):
+                p = float(m["pan"])
+                buf *= np.array([1 - max(p, 0), 1 + min(p, 0)])
+            sc = m.get("sidechain")
+            if sc and triggers.get(sc.get("from", "kick")):
+                env = sidechain_env(triggers[sc.get("from", "kick")], n, depth=float(sc.get("depth", 0.5)),
+                                    release=float(sc.get("release", 0.15)), attack=float(sc.get("attack", 0.004)))
+                buf *= env[:, None]
+            if studio is not None:
+                buf = buf.astype(np.float32)
+                studio.stems[part] = (sigs[part], buf)
         for ret, amt in (m.get("send") or {}).items():
             sends.setdefault(ret, np.zeros((n, 2)))
-            sends[ret] += buf * float(amt)
+            _add(sends[ret], buf, float(amt))
+            sent.setdefault(ret, []).append((sigs.get(part), float(amt)))
         stems[part] = buf
+        _add(mix, buf)
     for ret, x in sends.items():
         r = ens.returns[ret]
         if r.get("type", "reverb") != "reverb":
             continue
-        ir = reverb_ir(float(r.get("seconds", 2.2)), predelay=float(r.get("predelay", 0.015)),
-                       damping=float(r.get("damping", 0.5)), early=int(r.get("early", 10)),
-                       width=float(r.get("width", 1.0)), seed=seed_for(song.seed, "return", ret) % 2**31)
-        wet = convolve(x, ir)
-        chain = (ens.mix.get(ret) or {}).get("inserts") if ret not in buses else None
-        if chain:                                     # `inserts hall ...`: the return's own chain, after the reverb
-            wet = apply_chain(wet, chain, {"tempo": song.tempo, "seed": seed_for(song.seed, "insert", ret)})
-        stems[f"return_{ret}"] = wet
+        seed = seed_for(song.seed, "return", ret) % 2**31
+        chain = (ens.mix.get(ret) or {}).get("inserts") if ret not in plan else None
+        name, sig = f"return_{ret}", _sig(n, r, seed, chain, song.tempo, song.seed, ret, sent[ret])
+        if studio is not None and studio.stems.get(name, ("",))[0] == sig:
+            wet = studio.stems[name][1]
+        else:
+            ir = reverb_ir(float(r.get("seconds", 2.2)), predelay=float(r.get("predelay", 0.015)),
+                           damping=float(r.get("damping", 0.5)), early=int(r.get("early", 10)),
+                           width=float(r.get("width", 1.0)), seed=seed)
+            wet = convolve(x, ir)
+            if chain:                                     # `inserts hall ...`: the return's own chain, after the reverb
+                wet = apply_chain(wet, chain, {"tempo": song.tempo, "seed": seed_for(song.seed, "insert", ret)})
+            if studio is not None:
+                wet = wet.astype(np.float32)
+                studio.stems[name] = (sig, wet)
+        stems[name] = wet
+        _add(mix, wet)
+    sends.clear()
     layer = None
     if song.binaural:                       # dry, after the returns: a reverb would mix the ears
         from .mix.binaural import carve, plan as binaural_plan, render_layer
         layer = binaural_plan(song, tl)
-        music = sum(stems.values()) if stems else np.zeros((n, 2))
+        music = mix
         # the stem is the layer's whole effect on the mix: its tones, minus the music they replace
         stems["binaural"] = render_layer(layer, tl, n, music, SR) - (carve(layer, music, SR) if layer.carve else 0)
-    mix = sum(stems.values()) if stems else np.zeros((n, 2))
+        mix = mix + stems["binaural"]
     if (ens.mix.get("master") or {}).get("inserts"):  # the master's insert chain, before mastering
         mix = apply_chain(mix, ens.mix["master"]["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert")})
     mode = master_mode or song.master.mode
@@ -234,6 +346,8 @@ def render(song: Song, *, master_mode: str | None = None, log=None, note_cache: 
     stats = {"seconds": round(time.time() - t0, 2), "notes_rendered": rendered, "cache_hits": hits,
              "audio_seconds": round(n / SR, 3), "master": mode, "digest": arr.digest(),
              "performed": played is not arr.parts, "played_digest": played_digest(played)}
+    if studio is not None:
+        stats["parts_kept"] = len(kept)
     if layer is not None:
         stats["binaural"] = layer.summary
     if log:

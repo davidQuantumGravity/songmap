@@ -2,9 +2,11 @@
 from __future__ import annotations
 
 import numpy as np
-from scipy.signal import lfilter, resample_poly
+from numba import njit
+from scipy.signal import firwin, lfilter
 
 from ..instruments.dsp import SR, as_stereo, n_samples
+from ..mix.parallel import blocks, each
 
 
 _K1 = ([1.53512485958697, -2.69169618940638, 1.19839281085285], [1.0, -1.69065929318241, 0.73248077421585])
@@ -15,16 +17,27 @@ _K2 = ([1.0, -2.0, 1.0], [1.0, -1.99004745483398, 0.99007225036621])
 
 def k_weight(x: np.ndarray) -> np.ndarray:
     assert SR == 48000, "K-weighting constants are for 48 kHz"
-    return lfilter(*_K2, lfilter(*_K1, as_stereo(x), axis=0), axis=0)
+    x = as_stereo(x)
+    y = np.empty(x.shape)
+
+    def channel(c):
+        y[:, c] = lfilter(*_K2, lfilter(*_K1, x[:, c]))
+    each(range(x.shape[1]), channel)
+    return y
 
 
-def lufs(x: np.ndarray) -> float:
-    """Integrated loudness, gated (absolute -70 LUFS, relative -10 LU)."""
-    y = k_weight(x)
+def lufs(x: np.ndarray, weighted: np.ndarray | None = None) -> float:
+    """Integrated loudness, gated (absolute -70 LUFS, relative -10 LU). `weighted`: k_weight(x), if at hand."""
+    y = k_weight(x) if weighted is None else weighted
     blk, hop = n_samples(0.4), n_samples(0.1)
     if len(y) < blk:
         return -70.0
-    cs = np.concatenate([[0.0], np.cumsum((y ** 2).sum(1))])      # block power from a running sum
+    power = np.empty(len(y))
+
+    def square(i, j):
+        power[i:j] = (y[i:j] ** 2).sum(1)
+    blocks(len(y), square)
+    cs = np.concatenate([[0.0], np.cumsum(power)])                # block power from a running sum
     starts = np.arange(0, len(y) - blk + 1, hop)
     ms = (cs[starts + blk] - cs[starts]) / blk
     l = -0.691 + 10 * np.log10(ms + 1e-15)
@@ -36,9 +49,36 @@ def lufs(x: np.ndarray) -> float:
     return float(-0.691 + 10 * np.log10(ms.mean()))
 
 
+_OVER = 4                                                         # true peak: the 4x oversampled signal's peak
+_TAPS = firwin(2 * 10 * _OVER + 1, 1 / _OVER, window=("kaiser", 5.0)) * _OVER     # as scipy's resample_poly
+
+
+@njit(cache=True, nogil=True)
+def _peak(x, h, over, start, end):
+    """The largest |sample|, from input sample start to end, of x upsampled by `over` with the (odd-length, centred)
+    low-pass h. (Blocks run in our own threads: numba's parallel loops must not be entered by two threads at once.)"""
+    n, ch = x.shape
+    half = (len(h) - 1) // 2
+    best = 0.0
+    for i in range(start, end):
+        for phase in range(over):
+            at = i * over + phase + half                          # tap k of h meets x[(at - k) / over]
+            lo = max(0, -((len(h) - 1 - at) // over))
+            hi = min(n - 1, at // over)
+            for c in range(ch):
+                acc = 0.0
+                for j in range(lo, hi + 1):
+                    acc += x[j, c] * h[at - j * over]
+                if abs(acc) > best:
+                    best = abs(acc)
+    return best
+
+
 def true_peak_db(x: np.ndarray) -> float:
-    up = resample_poly(as_stereo(x), 4, 1, axis=0)
-    return float(20 * np.log10(np.max(np.abs(up)) + 1e-12))
+    x = np.ascontiguousarray(as_stereo(x), dtype=np.float64)
+    found = [0.0]
+    blocks(len(x), lambda i, j: found.append(_peak(x, _TAPS, _OVER, i, j)))
+    return float(20 * np.log10(max(found) + 1e-12))
 
 
 def band_balance(x: np.ndarray) -> dict:

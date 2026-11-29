@@ -17,6 +17,7 @@ from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 from . import new_song as new_song_mod
+from . import project as project_mod
 from .project import ROOT, SONG_EXTS, Project, list_files
 
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
@@ -349,9 +350,11 @@ if os.path.isdir(os.path.join(STATIC, "assets")):
 
 
 def _warm() -> None:
-    """Import the engine and render a short song in the background, so the first check and render in the
-    browser don't pay for imports and JIT compilation."""
+    """Start the synthesis workers, import the engine and render a short song in the background, so the first
+    check and render in the browser don't pay for imports and JIT compilation."""
     try:
+        from .. import synth
+        synth.start(project_mod.WORKERS)
         from ..render import render
         from .project import parse_text
         render(parse_text(new_song_mod.template("01_sketch")["text"], os.path.join(ROOT, "songs", "_warm.sm")))
@@ -361,6 +364,7 @@ def _warm() -> None:
 
 def serve(song: str | None = None, port: int = 8765, open_browser: bool = True) -> None:
     import uvicorn
+    project_mod.WORKERS = "auto"
     threading.Thread(target=_warm, daemon=True).start()
     url = f"http://127.0.0.1:{port}/" + (f"?song={os.path.relpath(os.path.abspath(song), ROOT).replace(os.sep, '/')}"
                                          if song else "")
