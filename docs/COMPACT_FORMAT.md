@@ -1,5 +1,7 @@
 # Compact SongMap (`.sm`): the LLM encoding
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Language reference](LANGUAGE.md) · [Performance and expression](PERFORMANCE.md)
+
 The compact form is the same song tree as the YAML form ([SONGMAP_SPEC.md](SONGMAP_SPEC.md)), written as **one line per section** with short directives. It is the flat subset of the SongMap language ([LANGUAGE.md](LANGUAGE.md)): the same `.sm` file can also name beats and sections, loop, branch and vary bars, and the parser is the same. It is designed for an LLM to write and revise cheaply:
 
 - **No structural punctuation.** YAML's braces, quotes, `name:`/`bars:`/`parts:` keys and indentation are about half of a YAML song map.

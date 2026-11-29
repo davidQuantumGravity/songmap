@@ -1,5 +1,7 @@
 # A theory of golden harmony: rational homes, irrational passages
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Golden harmony](GOLDEN_HARMONY.md) · [Progressions](GOLDEN_PROGRESSIONS.md) · [Math and history](GOLDEN_MATH.md)
+
 This document classifies golden passing harmony rigorously, inverts it (golden homes and drones), and generalizes both into one theory with new chord progressions.
 
 **Companion documents:**

@@ -1,5 +1,7 @@
 # Golden harmony: a sub-chromatic music theory in 36-ET
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Theory](GOLDEN_THEORY.md) · [Progressions](GOLDEN_PROGRESSIONS.md) · [Math and history](GOLDEN_MATH.md)
+
 **Goal:** give music new colors. Golden-ratio intervals and chords are woven *into* standard Western harmony:
 - as **sub-chromatic passing chords** between diatonic chords and inside chromatic motion;
 - as sustained colors of their own;

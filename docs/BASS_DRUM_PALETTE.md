@@ -1,5 +1,7 @@
 # Bass and drums
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Instruments](INSTRUMENTS.md) · [Recorded sample library](SFZ_LIBRARY.md)
+
 SongMap now has eight recorded electric-bass voices, four acoustic-bass voices, eight new synth-bass presets,
 four complete acoustic drum setups, a hybrid kit with recorded alternate takes, a hand-percussion set,
 and eight electronic kick/snare/hat combinations. With the later [keys and guitar expansion](KEYS_GUITAR_PALETTE.md),

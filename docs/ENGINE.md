@@ -1,5 +1,7 @@
 # Engine: package layout, data flow, and the code that exists today
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Design](DESIGN.md) · [YAML specification](SONGMAP_SPEC.md) · [Roadmap](../ROADMAP.md)
+
 ## 1. Status of the code
 
 The sketch (`reference/sketch_v1/`) was moved into the package in P1, definition by definition, and its 43 tests into `tests/`. `tools/demo.py` still renders the same `demo.wav`, bit for bit.

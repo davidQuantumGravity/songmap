@@ -1,5 +1,7 @@
 # SongMap format, v0.2 (YAML form)
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Architecture](ENGINE.md) · [Design](DESIGN.md) · [Roadmap](../ROADMAP.md)
+
 A song map is one text file that fully describes a soundtrack: tempo, harmony, themes, orchestration, *how* every part is played (dynamics, articulation, groove), mix intent, and the sync points of the video it scores. The engine expands it into notes, renders audio, and exports MIDI plus a frame-accurate cue sheet.
 
 There are two equivalent spellings:

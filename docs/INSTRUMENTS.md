@@ -1,6 +1,8 @@
 # Instruments: the suite, the model, and how to make them sound real
 
-Working code for 14 instruments is in [reference/sketch_v1/instruments.py](../reference/sketch_v1/instruments.py), on top of [dsp.py](../reference/sketch_v1/dsp.py). It is tested by `test_sketch.py`, which includes a check that velocity changes timbre and not just level. `demo.py` renders `out/gallery.wav`: every instrument at p, mf and ff.
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Recorded sample library](SFZ_LIBRARY.md) · [Bass and drums](BASS_DRUM_PALETTE.md)
+
+The instruments are in [songmap/instruments](../songmap/instruments/), on top of [songmap/instruments/dsp](../songmap/instruments/dsp/). They began as a 14-instrument sketch (`reference/sketch_v1`, now removed), whose tests included a check that velocity changes timbre and not just level.
 
 ## 1. What makes an instrument sound real (in order of payoff)
 

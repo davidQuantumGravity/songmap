@@ -2,7 +2,7 @@
 
 A five-minute orchestral piece developed from the user's chosen **B, Forward Lilt**. Western harmony occupies 75% of the scored duration; golden sevenths and ninths occupy 25%, distributed throughout. The illustrated player shows each instrument's performed notes, a compact current-bar timeline, and the chord-following binaural pairs.
 
-Open the [illustrated player](http://127.0.0.1:56855/songs/golden_adagio/) or the [editable score in SongMap Studio](http://127.0.0.1:8865/?song=songs%2Fgolden_adagio%2Fbeyond_the_veil.sm).
+Open the [illustrated player](index.html) or the [editable score](beyond_the_veil.sm).
 
 `beyond_the_veil.sm` contains 96 bars at 80 BPM in 36-ET, followed by a twelve-second tail: exactly 300 seconds. `tools/compose_beyond_the_veil.py` transcribes the authored full-form notes and expression for each of the eight parts. It checks bar arithmetic and expands explicitly chosen voicings; it does not invent the music or alter the audio engine. The first eight violin bars preserve the selected B's pitches and rhythms.
 

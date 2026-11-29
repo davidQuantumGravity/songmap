@@ -2,7 +2,7 @@
 
 Melody revision 2 rewrites all five songs after the first listening review. The original bass lines, harmony, grooves and accompaniment figures are retained; the melodic parts use calmer sampled voices, smaller working ranges, repeated-note motifs and clearer breathing points. Each song remains 3–4 minutes.
 
-Open [the comparison listening page](index.html) or [Chapter 51](../../textbook_site/chapters/ch51.html) for the updated videos and explanations. The listening page includes both original synthetic drafts and the earlier sampled editions.
+Open [the comparison listening page](index.html) or [Chapter 51](../../textbook/content/ch51.html) for the updated videos and explanations. The listening page includes both original synthetic drafts and the earlier sampled editions.
 
 | Song | Main melodic voices | Lead range | Lead stem change |
 |---|---|---|---:|

@@ -1,5 +1,7 @@
 # The SongMap language (`.sm`)
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Score format](COMPACT_FORMAT.md) · [Performance and expression](PERFORMANCE.md)
+
 `.sm` is SongMap's text format. The flat compact form in [COMPACT_FORMAT.md](COMPACT_FORMAT.md) is the subset with one line per section. On top of that subset the language adds:
 - named beats, parts and sections;
 - `with` and dotted assignment (`chorus.drums.kick = "x..x..x."`);

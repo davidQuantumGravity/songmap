@@ -5,7 +5,7 @@ Programs include techniques, dynamic subsets and registrations of the same recor
 they are not 210 different physical instruments. Fourteen named hybrid instruments add
 continuous blends and tone controls. No VST host or paid plugin is required.
 
-Listen at [the ensemble gallery](http://127.0.0.1:8871/songs/ensemble_palette/index.html).
+Listen at [the ensemble gallery](../songs/ensemble_palette/index.html).
 It includes 76 recorded-program auditions, 14 hybrid auditions and six authored ensemble
 starters. Counts are checked in `songs/ensemble_palette/palette.json` and `verification.json`.
 
