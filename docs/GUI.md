@@ -1,5 +1,7 @@
 # SongMap Studio: the GUI (design v2, 2026-10-22)
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Video guide](VIDEO.md)
+
 A local app in which songs, instruments, mixes and videos are made **both as text and visually**, and every visual
 edit is written back to the same text files the language and the LLM use. It replaces the v1 plan, which predated
 the language, the sampler, 36-ET, the performance stage, moods and the video renderer.

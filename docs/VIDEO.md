@@ -1,5 +1,7 @@
 # Video views and instrument panels
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Studio guide](GUI.md)
+
 `songmap video FILE -o output.mp4` reads the adjacent `<song>.view.yaml`. Music remains in the `.sm` score.
 The default classic layout has a shared grand staff, note letters and scrolling piano roll. An `instrument`
 layer provides a separate, clipped staff window with its own part filter, register, clef and current-note names.

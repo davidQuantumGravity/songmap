@@ -1,5 +1,7 @@
 # Roadmap
 
+[← SongMap](README.md) · [All guides](README.md#where-to-go-next) · Related: [Architecture](docs/ENGINE.md) · [Design](docs/DESIGN.md) · [YAML specification](docs/SONGMAP_SPEC.md)
+
 Each phase lists **tasks** (with the files they create), **how to do them**, and **done when**. Phases 1–4 are the critical path to re-scoring the videos. The GUI (Phase 7) can start once Phase 1's instrument contract exists. Effort is in working sessions.
 
 ```

@@ -1,5 +1,7 @@
 # The mathematics and history of golden harmony
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Golden harmony](GOLDEN_HARMONY.md) · [Theory](GOLDEN_THEORY.md) · [Progressions](GOLDEN_PROGRESSIONS.md)
+
 The math behind the golden Pythagorean system: commas, limmas and apotomes, well-formed scales, the averaging principle, the metallic triads, and where all of it sits in the history of tuning. Companion to [GOLDEN_THEORY.md](GOLDEN_THEORY.md) (classification and new progressions) and [GOLDEN_HARMONY.md](GOLDEN_HARMONY.md) (notation and engine).
 
 Every number here is reproduced by `reference/golden/explore.py`, `classify.py` and `passing.py`. ("c" = cents, 1200 per octave; a sixth-step = 33.33 c.)

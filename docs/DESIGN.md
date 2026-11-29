@@ -1,5 +1,7 @@
 # SongMap: design overview
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Architecture](ENGINE.md) · [YAML specification](SONGMAP_SPEC.md) · [Roadmap](../ROADMAP.md)
+
 ## 1. Goals
 
 1. **Token-efficient authoring.**

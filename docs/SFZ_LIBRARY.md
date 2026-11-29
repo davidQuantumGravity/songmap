@@ -1,5 +1,7 @@
 # The free sampled instrument library
 
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Instruments](INSTRUMENTS.md) · [Bass and drums](BASS_DRUM_PALETTE.md)
+
 SongMap includes a catalog of 210 recorded programs. Install their audio separately:
 
 The [expression and articulation layer](EXPRESSION_ARTICULATION_RESPONSE.md) groups

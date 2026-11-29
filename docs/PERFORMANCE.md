@@ -1,6 +1,8 @@
 # Performance: turning written notes into played notes
 
-The gap between "MIDI" and "music" is mostly here. Instruments decide what a velocity *sounds* like ([INSTRUMENTS.md](INSTRUMENTS.md)); this layer decides **when** each note happens, **how hard**, and **how long**. Reference code is in [reference/sketch_v1/perform.py](../reference/sketch_v1/perform.py) (`perform()`, `Feel`, `GROOVES`, `voice_lead()`). Annotations are parsed by [notation.py](../reference/sketch_v1/notation.py).
+[← SongMap](../README.md) · [All guides](../README.md#where-to-go-next) · Related: [Score format](COMPACT_FORMAT.md) · [Language reference](LANGUAGE.md)
+
+The gap between "MIDI" and "music" is mostly here. Instruments decide what a velocity *sounds* like ([INSTRUMENTS.md](INSTRUMENTS.md)); this layer decides **when** each note happens, **how hard**, and **how long**. The code is in [songmap/perform](../songmap/perform/) (`perform()`, `Feel`, `GROOVES`) and [songmap/theory/voicing.py](../songmap/theory/voicing.py) (`voice_lead()`). Annotations are parsed by [songmap/parse/notes.py](../songmap/parse/notes.py).
 
 ## 1. Pipeline
 
