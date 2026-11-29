@@ -15,6 +15,7 @@ gui = ["fastapi", "uvicorn"]
 plugin = ["dawdreamer"]
 sampler = ["soundfile"]
 dev = ["pytest", "httpx2"]           # httpx2: the Studio API tests (starlette TestClient)
+ui = ["playwright"]                      # tests/test_studio_ui.py: the Studio in a real browser
 textbook = ["playwright", "pypdf"]       # tools/textbook/pdf.py (uses the installed Chrome or Edge)
 
 [project.scripts]

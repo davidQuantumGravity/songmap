@@ -10,6 +10,39 @@ P0 setup ─► P1 core engine ─► P2 QA ─► P3 performance ─► P4 soun
                  └─► P7 GUI (G1–G3 can run in parallel from here)            └─► P6 compact + LLM tooling ─► P8 video helpers ─► P9 variety
 ```
 
+**Where things stand (2026-11-29)**
+
+The phases below are the original plan, kept for their how-to notes. What is built, checked against the code:
+
+| Phase | State |
+|---|---|
+| P0, P1 | Done. |
+| P2 QA | `qa.json`, `qa.png`, `review.json`, `songmap listen`. Not yet: the `qa:` block is read and printed but no rule is enforced; `contrast_pre`/`contrast_post` in `qa.json`; `songmap why`. |
+| P3 performance | Feel, grooves, humanize, motif transforms, `drop`/`stop`; continuous expression curves and recorded techniques. Not yet: MIDI export, `to=`. |
+| P4 sound and mix | Moods, insert chains, binaural layer, `preserve_contrast` mastering. Not yet: `glue=punchy` (same as `gentle`), return types other than reverb. |
+| P5 instruments | Synths, patches (modules, wires, formulas, waveguides), 210 optional sampled programs, sound blends. |
+| P6 language and tooling | Done: `.sm` language, `fmt`, `describe`, the songmap-compose skill. |
+| P7 Studio | Code, Conductor, piano roll, instruments, mixer, video designer, Harmony Library, AI Lab, new-song templates. Browser tests in `tests/test_studio_ui.py`. |
+| P8 video | `songmap video`, views and instrument panels. Not yet: `cues-from-video`, `cues-from-audio`, `mux`, the Remotion helper. |
+| P9 variety | Per-section meters, tempo ramps, golden modes. Not yet: groove extraction from reference loops, most KTH rules; only `impact`, `riser`, `zaps`, `stop` and `drop` events make sound. |
+| P10 golden harmony | G0–G3. Not yet: exact-φ tuning, `@chain` voicing, tension and harmonic entropy in QA. |
+| R1–R3 re-scores | Not started. |
+
+**Speed (2026-11-29).** Notes are synthesized in worker processes (`songmap/synth.py`; `--jobs`), and the Studio remakes only
+what an edit changed: notes, part stems, reverb returns and loudness readings (`RenderCache`). Mastering uses threads.
+Next: render only the looped bars for previews; mastering still runs on the whole song after every edit.
+
+**Next, in order**
+1. A listening pass: most finished songs are not reviewed by ear. A review queue in the Studio (play, rate, comment, next).
+2. MIDI export and import, MusicXML export.
+3. Recording an idea: a MIDI keyboard or a hummed line becomes an editable part.
+4. Video sync: `cues-from-video`, `cues-from-audio`, then the three re-scores.
+5. Easier to try: a PyPI release and a hosted listening page.
+6. Golden analysis: exact-φ tuning and a tension curve.
+
+<details>
+<summary>Earlier status notes (October 2026)</summary>
+
 **Status update (2026-10-22): feel, moods, ears and review**
 
 - **P3, partly done.**
@@ -47,6 +80,8 @@ P0 setup ─► P1 core engine ─► P2 QA ─► P3 performance ─► P4 soun
   - Pitch is float MIDI end to end, and all pitch-class math goes through `songmap/theory/tuning.py` (`steps_per_octave`, 12 for now).
   - `^`/`v` prefixes are reserved for P10's sixth-step accidentals: the parsers reject them with a message that says so.
 
+</details>
+
 ---
 
 ## P0: Project setup (≈0.5 session)
@@ -55,7 +90,7 @@ P0 setup ─► P1 core engine ─► P2 QA ─► P3 performance ─► P4 soun
 1. `git init`, a `.gitignore` (`build/`, `out/`, `*.wav` except `tests/golden/*.wav`, `__pycache__/`, `.venv/`, `node_modules/`), and a first commit of the docs and sketch.
 2. `pyproject.toml`:
    - Package `songmap`, Python ≥ 3.12.
-   - Deps: `numpy scipy numba pyyaml mido matplotlib`.
+   - Deps: `numpy scipy numba pyyaml matplotlib`.
    - Extras: `gui = [fastapi, uvicorn]`, `plugin = [dawdreamer]`, `sampler = [soundfile]`, `dev = [pytest]`.
    - Console script `songmap = songmap.cli:main`.
 3. `python -m venv .venv`, then `pip install -e .[dev,gui]`.
