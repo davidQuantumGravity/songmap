@@ -55,7 +55,7 @@ def remix(r, old: dict[str, dict], new: dict[str, dict], mute=(), solo=()) -> np
     from ..arrange.expand import seed_for
     from ..mix.fx import convolve, reverb_ir
     from ..mix.inserts import apply_chain
-    from ..mix.master import master, master_clean, master_legacy
+    from ..mix.master import master_song
     from ..render import _add
     song = r.arrangement.song
     ens = r.arrangement.ensemble
@@ -93,12 +93,7 @@ def remix(r, old: dict[str, dict], new: dict[str, dict], mute=(), solo=()) -> np
         mix += wet
     if (new.get("master") or {}).get("inserts"):
         mix = apply_chain(mix, new["master"]["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert")})
-    mode = r.stats.get("master") or song.master.mode
-    if mode == "legacy":
-        return master_legacy(mix)
-    if mode == "clean":
-        return master_clean(mix, song.master.ceiling_db)
-    return master(mix, song.master.target_lufs, song.master.ceiling_db, glue=song.master.glue != "none")
+    return master_song(r.arrangement, mix, r.stats.get("master"))
 
 
 # ---------------------------------------------------------------------------------------------- text edits

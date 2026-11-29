@@ -81,7 +81,7 @@ tests/
   test_instruments.py (renders, velocity timbre, pitch, clicks, speed)
   test_perform.py test_voicing.py test_mix.py test_loudness.py
   golden/                 # event-list hashes + metric snapshots for examples/*.sm
-pyproject.toml            # deps: numpy scipy numba pyyaml mido matplotlib; extras: gui=[fastapi uvicorn], plugin=[dawdreamer], sampler=[soundfile]
+pyproject.toml            # deps: numpy scipy numba pyyaml matplotlib; extras: gui=[fastapi uvicorn], plugin=[dawdreamer], sampler=[soundfile]
 ```
 
 ## 3. Data flow
@@ -159,7 +159,7 @@ Styles are matched by name per role. Unknown names list the valid ones. `songmap
 1. Run the glue compressor **slowly** (attack 30 ms, release 200 ms, ratio 2, knee 8 dB) or skip it (`glue: none`).
 2. Measure each section's loudness *before* mastering (`pre[s]`).
 3. Normalize the whole song to target, then limit.
-4. Re-measure (`post[s]`). If any adjacent-section contrast shrank by more than `preserve_contrast` dB, apply a slow section-level gain ride (±2 dB max, 1-bar ramps) that restores the pre-master contrast, then re-limit.
+4. Re-measure (`post[s]`). If any adjacent-section contrast shrank by more than `preserve_contrast` dB, apply a slow section-level gain ride (±2 dB max, 1-bar ramps; `mix/master.py`, `standard` master only) that restores the pre-master contrast, then re-limit.
 5. Use a true-peak limiter at 4× oversampling (`resample_poly`), with a 5 ms lookahead, ceiling −1 dBTP.
 
 `qa.json` reports `contrast_pre` and `contrast_post` per adjacent section pair, so the LLM can see whether the master ate the dynamics.

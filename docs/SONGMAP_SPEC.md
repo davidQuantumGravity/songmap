@@ -322,7 +322,7 @@ master:
   target_lufs: -14
   ceiling_db: -1          # true peak
   glue: gentle            # none | gentle | punchy
-  preserve_contrast: 4    # dB of section-to-section loudness range to protect (see DESIGN §6)
+  preserve_contrast: 1    # the most dB of contrast between neighbouring sections mastering may take (ENGINE §6)
 ```
 
 ## 11. QA rules

@@ -22,7 +22,7 @@ from .instruments.dsp import SR, as_stereo, n_samples, pan_mono, undb
 from .instruments.sampler.library import licenses_md
 from .mix.fx import convolve, reverb_ir, sidechain_env
 from .mix.inserts import apply_chain
-from .mix.master import master, master_clean, master_legacy
+from .mix.master import master_song
 from .mix.parallel import blocks
 from .model import Song
 from .perform.pipeline import GATE
@@ -337,12 +337,7 @@ def render(song: Song, *, master_mode: str | None = None, log=None, note_cache: 
     if (ens.mix.get("master") or {}).get("inserts"):  # the master's insert chain, before mastering
         mix = apply_chain(mix, ens.mix["master"]["inserts"], {"tempo": song.tempo, "seed": seed_for(song.seed, "insert")})
     mode = master_mode or song.master.mode
-    if mode == "legacy":
-        out = master_legacy(mix)
-    elif mode == "clean":
-        out = master_clean(mix, song.master.ceiling_db)
-    else:
-        out = master(mix, song.master.target_lufs, song.master.ceiling_db, glue=song.master.glue != "none")
+    out = master_song(arr, mix, mode)
     stats = {"seconds": round(time.time() - t0, 2), "notes_rendered": rendered, "cache_hits": hits,
              "audio_seconds": round(n / SR, 3), "master": mode, "digest": arr.digest(),
              "performed": played is not arr.parts, "played_digest": played_digest(played)}
