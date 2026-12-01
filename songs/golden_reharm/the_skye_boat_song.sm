@@ -1,0 +1,75 @@
+# The Skye Boat Song: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
+# Scottish traditional. Bars 1-32,1-16 of the OpenEWLD lead sheet.
+# The same arrangement each time; only the harmony changes. `touched` never alters the melody.
+#   touched  bar  3.67  pair      Ag - vDg/A
+#   touched  bar  4.67  cadence   vBbT13/D - vGg/D
+#   touched  bar  6.67  strict    ^C#g
+#   touched  bar  8.33  cadence   vBbT13/D - vGg/D
+#   touched  bar 11.67  pair      Ag - vDg/A
+#   touched  bar 12.67  cadence   vBbT13/D - vGg/D
+#   touched  bar 16.33  colour    Gg
+#   touched  bar 18.33  colour    vEg
+#   touched  bar 20.67  strict    Eg
+#   touched  bar 26.33  colour    vEg
+#   touched  bar 28.67  strict    Eg
+#   touched  bar 31.67  strict    vEbg
+#   touched  bar 32.67  cadence   vBbT13/D - vGg/D
+#   touched  bar 35.67  pair      Ag - vDg/A
+#   touched  bar 36.67  cadence   vBbT13/D - vGg/D
+#   touched  bar 38.67  strict    ^C#g
+#   touched  bar 40.33  cadence   vBbT13/D - vGg/D
+#   touched  bar 43.67  pair      Ag - vDg/A
+#   touched  bar 44.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar  1.67  colour    Gg   (melody bends: 1)
+#   steeped  bar  2.67  strict    Eg   (melody bends: 2)
+#   steeped  bar  3.67  pair      Ag - vDg/A
+#   steeped  bar  4.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar  5.67  strict    vCg/G   (melody bends: 1)
+#   steeped  bar  6.67  strict    vC#g   (melody bends: 1)
+#   steeped  bar  8.33  cadence   vBbT13/D - vGg/D
+#   steeped  bar  9.67  colour    Gg   (melody bends: 1)
+#   steeped  bar 10.67  strict    Eg   (melody bends: 2)
+#   steeped  bar 11.67  pair      Ag - vDg/A
+#   steeped  bar 12.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar 13.67  colour    Gg   (melody bends: 1)
+#   steeped  bar 14.67  colour    vEg   (melody bends: 1)
+#   steeped  bar 16.33  colour    Gg
+#   steeped  bar 18.33  colour    vEg
+#   steeped  bar 19.67  colour    vAg   (melody bends: 1)
+#   steeped  bar 20.67  strict    Eg
+#   steeped  bar 22.00  colour    vEg   (melody bends: 1)
+#   steeped  bar 26.33  colour    vEg
+#   steeped  bar 27.67  colour    vAg   (melody bends: 1)
+#   steeped  bar 28.67  strict    Eg
+#   steeped  bar 30.00  colour    vEg   (melody bends: 1)
+#   steeped  bar 31.67  strict    vEbg
+#   steeped  bar 32.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar 33.67  colour    Gg   (melody bends: 1)
+#   steeped  bar 34.67  strict    Eg   (melody bends: 2)
+#   steeped  bar 35.67  pair      Ag - vDg/A
+#   steeped  bar 36.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar 37.67  strict    vCg/G   (melody bends: 1)
+#   steeped  bar 38.67  strict    vC#g   (melody bends: 1)
+#   steeped  bar 40.33  cadence   vBbT13/D - vGg/D
+#   steeped  bar 41.67  colour    Gg   (melody bends: 1)
+#   steeped  bar 42.67  strict    Eg   (melody bends: 2)
+#   steeped  bar 43.67  pair      Ag - vDg/A
+#   steeped  bar 44.67  cadence   vBbT13/D - vGg/D
+#   steeped  bar 45.67  colour    Gg   (melody bends: 1)
+#   steeped  bar 46.67  colour    vEg   (melody bends: 1)
+song "The Skye Boat Song (golden)" 96 3/4 G fps=30 seed=1 tail=4 tuning=36edo
+inst melody=sampler/violins(attack=.05, release_mul=.13) chords=sampler/folk_harp(release_mul=.16) bass=sampler/upright_bass
+plain_tune = {notes: "d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d1.@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d2.@77 g@83 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 a4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 g2@83 f#4@75 e1.@80 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 a4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 g2@83 f#4@75 e2.@80 d@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d1.@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d2.@77 g@83"}
+plain_bass = {notes: "g---2.@76 | b---@76 | c--@76 | d--@76 | g---@76 | c--@76 | d--@76 | d--@64 | g---@76 | b---@76 | c--@76 | d--@76 | g---@76 | e--@76 | g---@76 | g---@64 | e--@76 | e--@64 | a---@76 | f#--@76 | e--@76 | e--2@64 b---4@76 | e--2.@76 | e--@64 | e--@64 | e--@64 | a---@76 | f#--@76 | e--@76 | e--2@64 b---4@76 | e--2.@76 | d--@76 | g---@76 | b---@76 | c--@76 | d--@76 | g---@76 | c--@76 | d--@76 | d--@64 | g---@76 | b---@76 | c--@76 | d--@76 | g---@76 | e--@76 | g---@76 | g---@64"}
+prog plain_prog "G:1 Em/B:1 Am/C:1 D7:1 G:1 C:1 D7:2 G:1 Em/B:1 Am/C:1 D7:1 G:1 Em:1 G:2 Em:2 Am:1 Gbm7b5:1 Em:1.66666667 B:0.33333333 Em:4 Am:1 Gbm7b5:1 Em:1.66666667 B:0.33333333 Em:1 D7:1 G:1 Em/B:1 Am/C:1 D7:1 G:1 C:1 D7:2 G:1 Em/B:1 Am/C:1 D7:1 G:1 Em:1 G:2"
+touched_tune = {notes: "d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d1.@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d2.@77 g@83 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 a4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 g2@83 f#4@75 e1.@80 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 a4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 g2@83 f#4@75 e2.@80 d@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d1.@77 d4.@77 e8@73 d4@71 g2@83 g8@76 g@76 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 b4@81 e2@80 e4@73 d2.@77 g@83"}
+touched_bass = {notes: "g---2.@76 | b---@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2.@76 | c--2@76 ^c#--4@76 | d--2.@76 | d--4@64 d--@76 d--@76 | g---2.@76 | b---@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2.@76 | e--@76 | g---@76 | g---4@64 g---2@76 | e--2.@76 | e--4@64 ve--2@76 | a---2.@76 | f#--2@76 e--4@76 | e--2.@76 | e--2@64 b---4@76 | e--2.@76 | e--@64 | e--@64 | e--4@64 ve--2@76 | a---2.@76 | f#--2@76 e--4@76 | e--2.@76 | e--2@64 b---4@76 | e--2@76 veb--4@76 | d--2@76 d--8@76 d--@76 | g---2.@76 | b---@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2.@76 | c--2@76 ^c#--4@76 | d--2.@76 | d--4@64 d--@76 d--@76 | g---2.@76 | b---@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2.@76 | e--@76 | g---@76 | g---@64"}
+prog touched_prog "G:1 Em/B:1 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:1 C:0.66666667 ^C#g:0.33333333 D7:1.33333333 vBbT13/D:0.33333333 vGg/D:0.33333333 G:1 Em/B:1 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:1 Em:1 G:1.33333333 Gg:0.66666667 Em:1.33333333 vEg:0.66666667 Am:1 Gbm7b5:0.66666667 Eg:0.33333333 Em:1.66666667 B:0.33333333 Em:3.33333333 vEg:0.66666667 Am:1 Gbm7b5:0.66666667 Eg:0.33333333 Em:1.66666667 B:0.33333333 Em:0.66666667 vEbg:0.33333333 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:1 Em/B:1 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:1 C:0.66666667 ^C#g:0.33333333 D7:1.33333333 vBbT13/D:0.33333333 vGg/D:0.33333333 G:1 Em/B:1 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:1 Em:1 G:2"
+steeped_tune = {notes: "d4.@77 e8@73 ^d4@72 g2@83 vab8@77 vab@77 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 vc+4@81 e2@80 ^e4@74 d1.@77 d4.@77 e8@73 ^d4@72 g2@83 vab8@77 vab@77 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 vb4@80 e2@80 ve4@73 d2.@77 g@83 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 va4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 ^g2@83 f#4@75 e1.@80 b4.@87 g8@76 b4@81 b2@87 b4@81 a4.@85 e8@73 va4@78 a2@85 a4@78 g4.@83 e8@73 g4@76 ^g2@83 f#4@75 e2.@80 d@77 d4.@77 e8@73 ^d4@72 g2@83 vab8@77 vab@77 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 vc+4@81 e2@80 ^e4@74 d1.@77 d4.@77 e8@73 ^d4@72 g2@83 vab8@77 vab@77 a4.@85 b8@81 a4@78 d+2.@90 b4.@87 a8@78 vb4@80 e2@80 ve4@73 d2.@77 g@83"}
+steeped_bass = {notes: "g---2@76 g---4@76 | b---2@76 e--4@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2@76 g---4@76 | c--2@76 vc#--4@76 | d--2.@76 | d--4@64 d--@76 d--@76 | g---2@76 g---4@76 | b---2@76 e--4@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2@76 g---4@76 | e--2@76 ve--4@76 | g---2.@76 | g---4@64 g---2@76 | e--2.@76 | e--4@64 ve--2@76 | a---@76 va---4@76 | f#--2@76 e--4@76 | e--2.@76 | ve--2@76 b---4@76 | e--2.@76 | e--@64 | e--@64 | e--4@64 ve--2@76 | a---@76 va---4@76 | f#--2@76 e--4@76 | e--2.@76 | ve--2@76 b---4@76 | e--2@76 veb--4@76 | d--2@76 d--8@76 d--@76 | g---2@76 g---4@76 | b---2@76 e--4@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2@76 g---4@76 | c--2@76 vc#--4@76 | d--2.@76 | d--4@64 d--@76 d--@76 | g---2@76 g---4@76 | b---2@76 e--4@76 | c--2@76 a---8@76 a---@76 | d--2@76 d--8@76 d--@76 | g---2@76 g---4@76 | e--2@76 ve--4@76 | g---2.@76 | g---@64"}
+prog steeped_prog "G:0.66666667 Gg:0.33333333 Em/B:0.66666667 Eg:0.33333333 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:0.66666667 vCg/G:0.33333333 C:0.66666667 vC#g:0.33333333 D7:1.33333333 vBbT13/D:0.33333333 vGg/D:0.33333333 G:0.66666667 Gg:0.33333333 Em/B:0.66666667 Eg:0.33333333 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:0.66666667 Gg:0.33333333 Em:0.66666667 vEg:0.33333333 G:1.33333333 Gg:0.66666667 Em:1.33333333 vEg:0.66666667 Am:0.66666667 vAg:0.33333333 Gbm7b5:0.66666667 Eg:0.33333333 Em:1 vEg:0.66666667 B:0.33333333 Em:3.33333333 vEg:0.66666667 Am:0.66666667 vAg:0.33333333 Gbm7b5:0.66666667 Eg:0.33333333 Em:1 vEg:0.66666667 B:0.33333333 Em:0.66666667 vEbg:0.33333333 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:0.66666667 Gg:0.33333333 Em/B:0.66666667 Eg:0.33333333 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:0.66666667 vCg/G:0.33333333 C:0.66666667 vC#g:0.33333333 D7:1.33333333 vBbT13/D:0.33333333 vGg/D:0.33333333 G:0.66666667 Gg:0.33333333 Em/B:0.66666667 Eg:0.33333333 Am/C:0.66666667 Ag:0.16666667 vDg/A:0.16666667 D7:0.66666667 vBbT13/D:0.16666667 vGg/D:0.16666667 G:0.66666667 Gg:0.33333333 Em:0.66666667 vEg:0.33333333 G:2"
+plain    48 | melody:plain_tune chords:hold(voices=4, range=[52,70]) bass:plain_bass prog=plain_prog dyn=mp
+touched  48 | melody:touched_tune chords:hold(voices=4, range=[52,70]) bass:touched_bass prog=touched_prog dyn=mp
+steeped  48 | melody:steeped_tune chords:hold(voices=4, range=[52,70]) bass:steeped_bass prog=steeped_prog dyn=mp
+mix melody 8.52 hall=.22 | chords 7.05 hall=.18 | bass 7.61 hall=.06
+master standard lufs=-18 glue=none

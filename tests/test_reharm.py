@@ -85,6 +85,16 @@ def test_clip_and_transpose():
         TWINKLE.clip(3, 9)
 
 
+def test_cut_plays_ranges_one_after_another_and_can_settle_the_ending():
+    s = TWINKLE.cut("1-2, 4-4")
+    assert s.bars == 3 and s.spans()[-2:] == [(8, 10, "G7"), (10, 12, "C")] and s.melody[-1] == Tone(10, 2, 60)
+    assert TWINKLE.cut("1-4,1-4").bars == 8
+    assert TWINKLE.cut("1-4", end="C").chords[-1] == (12.0, "C")
+    for bad in ("four", "1-2,", "3-9", ""):
+        with pytest.raises(SongError):
+            TWINKLE.cut(bad)
+
+
 # ------------------------------------------------------------------------------------------------ golden choices
 def test_plain_is_the_tune_as_written():
     p = golden.reharmonize(TWINKLE, "plain")
@@ -184,4 +194,4 @@ def test_the_command(tmp_path, capsys):
     assert expand(parse_text(out.read_text(encoding="utf-8"), "x.sm")).timeline.total_bars == 12
     assert main(args) == 2                                             # it doesn't overwrite
     assert main([*args, "--force"]) == 0
-    assert main([*args[:-1], "four"]) == 2
+    assert main([*args[:-1], "four"]) == 1                              # a song error, said plainly

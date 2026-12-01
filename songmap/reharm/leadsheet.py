@@ -90,6 +90,26 @@ class LeadSheet:
         ch = ([(0.0, before[-1][1])] if before else []) + [(x - a, s) for x, s in self.chords if a + 1e-6 < x < b - 1e-6]
         return replace(self, bars=last - first + 1, melody=mel, chords=ch, pickup=0.0)
 
+    def cut(self, spec: str, end: str | None = None) -> "LeadSheet":
+        """Bars by ranges played one after another: "1-30,33-34" skips a first ending, "1-32,1-16" goes back.
+        `end` replaces the last bar's chords with one (a turnaround with the tune's own last chord)."""
+        out = None
+        for r in spec.split(","):
+            m = re.fullmatch(r"\s*(\d+)\s*-\s*(\d+)\s*", r)
+            if not m:
+                raise SongError(f"bars must look like 1-16 or 1-30,33-34, not {spec}")
+            c = self.clip(int(m[1]), int(m[2]))
+            if out is None:
+                out = c
+                continue
+            at = out.beats
+            out = replace(out, bars=out.bars + c.bars, melody=out.melody + [replace(t, beat=t.beat + at) for t in c.melody],
+                          chords=out.chords + [(b + at, s) for b, s in c.chords])
+        if end:
+            at = out.beats - out.bar_beats
+            out = replace(out, chords=[x for x in out.chords if x[0] < at - 1e-6] + [(at, end)])
+        return out
+
     def transpose(self, semitones: int) -> "LeadSheet":
         if not semitones:
             return self

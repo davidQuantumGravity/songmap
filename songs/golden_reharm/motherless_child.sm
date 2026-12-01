@@ -1,0 +1,25 @@
+# Motherless Child: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
+# spiritual. Bars 1-20 of the OpenEWLD lead sheet.
+# The same arrangement each time; only the harmony changes. `touched` never alters the melody.
+#   touched  bar  2.88  colour    vAg
+#   touched  bar  9.50  neighbour vAg
+#   steeped  bar  2.50  colour    vAg   (melody bends: 1)
+#   steeped  bar  3.75  colour    Eg   (melody bends: 1)
+#   steeped  bar  7.75  colour    Eg   (melody bends: 1)
+#   steeped  bar  9.50  neighbour vAg
+song "Motherless Child (golden)" 66 4/4 C fps=30 seed=1 tail=4 tuning=36edo
+inst melody=sampler/trumpet_harmon_mute chords=sampler/rhodes_vibrato bass=sampler/upright_bass
+plain_tune = {notes: "e+4@90 e+2@84 c+4@80 e+2.@90 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 e+4@90 d+2@82 c+4@80 d+2.@88 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 e+4@90 e+2@84 e+4@84 e+2.@90 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 c+@86 a4@83 e2@71 a4@76 b1@85 c+@86 c+@86 a4@83 e2@71 a4@76 a1.@83 r2"}
+plain_bass = {notes: "a---2@76 a---@64 | a---@64 a---@64 | e--@76 e--@64 | a---@76 a---@64 | e--@76 e--@64 | e--@64 e--@64 | e--@64 e--@64 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | e--@76 e--@64 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64"}
+prog plain_prog "Am:2 E7:1 Am:1 E7:3 Am:7 E:1 Am:5"
+touched_tune = {notes: "e+4@90 e+2@84 c+4@80 e+2.@90 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 e+4@90 d+2@82 c+4@80 d+2.@88 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 e+4@90 e+2@84 e+4@84 e+2.@90 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 c+@86 a4@83 e2@71 a4@76 b1@85 c+@86 c+@86 a4@83 e2@71 a4@76 a1.@83 r2"}
+touched_bass = {notes: "a---2@76 a---@64 | a---@64 a---4.@64 va---8@76 | e--2@76 e--@64 | a---@76 a---@64 | e--@76 e--@64 | e--@64 e--@64 | e--@64 e--@64 | a---@76 a---@64 | a---@64 va---@76 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | e--@76 e--@64 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64"}
+prog touched_prog "Am:1.875 vAg:0.125 E7:1 Am:1 E7:3 Am:1.5 vAg:0.5 Am:5 E:1 Am:5"
+steeped_tune = {notes: "e+4@90 e+2@84 c+4@80 e+2.@90 ^c+8@80 d+@82 e+4@90 d+2@82 ^b4@79 a1@83 e+4@90 d+2@82 c+4@80 d+2.@88 c+8@80 d+@82 e+4@90 d+2@82 ^b4@79 a1@83 e+4@90 e+2@84 e+4@84 e+2.@90 c+8@80 d+@82 e+4@90 d+2@82 c+4@80 a1@83 c+@86 a4@83 e2@71 a4@76 b1@85 c+@86 c+@86 a4@83 e2@71 a4@76 a1.@83 r2"}
+steeped_bass = {notes: "a---2@76 a---@64 | a---@64 va---@76 | e--@76 e--4@64 e--@76 | a---2@76 a---@64 | e--@76 e--@64 | e--@64 e--@64 | e--@64 e--4@64 e--@76 | a---2@76 a---@64 | a---@64 va---@76 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | e--@76 e--@64 | a---@76 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64 | a---@64 a---@64"}
+prog steeped_prog "Am:1.5 vAg:0.5 E7:0.75 Eg:0.25 Am:1 E7:2.75 Eg:0.25 Am:1.5 vAg:0.5 Am:5 E:1 Am:5"
+plain    20 | melody:plain_tune chords:hold(voices=4, range=[52,70]) bass:plain_bass prog=plain_prog dyn=mp
+touched  20 | melody:touched_tune chords:hold(voices=4, range=[52,70]) bass:touched_bass prog=touched_prog dyn=mp
+steeped  20 | melody:steeped_tune chords:hold(voices=4, range=[52,70]) bass:steeped_bass prog=steeped_prog dyn=mp
+mix melody 2.08 hall=.22 | chords -8.05 hall=.18 | bass 13.53 hall=.06
+master standard lufs=-18 glue=none

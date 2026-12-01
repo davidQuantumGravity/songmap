@@ -1,13 +1,18 @@
-# O Mio Babbino Caro: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
-# Giacomo Puccini, Gianni Schicchi, 1918. Lead sheet from OpenEWLD.
+# O mio babbino caro: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
+# Puccini, 1918. Bars 1-27 of the OpenEWLD lead sheet.
 # The same arrangement each time; only the harmony changes. `touched` never alters the melody.
 #   touched  bar  3.50  colour    Abg
 #   touched  bar  5.25  strict    Bbg/Eb
 #   touched  bar  6.50  strict    vBbg/F
 #   touched  bar  9.25  colour    Abg
 #   touched  bar 11.75  colour    Abg
-#   touched  bar 13.75  colour    Ebg
 #   touched  bar 14.75  colour    vFg
+#   touched  bar 16.75  strict    Fg
+#   touched  bar 17.75  strict    vAbg/Eb
+#   touched  bar 20.00  strict    vEbg/Bb
+#   touched  bar 23.75  colour    Abg
+#   touched  bar 24.50  strict    vC#g/Ab
+#   touched  bar 25.75  colour    vBbg
 #   steeped  bar  1.50  colour    Abg   (melody bends: 1)
 #   steeped  bar  2.50  colour    Abg   (melody bends: 1)
 #   steeped  bar  3.50  colour    Abg
@@ -26,19 +31,33 @@
 #   steeped  bar 14.75  colour    vFg
 #   steeped  bar 15.25  colour    Dbg
 #   steeped  bar 15.75  colour    vBbg
-song "O Mio Babbino Caro (golden)" 72 6/8 Ab fps=30 seed=1 tail=4 tuning=36edo
+#   steeped  bar 16.50  strict    Fg   (melody bends: 1)
+#   steeped  bar 17.25  strict    vEbg/Bb
+#   steeped  bar 17.75  strict    vAbg/Eb
+#   steeped  bar 18.25  strict    vC#g/Ab
+#   steeped  bar 18.75  colour    Dbg
+#   steeped  bar 20.00  strict    Bbg   (melody bends: 2)
+#   steeped  bar 20.75  colour    Ebg   (melody bends: 1)
+#   steeped  bar 21.50  colour    Abg   (melody bends: 1)
+#   steeped  bar 22.50  colour    Abg   (melody bends: 1)
+#   steeped  bar 23.25  colour    Abg   (melody bends: 1)
+#   steeped  bar 23.75  colour    Abg
+#   steeped  bar 24.50  strict    vC#g/Ab
+#   steeped  bar 25.25  colour    Dbg
+#   steeped  bar 25.75  strict    Ag   (melody bends: 1)
+song "O mio babbino caro (golden)" 72 6/8 Ab fps=30 seed=1 tail=4 tuning=36edo
 inst melody=sampler/violins(attack=.05, release_mul=.13) chords=sampler/violas(attack=.06, release_mul=.12) bass=sampler/cello(attack=.05, release_mul=.12)
-plain_tune = {notes: "ab8@81 ab@75 ab@75 c+4@78 g8@74 | f4.@79 eb@71 | ab8@81 bb@76 c+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 c+8@78 | eb+4@86 bb8@76 c#+4@79 c+8@78 | ab4.@81 ab@75 | ab8@81 bb@76 c+@78 ab4@75 g8@74 | bb4.@83 bb4@76 eb8@71 | ab4.@81 c+8@78 ab@75 g@74 | f4.@79 eb@71 | ab8@81 bb@76 c+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 f+8@82 | ab+4@90 f+8@82 eb+4@80 c#+8@79 | eb+4.@86 c+@78 | ab8@81 bb@76 c+@78 ab4@75 f8@73 | ab4.@81 ab8@75 r f+@82"}
-plain_bass = {notes: "ab---4.@76 ab---@64 | c--@76 c--@64 | ab---@76 ab---@64 | c--@76 ab---@76 | eb--@76 bb---@76 | f--@76 f--@64 | bb---@76 bb---@64 | eb--@76 eb--4@64 eb--8@76 | ab---4.@76 eb--@76 | c--@76 c--@64 | ab---@76 eb--@76 | c--@76 ab---@76 | c#--@76 bb---@76 | c--@76 f--@76 | c#--@76 bb---@76 | f--@76 f--@64"}
-prog plain_prog "Ab:1 Ab/C:1 Ab:1 Ab/C:0.5 Ab:0.5 Eb:0.5 Bbm7:0.5 Fm:1 Bb9:1 Eb:0.83333333 Eb7:0.16666667 Ab:0.5 Ab/Eb:0.5 Ab/C:1 Ab:0.5 Ab/Eb:0.5 Ab/C:0.5 Ab:0.5 Db:0.5 Eb7/Bb:0.5 Cm:0.5 Fm:0.5 Db:0.5 Bbm7:0.5 Fm:1"
-touched_tune = {notes: "ab8@81 ab@75 ab@75 c+4@78 g8@74 | f4.@79 eb@71 | ab8@81 bb@76 c+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 c+8@78 | eb+4@86 bb8@76 c#+4@79 c+8@78 | ab4.@81 ab@75 | ab8@81 bb@76 c+@78 ab4@75 g8@74 | bb4.@83 bb4@76 eb8@71 | ab4.@81 c+8@78 ab@75 g@74 | f4.@79 eb@71 | ab8@81 bb@76 c+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 f+8@82 | ab+4@90 f+8@82 eb+4@80 c#+8@79 | eb+4.@86 c+@78 | ab8@81 bb@76 c+@78 ab4@75 f8@73 | ab4.@81 ab8@75 r f+@82"}
-touched_bass = {notes: "ab---4.@76 ab---@64 | c--@76 c--@64 | ab---@76 ab---@76 | c--@76 ab---@76 | eb--8.@76 eb--@76 bb---4.@76 | f--@76 f--@76 | bb---@76 bb---@64 | eb--@76 eb--4@64 eb--8@76 | ab---8.@76 ab---@76 eb--4.@76 | c--@76 c--@64 | ab---@76 eb--8.@76 ab---@76 | c--4.@76 ab---@76 | c#--@76 bb---8.@76 eb--@76 | c--4.@76 f--8.@76 vf--@76 | c#--4.@76 bb---@76 | f--@76 f--@64"}
-prog touched_prog "Ab:1 Ab/C:1 Ab:0.5 Abg:0.5 Ab/C:0.5 Ab:0.5 Eb:0.25 Bbg/Eb:0.25 Bbm7:0.5 Fm:0.5 vBbg/F:0.5 Bb9:1 Eb:0.83333333 Eb7:0.16666667 Ab:0.25 Abg:0.25 Ab/Eb:0.5 Ab/C:1 Ab:0.5 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Ab:0.5 Db:0.5 Eb7/Bb:0.25 Ebg:0.25 Cm:0.5 Fm:0.25 vFg:0.25 Db:0.5 Bbm7:0.5 Fm:1"
-steeped_tune = {notes: "ab8@81 ab@75 ab@75 vc+4@78 g8@74 | f4.@79 ^eb@71 | ab8@81 bb@76 c+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 ^b8@77 | eb+4@86 bb8@76 c#+4@79 c+8@78 | ab4.@81 va@75 | ab8@81 bb@76 c+@78 ab4@75 ^f#8@74 | bb4.@83 bb4@76 eb8@71 | ab4.@81 c+8@78 ab@75 g@74 | f4.@79 ^eb@71 | ab8@81 bb@76 vc+@78 ab4@75 ab+8@84 | eb+4.@86 eb+4@80 ^e+8@81 | ab+4@90 ^f+8@82 eb+4@80 c#+8@79 | eb+4.@86 c+@78 | ab8@81 bb@76 c+@78 ab4@75 f8@73 | ab4.@81 ab8@75 r f+@82"}
-steeped_bass = {notes: "ab---4.@76 ab---@76 | c--@76 ab---@76 | ab---@76 ab---@76 | c--@76 ab---8.@76 vab---@76 | eb--@76 eb--@76 bb---4.@76 | f--@76 f--@76 | bb---@76 bb---8.@76 bb---@76 | eb--4.@76 eb--4@64 eb--8@76 | ab---8.@76 ab---@76 eb--@76 ab---@76 | c--4.@76 ab---@76 | ab---8.@76 ab---@76 eb--@76 ab---@76 | c--4.@76 ab---8.@76 ab---@76 | c#--@76 vd--@76 bb---@76 eb--@76 | c--4.@76 f--8.@76 vf--@76 | c#--@76 c#--@76 bb---@76 vbb---@76 | f--4.@76 f--@64"}
-prog steeped_prog "Ab:0.5 Abg:0.5 Ab/C:0.5 Abg:0.5 Ab:0.5 Abg:0.5 Ab/C:0.5 Ab:0.25 vAbg:0.25 Eb:0.25 Bbg/Eb:0.25 Bbm7:0.5 Fm:0.5 Fg:0.5 Bb9:0.5 vF#T13/Bb:0.25 vEbg/Bb:0.25 Eb:0.83333333 Eb7:0.16666667 Ab:0.25 Abg:0.25 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Abg:0.5 Ab:0.25 Abg:0.25 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Ab:0.25 vC#g/Ab:0.25 Db:0.25 vDg:0.25 Eb7/Bb:0.25 Ebg:0.25 Cm:0.5 Fm:0.25 vFg:0.25 Db:0.25 Dbg:0.25 Bbm7:0.25 vBbg:0.25 Fm:1"
-plain    16 | melody:plain_tune chords:hold(voices=4, range=[52,72]) bass:plain_bass prog=plain_prog dyn=mp
-touched  16 | melody:touched_tune chords:hold(voices=4, range=[52,72]) bass:touched_bass prog=touched_prog dyn=mp
-steeped  16 | melody:steeped_tune chords:hold(voices=4, range=[52,72]) bass:steeped_bass prog=steeped_prog dyn=mp
-mix melody 10.25 hall=.22 | chords -5.84 hall=.18 | bass 3.88 hall=.06
+plain_tune = {notes: "ab8@82 ab@75 ab@75 c+4@77 g8@75 | f4.@80 eb@73 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 c+8@77 | eb+4@85 bb8@76 c#+4@78 c+8@77 | ab4.@82 ab@75 | ab8@82 bb@76 c+@77 ab4@75 g8@75 | bb4.@83 bb4@76 eb8@73 | ab4.@82 c+8@77 ab@75 g@75 | f4.@80 eb@73 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 f+8@80 | ab+4@88 f+8@80 eb+4@79 c#+8@78 | eb+4.@85 c+@77 | ab8@82 bb@76 c+@77 ab4@75 f8@74 | ab4.@82 ab8@75 r f+@80 | ab+4@88 f+8@80 eb+4@79 c#+8@78 | ab+4@88 eb+8@79 c#+4@78 c+8@77 | f+2.@86 | f+4@86 c#+8@78 c+4@77 bb8@76 | ab4.@82 c++4@84 g+8@81 | f+4.@86 eb+@79 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+2.@85 | ab8@82 bb@76 c+@77 ab4@75 f8@74 | ab4@82 r8. c16@71 eb@73 ab@75 c+@77 eb+@79 | ab+2@88 r4"}
+plain_bass = {notes: "ab---4.@76 ab---@64 | c--@76 c--@64 | ab---@76 ab---@64 | c--@76 ab---@76 | eb--@76 bb---@76 | f--@76 f--@64 | bb---@76 bb---@64 | eb--@76 eb--4@64 eb--8@76 | ab---4.@76 eb--@76 | c--@76 c--@64 | ab---@76 eb--@76 | c--@76 ab---@76 | c#--@76 bb---@76 | c--@76 f--@76 | c#--@76 bb---@76 | f--@76 f--@64 | bb---@76 eb--@76 | c--@76 f--@76 | bb---@76 bb---@64 | bb---@64 eb--@76 | ab---@76 ab---@64 | c--@76 c--@64 | ab---@76 eb--@76 | c--@76 c--@64 | c#--@76 bb---@76 | ab---@76 ab---@64 | ab---@64 ab---@64"}
+prog plain_prog "Ab:1 Ab/C:1 Ab:1 Ab/C:0.5 Ab:0.5 Eb:0.5 Bbm7:0.5 Fm:1 Bb9:1 Eb:0.83333333 Eb7:0.16666667 Ab:0.5 Ab/Eb:0.5 Ab/C:1 Ab:0.5 Ab/Eb:0.5 Ab/C:0.5 Ab:0.5 Db:0.5 Eb7/Bb:0.5 Cm:0.5 Fm:0.5 Db:0.5 Bbm7:0.5 Fm:1 Bbm7:0.5 Eb:0.5 Ab/C:0.5 Db/F:0.5 Bbm9:1.5 Eb:0.5 Ab:1 Ab/C:1 Ab:0.5 Ab/Eb:0.5 Ab/C:1 Db:0.5 Bbm7:0.5 Ab:2"
+touched_tune = {notes: "ab8@82 ab@75 ab@75 c+4@77 g8@75 | f4.@80 eb@73 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 c+8@77 | eb+4@85 bb8@76 c#+4@78 c+8@77 | ab4.@82 ab@75 | ab8@82 bb@76 c+@77 ab4@75 g8@75 | bb4.@83 bb4@76 eb8@73 | ab4.@82 c+8@77 ab@75 g@75 | f4.@80 eb@73 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 f+8@80 | ab+4@88 f+8@80 eb+4@79 c#+8@78 | eb+4.@85 c+@77 | ab8@82 bb@76 c+@77 ab4@75 f8@74 | ab4.@82 ab8@75 r f+@80 | ab+4@88 f+8@80 eb+4@79 c#+8@78 | ab+4@88 eb+8@79 c#+4@78 c+8@77 | f+2.@86 | f+4@86 c#+8@78 c+4@77 bb8@76 | ab4.@82 c++4@84 g+8@81 | f+4.@86 eb+@79 | ab8@82 bb@76 c+@77 ab4@75 ab+8@82 | eb+2.@85 | ab8@82 bb@76 c+@77 ab4@75 f8@74 | ab4@82 r8. c16@71 eb@73 ab@75 c+@77 eb+@79 | ab+2@88 r4"}
+touched_bass = {notes: "ab---4.@76 ab---@64 | c--@76 c--@64 | ab---@76 ab---@76 | c--@76 ab---@76 | eb--8.@76 eb--@76 bb---4.@76 | f--@76 f--@76 | bb---@76 bb---@64 | eb--@76 eb--4@64 eb--8@76 | ab---8.@76 ab---@76 eb--4.@76 | c--@76 c--@64 | ab---@76 eb--8.@76 ab---@76 | c--4.@76 ab---@76 | c#--@76 bb---@76 | c--@76 f--8.@76 vf--@76 | c#--4.@76 bb---@76 | f--@76 f--8.@64 f--@76 | bb---4.@76 eb--8.@76 eb--@76 | c--4.@76 f--@76 | bb---@76 bb---@64 | bb---@76 eb--@76 | ab---@76 ab---@64 | c--@76 c--@64 | ab---@76 eb--8.@76 ab---@76 | c--4.@76 ab---@76 | c#--@76 bb---8.@76 vbb---@76 | ab---4.@76 ab---@64 | ab---@64 ab---@64"}
+prog touched_prog "Ab:1 Ab/C:1 Ab:0.5 Abg:0.5 Ab/C:0.5 Ab:0.5 Eb:0.25 Bbg/Eb:0.25 Bbm7:0.5 Fm:0.5 vBbg/F:0.5 Bb9:1 Eb:0.83333333 Eb7:0.16666667 Ab:0.25 Abg:0.25 Ab/Eb:0.5 Ab/C:1 Ab:0.5 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Ab:0.5 Db:0.5 Eb7/Bb:0.5 Cm:0.5 Fm:0.25 vFg:0.25 Db:0.5 Bbm7:0.5 Fm:0.75 Fg:0.25 Bbm7:0.5 Eb:0.25 vAbg/Eb:0.25 Ab/C:0.5 Db/F:0.5 Bbm9:1 vEbg/Bb:0.5 Eb:0.5 Ab:1 Ab/C:1 Ab:0.5 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 vC#g/Ab:0.5 Db:0.5 Bbm7:0.25 vBbg:0.25 Ab:2"
+steeped_tune = {notes: "ab8@82 ab@75 ab@75 vc+4@77 g8@75 | f4.@80 ^eb@73 | ab8@82 bb@76 c+@78 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 ^b8@77 | eb+4@85 bb8@76 c#+4@78 c+8@78 | ab4.@82 va@76 | ab8@82 bb@76 c+@78 ab4@75 ^f#8@75 | bb4.@83 bb4@76 eb8@73 | ab4.@82 c+8@78 ab@75 g@75 | f4.@80 ^eb@73 | ab8@82 bb@76 vc+@77 ab4@75 ab+8@82 | eb+4.@85 eb+4@79 ^e+8@80 | ab+4@88 ^f+8@80 eb+4@79 c#+8@78 | eb+4.@85 c+@78 | ab8@82 bb@76 c+@78 ab4@75 f8@74 | ab4.@82 va8@76 r f+@80 | ab+4@88 f+8@80 eb+4@79 c#+8@78 | ab+4@88 eb+8@79 c#+4@78 c+8@78 | f+2.@87 | ^f+4@87 vd+8@78 c+4@78 ^bb8@77 | ab4.@82 vc++4@84 g+8@81 | f+4.@87 ^eb+@79 | ab8@82 bb@76 vc+@77 ab4@75 ab+8@82 | eb+2.@85 | ab8@82 bb@76 c+@78 ab4@75 ^e8@73 | ab4@82 r8. c16@71 eb@73 ab@75 c+@78 eb+@79 | ab+2@88 r4"}
+steeped_bass = {notes: "ab---4.@76 ab---@76 | c--@76 ab---@76 | ab---@76 ab---@76 | c--@76 ab---8.@76 vab---@76 | eb--@76 eb--@76 bb---4.@76 | f--@76 f--@76 | bb---@76 bb---8.@76 bb---@76 | eb--4.@76 eb--4@64 eb--8@76 | ab---8.@76 ab---@76 eb--@76 ab---@76 | c--4.@76 ab---@76 | ab---8.@76 ab---@76 eb--@76 ab---@76 | c--4.@76 ab---8.@76 ab---@76 | c#--@76 vd--@76 bb---@76 eb--@76 | c--4.@76 f--8.@76 vf--@76 | c#--@76 c#--@76 bb---@76 vbb---@76 | f--4.@76 f--@76 | bb---8.@76 bb---@76 eb--@76 eb--@76 | c--@76 ab---@76 f--@76 c#--@76 | bb---4.@76 bb---@64 | bb---@76 eb--8.@76 eb--@76 | ab---4.@76 ab---@76 | c--@76 ab---@76 | ab---8.@76 ab---@76 eb--@76 ab---@76 | c--4.@76 ab---@76 | c#--8.@76 c#--@76 bb---@76 a---@76 | ab---4.@76 ab---@64 | ab---@64 ab---@64"}
+prog steeped_prog "Ab:0.5 Abg:0.5 Ab/C:0.5 Abg:0.5 Ab:0.5 Abg:0.5 Ab/C:0.5 Ab:0.25 vAbg:0.25 Eb:0.25 Bbg/Eb:0.25 Bbm7:0.5 Fm:0.5 Fg:0.5 Bb9:0.5 vF#T13/Bb:0.25 vEbg/Bb:0.25 Eb:0.83333333 Eb7:0.16666667 Ab:0.25 Abg:0.25 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Abg:0.5 Ab:0.25 Abg:0.25 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 Ab:0.25 vC#g/Ab:0.25 Db:0.25 vDg:0.25 Eb7/Bb:0.25 Ebg:0.25 Cm:0.5 Fm:0.25 vFg:0.25 Db:0.25 Dbg:0.25 Bbm7:0.25 vBbg:0.25 Fm:0.5 Fg:0.5 Bbm7:0.25 vEbg/Bb:0.25 Eb:0.25 vAbg/Eb:0.25 Ab/C:0.25 vC#g/Ab:0.25 Db/F:0.25 Dbg:0.25 Bbm9:1 Bbg:0.5 Eb:0.25 Ebg:0.25 Ab:0.5 Abg:0.5 Ab/C:0.5 Abg:0.5 Ab:0.25 Abg:0.25 Ab/Eb:0.25 Abg:0.25 Ab/C:0.5 vC#g/Ab:0.5 Db:0.25 Dbg:0.25 Bbm7:0.25 Ag:0.25 Ab:2"
+plain    27 | melody:plain_tune chords:hold(voices=4, range=[52,72]) bass:plain_bass prog=plain_prog dyn=mp
+touched  27 | melody:touched_tune chords:hold(voices=4, range=[52,72]) bass:touched_bass prog=touched_prog dyn=mp
+steeped  27 | melody:steeped_tune chords:hold(voices=4, range=[52,72]) bass:steeped_bass prog=steeped_prog dyn=mp
+mix melody 9.33 hall=.22 | chords -6.14 hall=.18 | bass 3.87 hall=.06
 master standard lufs=-18 glue=none

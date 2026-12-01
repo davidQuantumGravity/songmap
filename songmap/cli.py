@@ -187,12 +187,7 @@ def cmd_reharm(args) -> int:
     from .reharm import leadsheet, score
     sheet = leadsheet.load(args.leadsheet, args.title)
     if args.bars:
-        try:
-            first, last = (int(x) for x in args.bars.split("-"))
-        except ValueError:
-            print(f"error: --bars must look like 1-16, not {args.bars}", file=sys.stderr)
-            return 2
-        sheet = sheet.clip(first, last)
+        sheet = sheet.cut(args.bars)
     sheet = sheet.transpose(args.transpose)
     levels = score.LEVELS if args.level == "compare" else (args.level,)
     text, plans = score.write(sheet, args.style, tempo=args.tempo, levels=levels, source=args.source or "")
@@ -283,7 +278,7 @@ def main(argv=None) -> int:
     p = sub.add_parser("reharm", help="golden reharmonization of a lead sheet (MusicXML melody + chords)")
     p.add_argument("leadsheet", help="a .mxl, .musicxml or .xml lead sheet")
     p.add_argument("-o", "--out", help="output .sm (default songs/golden_reharm/<title>.sm)")
-    p.add_argument("--bars", help="use these bars only, e.g. 1-16")
+    p.add_argument("--bars", help="use these bars only, e.g. 1-16, or 1-30,33-34 to skip a first ending")
     p.add_argument("--style", default="ballad", choices=["ballad", "song", "waltz", "chamber", "hymn", "swing", "torch", "pop"])
     p.add_argument("--level", default="compare", choices=["compare", "plain", "touched", "steeped"],
                    help="compare (the default) writes all three, one after another")
