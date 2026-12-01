@@ -159,7 +159,7 @@ Try changing `120` to another tempo, replacing a chord, or muting a part in Stud
 | Write a score or soundtrack | [Score format](docs/COMPACT_FORMAT.md) · [Language reference](docs/LANGUAGE.md) · [Performance and expression](docs/PERFORMANCE.md) |
 | Explore sounds and grooves | [Instruments](docs/INSTRUMENTS.md) · [Recorded sample library](docs/SFZ_LIBRARY.md) · [Bass and drums](docs/BASS_DRUM_PALETTE.md) |
 | Make visual performances | [Video guide](docs/VIDEO.md) · [Studio guide](docs/GUI.md) |
-| Explore golden harmony | [Golden harmony](docs/GOLDEN_HARMONY.md) · [Theory](docs/GOLDEN_THEORY.md) · [Progressions](docs/GOLDEN_PROGRESSIONS.md) · [Math and history](docs/GOLDEN_MATH.md) |
+| Explore golden harmony | [Golden harmony](docs/GOLDEN_HARMONY.md) · [Theory](docs/GOLDEN_THEORY.md) · [Progressions](docs/GOLDEN_PROGRESSIONS.md) · [Reharmonize a melody](docs/REHARM.md) · [Math and history](docs/GOLDEN_MATH.md) |
 | Compose with a coding agent | [Agent instructions](AGENTS.md) · [Composition skill](.claude/skills/songmap-compose/SKILL.md) |
 | Understand or extend the engine | [Architecture](docs/ENGINE.md) · [Design](docs/DESIGN.md) · [YAML specification](docs/SONGMAP_SPEC.md) · [Roadmap](ROADMAP.md) |
 

@@ -183,6 +183,35 @@ def cmd_samples(args) -> int:
     return 0 if result["ok"] else 1
 
 
+def cmd_reharm(args) -> int:
+    from .reharm import leadsheet, score
+    sheet = leadsheet.load(args.leadsheet, args.title)
+    if args.bars:
+        try:
+            first, last = (int(x) for x in args.bars.split("-"))
+        except ValueError:
+            print(f"error: --bars must look like 1-16, not {args.bars}", file=sys.stderr)
+            return 2
+        sheet = sheet.clip(first, last)
+    sheet = sheet.transpose(args.transpose)
+    levels = score.LEVELS if args.level == "compare" else (args.level,)
+    text, plans = score.write(sheet, args.style, tempo=args.tempo, levels=levels, source=args.source or "")
+    if not args.no_balance:
+        text = score.balance(text, workers=args.jobs)
+    stem = "".join(c if c.isalnum() else "_" for c in sheet.title.lower()).strip("_") or "reharm"
+    out = args.out or os.path.join("songs", "golden_reharm", f"{stem}.sm")
+    if os.path.exists(out) and not args.force:
+        print(f"error: {out} exists (use --force to replace it)", file=sys.stderr)
+        return 2
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+    _write(text, out)
+    for p in plans:
+        print(f"{p.level:8} {len(p.moves):2} golden moments, {100 * p.golden_share:.0f}% of the time, "
+              f"{sum(len(m.bends) for m in p.moves)} melody notes bent")
+    print(f"{len(score.rubs(text))} rubs; wrote {out}")
+    return 0
+
+
 def cmd_gui(args) -> int:
     from .gui.server import serve
     serve(args.song, port=args.port, open_browser=not args.no_browser)
@@ -251,6 +280,21 @@ def main(argv=None) -> int:
     p.add_argument("--compact", action="store_true", help="the ~500-token version for an LLM's context")
     p.add_argument("-o", "--out", help="write here instead of stdout")
     p.set_defaults(fn=cmd_describe)
+    p = sub.add_parser("reharm", help="golden reharmonization of a lead sheet (MusicXML melody + chords)")
+    p.add_argument("leadsheet", help="a .mxl, .musicxml or .xml lead sheet")
+    p.add_argument("-o", "--out", help="output .sm (default songs/golden_reharm/<title>.sm)")
+    p.add_argument("--bars", help="use these bars only, e.g. 1-16")
+    p.add_argument("--style", default="ballad", choices=["ballad", "song", "waltz", "chamber", "hymn", "swing", "torch", "pop"])
+    p.add_argument("--level", default="compare", choices=["compare", "plain", "touched", "steeped"],
+                   help="compare (the default) writes all three, one after another")
+    p.add_argument("--tempo", type=float)
+    p.add_argument("--transpose", type=int, default=0, help="semitones")
+    p.add_argument("--title")
+    p.add_argument("--source", help="where the tune comes from (written into the score)")
+    p.add_argument("--no-balance", action="store_true", help="don't render to set the faders")
+    p.add_argument("--force", action="store_true", help="replace an existing score")
+    _jobs(p)
+    p.set_defaults(fn=cmd_reharm)
     p = sub.add_parser("gui", help="SongMap Studio: edit songs, instruments, mixes and videos in the browser")
     p.add_argument("song", nargs="?", help="a song to open")
     p.add_argument("--port", type=int, default=8765)

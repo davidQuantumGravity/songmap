@@ -1,0 +1,40 @@
+# Danny Boy: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
+# Melody: Londonderry Air (traditional). Lead sheet from OpenEWLD.
+# The same arrangement each time; only the harmony changes. `touched` never alters the melody.
+#   touched  bar  2.75  colour    Fg7
+#   touched  bar  5.75  colour    Bbg
+#   touched  bar  8.50  pair      Gg - vCg/G
+#   touched  bar  9.75  strict    vFg/C
+#   touched  bar 10.75  colour    Fg7
+#   touched  bar 15.75  strict    vFg/C
+#   touched  bar 16.50  cadence   vC#T13/F - vBbg/F
+#   touched  bar 17.12  strict    vBbg
+#   steeped  bar  2.75  colour    Fg7
+#   steeped  bar  3.50  cadence   vC#T13/F - vBbg/F   (melody bends: 2)
+#   steeped  bar  5.75  strict    vBbg   (melody bends: 1)
+#   steeped  bar  6.75  colour    Fg7
+#   steeped  bar  7.75  strict    Dg   (melody bends: 1)
+#   steeped  bar  8.50  pair      Gg - vCg/G
+#   steeped  bar  9.50  cadence   vAbT13/C - vFg/C   (melody bends: 1)
+#   steeped  bar 10.75  colour    Fg7
+#   steeped  bar 11.50  cadence   vC#T13/F - vBbg/F   (melody bends: 2)
+#   steeped  bar 14.75  strict    vBg   (melody bends: 1)
+#   steeped  bar 15.50  cadence   vAbT13/C - vFg/C   (melody bends: 1)
+#   steeped  bar 16.50  cadence   vC#T13/F - vBbg/F
+#   steeped  bar 17.12  strict    vBbg
+song "Danny Boy (golden)" 66 4/4 F fps=30 seed=1 tail=4 tuning=36edo
+inst melody=sampler/cello(attack=.05, release_mul=.15) chords=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass
+plain_tune = {notes: "r4 e@74 f@75 g@77 | a2.@85 g4@77 | a@85 d+@82 c+@81 a@78 | g@83 f@75 d2@73 | r4 f@75 a@78 bb@79 | c+2.@87 d+4@82 | c+@87 a@78 f@75 a@78 | g1@83 | r4 e@74 f@75 g@77 | a2.@85 g4@77 | a@85 d+@82 c+@81 a@78 | g@83 f@75 d@73 c@71 | d@79 e@74 f@75 g@77 | a2.@85 bb4@79 | a@85 g@77 f@75 g@77 | f1@81 | r4 c+@81 d+@82 e+@84"}
+plain_bass = {notes: "r1 | f--2@76 f--@64 | f--@76 f--@64 | bb---@76 bb---@64 | bb---@64 bb---@64 | f--@76 f--@64 | d--@76 d--@64 | g---@76 g---@64 | c--@76 c--@64 | f--@76 f--@64 | f--@76 f--@64 | bb---@76 bb---@64 | bb---@64 bb---@64 | bb---@64 bb---@64 | c--@76 c--@64 | f--@76 f--@64 | bb---4@76 f--@76 f--2@64"}
+prog plain_prog "N.C.:1 Fmaj7:1 F:1 Bb:2 Fmaj7:1 Dm7:1 Gm7:1 C7:1 Fmaj7:1 F7:1 Bb:3 C7:1 F:1 Bb:0.25 F:0.75"
+touched_tune = {notes: "r4 e@74 f@75 g@77 | a2.@85 g4@77 | a@85 d+@82 c+@81 a@78 | g@83 f@75 d2@73 | r4 f@75 a@78 bb@79 | c+2.@87 d+4@82 | c+@87 a@78 f@75 a@78 | g1@83 | r4 e@74 f@75 g@77 | a2.@85 g4@77 | a@85 d+@82 c+@81 a@78 | g@83 f@75 d@73 c@71 | d@79 e@74 f@75 g@77 | a2.@85 bb4@79 | a@85 g@77 f@75 g@77 | f1@81 | r4 c+@81 d+@82 e+@84"}
+touched_bass = {notes: "r1 | f--2@76 f--4@64 f--@76 | f--2@76 f--@64 | bb---@76 bb---@64 | bb---@64 bb---4@64 bb---@76 | f--2@76 f--@64 | d--@76 d--@64 | g---@76 g---4@76 g---@76 | c--2@76 c--4@64 c--@76 | f--2@76 f--4@64 f--@76 | f--2@76 f--@64 | bb---@76 bb---@64 | bb---@64 bb---@64 | bb---@64 bb---@64 | c--@76 c--4@64 c--@76 | f--2@76 f--4@76 f--@76 | bb---8@76 vbb---@76 f--4@76 f--2@64"}
+prog touched_prog "N.C.:1 Fmaj7:0.75 Fg7:0.25 F:1 Bb:1.75 Bbg:0.25 Fmaj7:1 Dm7:1 Gm7:0.5 Gg:0.25 vCg/G:0.25 C7:0.75 vFg/C:0.25 Fmaj7:0.75 Fg7:0.25 F7:1 Bb:3 C7:0.75 vFg/C:0.25 F:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bb:0.125 vBbg:0.125 F:0.75"
+steeped_tune = {notes: "r4 e@74 f@75 g@77 | a2.@85 g4@77 | a@85 d+@82 vc#+@81 vbb@79 | g@83 f@75 d2@73 | r4 f@75 a@78 vbb@79 | c+2.@87 d+4@82 | c+@87 a@78 f@75 ^a@78 | g1@83 | r4 e@74 ^e@75 g@77 | a2.@85 g4@77 | a@85 d+@82 vc#+@81 vbb@79 | g@83 f@75 d@73 c@71 | d@79 e@74 f@75 g@77 | a2.@85 vb4@80 | a@85 g@77 ^e@75 g@77 | f1@81 | r4 c+@81 d+@82 e+@84"}
+steeped_bass = {notes: "r1 | f--2@76 f--4@64 f--@76 | f--2@76 f--4@76 f--@76 | bb---2@76 bb---@64 | bb---@64 bb---4@64 vbb---@76 | f--2@76 f--4@64 f--@76 | d--2@76 d--4@64 d--@76 | g---2@76 g---4@76 g---@76 | c--2@76 c--4@76 c--@76 | f--2@76 f--4@64 f--@76 | f--2@76 f--4@76 f--@76 | bb---2@76 bb---@64 | bb---@64 bb---@64 | bb---@64 bb---4@64 vb---@76 | c--2@76 c--4@76 c--@76 | f--2@76 f--4@76 f--@76 | bb---8@76 vbb---@76 f--4@76 f--2@64"}
+prog steeped_prog "N.C.:1 Fmaj7:0.75 Fg7:0.25 F:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bb:1.75 vBbg:0.25 Fmaj7:0.75 Fg7:0.25 Dm7:0.75 Dg:0.25 Gm7:0.5 Gg:0.25 vCg/G:0.25 C7:0.5 vAbT13/C:0.25 vFg/C:0.25 Fmaj7:0.75 Fg7:0.25 F7:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bb:2.75 vBg:0.25 C7:0.5 vAbT13/C:0.25 vFg/C:0.25 F:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bb:0.125 vBbg:0.125 F:0.75"
+plain    17 | melody:plain_tune chords:hold(voices=4, range=[52,70]) bass:plain_bass prog=plain_prog dyn=mp
+touched  17 | melody:touched_tune chords:hold(voices=4, range=[52,70]) bass:touched_bass prog=touched_prog dyn=mp
+steeped  17 | melody:steeped_tune chords:hold(voices=4, range=[52,70]) bass:steeped_bass prog=steeped_prog dyn=mp
+mix melody 1.75 hall=.22 | chords 7.31 hall=.18 | bass 9.49 hall=.06
+master standard lufs=-18 glue=none
