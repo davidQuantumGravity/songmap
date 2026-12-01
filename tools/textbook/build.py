@@ -321,30 +321,37 @@ def figcap(attrs) -> str:
     return f"<figcaption>{t}</figcaption>" if t else ""
 
 
-AB_DIR = os.path.join(ROOT, "songs", "progressions", "renders")
+AB_SETS = {                       # set -> (its tool, [(version, button, what it is)])
+    "progressions": ("tools/progressions.py", [("plain", "Original", "the progression as it is"),
+                                               ("golden", "Golden", "with golden passing chords")]),
+    "golden_reharm": ("tools/golden_reharm.py", [("plain", "Original", "the chords of the lead sheet"),
+                                                 ("touched", "Touched", "one or two golden moments a phrase"),
+                                                 ("steeped", "Steeped", "every good golden moment")]),
+}
 
 
 def ab_figure(chid, attrs, problems, audio_jobs, audio_list) -> str:
-    """<ab-ex src="01_axis" caption="...">: a passage plain and with golden passing chords, switched while it plays.
-    The audio and its chord times come from tools/progressions.py (songs/progressions/renders, not committed)."""
-    name, cap = attrs.get("src", ""), attrs.get("caption", "")
-    facts = os.path.join(AB_DIR, name, "info.json")
+    """<ab-ex set="progressions" src="01_axis" caption="...">: the versions of a passage, switched while they play.
+    The audio and its chord times come from the set's tool (songs/<set>/renders, not committed)."""
+    name, cap, which = attrs.get("src", ""), attrs.get("caption", ""), attrs.get("set", "progressions")
+    tool, versions = AB_SETS[which]
+    renders = os.path.join(ROOT, "songs", which, "renders")
+    facts = os.path.join(renders, name, "info.json")
     if not os.path.exists(facts):
-        problems.append(f"{chid}: ab-ex '{name}' has no audio: run tools/progressions.py")
+        problems.append(f"{chid}: ab-ex '{name}' has no audio: run {tool}")
         return f'<p class="err">[no audio for {html.escape(name)}]</p>'
     info = json.load(open(facts, encoding="utf-8"))
     audio = []
-    for v, label in (("plain", "Original"), ("golden", "Golden")):
-        rel = f"audio/progressions/{name}/{v}.mp3"
-        src = os.path.join(AB_DIR, name, v + ".mp3")
+    for v, label, what in versions:
+        rel = f"audio/{which}/{name}/{v}.mp3"
+        src = os.path.join(renders, name, v + ".mp3")
         audio_jobs.append(("copy:" + src, os.path.join(OUT, rel)))
         ver = hashlib.sha256(open(src, "rb").read()).hexdigest()[:12]
-        what = "with golden passing chords" if v == "golden" else "the progression as it is"
         if not any(x[3].startswith(rel) for x in audio_list):
-            audio_list.append((chid, f"{info['title']}, {label.lower()}", f"{info['numerals']}: {what}.", f"{rel}?v={ver}"))
-        audio.append(f'<audio preload="none" controls data-version="{v}" aria-label="{label}" src="../{rel}?v={ver}"></audio>')
+            audio_list.append((chid, f"{info['title']}, {label.lower()}", f"{info.get('numerals') or info['by']}: {what}.", f"{rel}?v={ver}"))
+        audio.append(f'<audio preload="none" controls data-version="{v}" data-label="{label}" aria-label="{label}" src="../{rel}?v={ver}"></audio>')
     data = {"beat": info["beat"], "bar": info["bar"],
-            "versions": {v: {"chords": x["progression"], "golden": x["golden"]} for v, x in info["versions"].items()}}
+            "versions": {v: {"chords": info["versions"][v]["progression"], "golden": info["versions"][v]["golden"]} for v, _, _ in versions}}
     return (f'<figure class="audio ab" data-ab="{html.escape(json.dumps(data, separators=(",", ":")), quote=True)}">'
             f'<div class="ab-fallback">{"".join(audio)}</div><figcaption>{cap}</figcaption></figure>')
 

@@ -609,6 +609,18 @@ parts:
           - {id: film, title: "Film and games"}
           - {id: where-gold-fits, title: "Where the gold fits"}
 
+      - id: ch53
+        title: "Fifteen tunes, gilded"
+        summary: "Jazz standards, classical melodies, popular songs, folk songs and spirituals, each in three versions that can be switched while they play: its original harmony, a touch of gold, and steeped in it."
+        mirror: [ch39, ch52]
+        sections:
+          - {id: three-versions, title: "One tune, three versions"}
+          - {id: jazz, title: "Jazz standards"}
+          - {id: classical, title: "Classical"}
+          - {id: pop, title: "Popular songs"}
+          - {id: folk, title: "Folk songs and spirituals"}
+          - {id: what-a-melody-allows, title: "What a melody allows"}
+
   - id: appendices
     title: "Appendices"
     chapters:

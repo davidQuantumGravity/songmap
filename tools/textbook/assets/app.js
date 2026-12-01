@@ -56,17 +56,17 @@
       });
     });
 
-    // A/B passages: both versions run together, one audible, so switching keeps the beat.
+    // A/B passages: all versions run together, one audible, so switching keeps the beat.
     document.querySelectorAll("figure.ab").forEach(function (fig) {
-      var data = JSON.parse(fig.getAttribute("data-ab")), els = {}, names = ["plain", "golden"], cur = "plain", drag = false, shown = "";
-      fig.querySelectorAll("audio").forEach(function (a) { els[a.getAttribute("data-version")] = a; a.removeAttribute("controls"); });
+      var data = JSON.parse(fig.getAttribute("data-ab")), els = {}, names = [], cur = "plain", drag = false, shown = "";
+      fig.querySelectorAll("audio").forEach(function (a) { var v = a.getAttribute("data-version"); els[v] = a; names.push(v); a.removeAttribute("controls"); });
       var ui = document.createElement("div"); ui.className = "ab-ui";
       ui.innerHTML = '<button type="button" class="ab-play">Play</button><span class="ab-pick" role="group" aria-label="Version">' +
-        '<button type="button" data-v="plain" aria-pressed="true">Original</button><button type="button" data-v="golden" aria-pressed="false">Golden</button></span>' +
+        names.map(function (n) { return '<button type="button" data-v="' + n + '" aria-pressed="' + (n === cur) + '">' + els[n].getAttribute("data-label") + "</button>"; }).join("") + "</span>" +
         '<input type="range" min="0" max="1000" value="0" step="1" aria-label="Position"><div class="ab-chords"></div>';
       fig.insertBefore(ui, fig.firstChild);
       var play = ui.querySelector(".ab-play"), range = ui.querySelector("input"), strip = ui.querySelector(".ab-chords");
-      function other() { return els[cur === "plain" ? "golden" : "plain"]; }
+      function others() { return names.filter(function (n) { return n !== cur; }).map(function (n) { return els[n]; }); }
       function draw() {
         var t = els[cur].currentTime, beat = t / data.beat, four = 4 * data.bar / data.beat, v = data.versions[cur], at = 0, list = [];
         v.chords.forEach(function (c) { var a = at; at += c[1]; list.push({ s: c[0], a: a, b: at }); });
@@ -82,18 +82,19 @@
           strip.appendChild(s);
         });
       }
-      function pause() { els.plain.pause(); els.golden.pause(); play.textContent = "Play"; }
+      function pause() { names.forEach(function (n) { els[n].pause(); }); play.textContent = "Play"; }
       function frame() {
         if (els[cur].paused) { draw(); return; }
-        if (Math.abs(other().currentTime - els[cur].currentTime) > .08) other().currentTime = els[cur].currentTime;
+        others().forEach(function (e) { if (Math.abs(e.currentTime - els[cur].currentTime) > .08) e.currentTime = els[cur].currentTime; });
         draw(); requestAnimationFrame(frame);
       }
       function start() {
         abs.forEach(function (stop) { if (stop !== pause) stop(); });
         media.forEach(function (o) { if (!o.paused) o.pause(); });
         play.textContent = "Pause";
-        other().muted = true; els[cur].muted = false; other().currentTime = els[cur].currentTime;
-        [els[cur], other()].forEach(function (e, i) {
+        els[cur].muted = false;
+        others().forEach(function (e) { e.muted = true; e.currentTime = els[cur].currentTime; });
+        [els[cur]].concat(others()).forEach(function (e, i) {
           var p = e.play();
           if (p && p.catch) p.catch(function () { if (!i) play.textContent = "Play"; });
         });

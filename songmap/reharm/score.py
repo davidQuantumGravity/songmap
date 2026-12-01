@@ -122,10 +122,12 @@ def bass_notes(plan: Plan, walk: bool) -> list[ClipNote]:
 
 def _prog(plan: Plan) -> str:
     bar = plan.sheet.bar_beats
-    out, at = [], 0.0
-    for sym, d in plan.progression:
+    out, at, prev = [], 0.0, 0.0
+    for sym, d in plan.progression:                          # round where chords end, not their lengths: errors must not add up
         at += d
-        out.append(f"{sym}:{d / bar:.8f}".rstrip("0").rstrip("."))
+        end = round(at / bar, 8)
+        out.append(f"{sym}:{end - prev:.8f}".rstrip("0").rstrip("."))
+        prev = end
     return " ".join(out)
 
 

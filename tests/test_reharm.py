@@ -202,3 +202,19 @@ def test_the_command(tmp_path, capsys):
     assert main(args) == 2                                             # it doesn't overwrite
     assert main([*args, "--force"]) == 0
     assert main([*args[:-1], "four"]) == 1                              # a song error, said plainly
+
+
+def test_chord_times_do_not_drift():
+    """Thirds of a 3/4 bar, rounded one by one, add up to a chord change just after the barline."""
+    from types import SimpleNamespace as N
+
+    from songmap.reharm.score import _prog
+    plan = N(sheet=N(bar_beats=3.0), progression=[("Am", 2), ("Ag", .5), ("vDg/A", .5), ("D7", 2), ("vGg/D", 1)] * 16)
+    ends, at = [], 0.0
+    for x in _prog(plan).split():
+        at += float(x.rpartition(":")[2])
+        ends.append(at)
+    beats = 0.0
+    for e, (_, d) in zip(ends, plan.progression):
+        beats += d
+        assert abs(e - beats / 3) < 1e-8
