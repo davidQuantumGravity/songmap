@@ -1,10 +1,10 @@
 # The ragtime wheel (III7–VI7–II7–V7): a passage on one progression, plain and then with golden passing chords.
 # A chain of dominants rolling downhill: parlor rags, barbershop quartets and the last eight bars of everything.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
-#   bar  4.00  cadence   vCT13/E - vAg/E
-#   bar  6.00  cadence   vFT13/A - vDg/A
+#   bar  4.00  cadence   vCz/E - vAg/E
+#   bar  6.00  cadence   vFz/A - vDg/A
 #   bar 11.50  strict    vCg
-#   bar 12.50  cadence   vEbT13/G - vCg/G
+#   bar 12.50  cadence   vEbz/G - vCg/G
 song "The ragtime wheel" 132 4/4 C fps=30 seed=34 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/clarinet comp=sampler/knight_piano bass=sampler/knight_piano arp=sampler/archtop_mic
 kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
@@ -33,8 +33,8 @@ golden_end_bass = {notes: "c--16*15@81 r16"}
 plain_first 6 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass drums:{snare: ".o.o | .o.o | .o.o | .o.o | .o.o | xxxXxxXX", kick: "x.x. | x.x. | x.x. | x.x. | x.x. | X......."} chords="C:2 E7:2 A7:2" dyn=mp<mf swing=0.6
 plain_second 6 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass drums:{snare: ".x.x | .x.x | .x.x | .x.x | .x.x | xxxXxxXX", kick: "X.X. | X.X. | X.X. | X.X. | X.X. | X.......", hat: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="D7:2 G7:2 C:1 G7:1" dyn=mf swing=0.6
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="C:1" dyn=mf>mp swing=0.6
-golden_first 6 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass drums:{snare: ".o.o | .o.o | .o.o | .o.o | .o.o | xxxXxxXX", kick: "x.x. | x.x. | x.x. | x.x. | x.x. | X......."} chords="C:2 E7:1 vCT13/E:0.5 vAg/E:0.5 A7:1 vFT13/A:0.5 vDg/A:0.5" dyn=mp<mf swing=0.6
-golden_second 6 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{snare: ".x.x | .x.x | .x.x | .x.x | .x.x | xxxXxxXX", kick: "X.X. | X.X. | X.X. | X.X. | X.X. | X.......", hat: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="D7:2 G7:2 C:0.5 vCg:0.5 G7:0.5 vEbT13/G:0.25 vCg/G:0.25" dyn=mf swing=0.6
+golden_first 6 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass drums:{snare: ".o.o | .o.o | .o.o | .o.o | .o.o | xxxXxxXX", kick: "x.x. | x.x. | x.x. | x.x. | x.x. | X......."} chords="C:2 E7:1 vCz/E:0.5 vAg/E:0.5 A7:1 vFz/A:0.5 vDg/A:0.5" dyn=mp<mf swing=0.6
+golden_second 6 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{snare: ".x.x | .x.x | .x.x | .x.x | .x.x | xxxXxxXX", kick: "X.X. | X.X. | X.X. | X.X. | X.X. | X.......", hat: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="D7:2 G7:2 C:0.5 vCg:0.5 G7:0.5 vEbz/G:0.25 vCg/G:0.25" dyn=mf swing=0.6
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="C:1" dyn=mf>mp swing=0.6
 mix lead 20.41 hall=0.2 | comp -7.52 hall=0.14 | bass 2.57 hall=0.03 | arp 2.85 hall=0.22 | drums -9.06 hall=.05
 master standard lufs=-18 glue=none

@@ -2,25 +2,25 @@
 # One bass line walks down the scale while the chords change above it: the piano ballad's oldest trick.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  2.25  colour    vGg
-#   bar  2.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar  2.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar  3.38  colour    Ebg
 #   bar  4.25  pair      Cg - vFg/C
-#   bar  4.75  cadence   vC#T13/F - vBbg/F
+#   bar  4.75  cadence   vC#z/F - vBbg/F
 #   bar  5.38  strict    vBbg
 #   bar  5.75  strict    F#g
-#   bar  6.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar  6.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar  7.75  colour    Bbg
-#   bar  8.75  cadence   vC#T13/F - vBbg/F
+#   bar  8.75  cadence   vC#z/F - vBbg/F
 #   bar 10.25  colour    vGg
-#   bar 10.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar 10.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar 11.38  colour    Ebg
 #   bar 12.25  pair      Cg - vFg/C
-#   bar 12.75  cadence   vC#T13/F - vBbg/F
-#   bar 14.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar 12.75  cadence   vC#z/F - vBbg/F
+#   bar 14.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar 15.38  strict    vEbg
 #   bar 15.75  strict    Bg
 #   bar 16.25  strict    vFg/C
-#   bar 16.75  cadence   vC#T13/F - vBbg/F
+#   bar 16.75  cadence   vC#z/F - vBbg/F
 song "The descending bass" 76 4/4 Bb fps=30 seed=6 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/cello(attack=.05, release_mul=.15) comp=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass pad=sampler/violas(attack=.12, release_mul=.2)
 kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
@@ -49,8 +49,8 @@ golden_end_bass = {notes: "bb---16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass chords="Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.5 Eb:0.5 Bb/D:0.5 Cm:0.5 F:0.5 Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.5 Eb:0.5 Bb/D:0.5 Cm:0.5 F:0.5" dyn=mp<mf
 plain_second 8 | lead:plain_second_lead comp:plain_second_comp pad:plain_second_pad bass:plain_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.5 Eb:0.5 Bb/D:0.5 Cm:0.5 F:0.5 Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.5 Eb:0.5 Bb/D:0.5 Cm:0.5 F:0.5" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass chords="Bb:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass chords="Bb:0.5 F/A:0.5 Gm:0.25 vGg:0.25 Bb/F:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 Ebg:0.125 Bb/D:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vC#T13/F:0.125 vBbg/F:0.125 Bb:0.375 vBbg:0.125 F/A:0.25 F#g:0.25 Gm:0.5 Bb/F:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Bb/D:0.25 Bbg:0.25 Cm:0.5 F:0.25 vC#T13/F:0.125 vBbg/F:0.125" dyn=mp<mf
-golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Bb:0.5 F/A:0.5 Gm:0.25 vGg:0.25 Bb/F:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 Ebg:0.125 Bb/D:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vC#T13/F:0.125 vBbg/F:0.125 Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 vEbg:0.125 Bb/D:0.25 Bg:0.25 Cm:0.25 vFg/C:0.25 F:0.25 vC#T13/F:0.125 vBbg/F:0.125" dyn=mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass chords="Bb:0.5 F/A:0.5 Gm:0.25 vGg:0.25 Bb/F:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 Ebg:0.125 Bb/D:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vC#z/F:0.125 vBbg/F:0.125 Bb:0.375 vBbg:0.125 F/A:0.25 F#g:0.25 Gm:0.5 Bb/F:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Bb/D:0.25 Bbg:0.25 Cm:0.5 F:0.25 vC#z/F:0.125 vBbg/F:0.125" dyn=mp<mf
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Bb:0.5 F/A:0.5 Gm:0.25 vGg:0.25 Bb/F:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 Ebg:0.125 Bb/D:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vC#z/F:0.125 vBbg/F:0.125 Bb:0.5 F/A:0.5 Gm:0.5 Bb/F:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.375 vEbg:0.125 Bb/D:0.25 Bg:0.25 Cm:0.25 vFg/C:0.25 F:0.25 vC#z/F:0.125 vBbg/F:0.125" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass chords="Bb:1" dyn=mf>mp
 mix lead 20.35 hall=0.2 | comp 1.42 hall=0.14 | bass 9.41 hall=0.03 | pad 0.67 hall=0.26 | drums -0.42 hall=.05
 master standard lufs=-18 glue=none

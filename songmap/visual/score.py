@@ -68,11 +68,11 @@ class ChordMark:
 
     @property
     def kind(self) -> str:
-        """golden / silver / bronze / western, from the chord symbol (Cg, Cg7, Cs, CT13, vFg/C ...)."""
+        """golden / silver / bronze / western, from the chord symbol (Cg, Cg7, Cs, Cz, vFg/C ...)."""
         head = self.symbol.split("/")[0]
         if re.search(r"g7?(\(|$)", head):
             return "golden"
-        if re.search(r"T13(\(|$)", head):
+        if re.search(r"[A-G#b]z(\(|$)", head):
             return "bronze"
         if re.search(r"[A-G#b]s(\(|$)", head):
             return "silver"

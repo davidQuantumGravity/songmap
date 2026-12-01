@@ -71,7 +71,7 @@ def kind(pcs):
     if s in WEST:
         return "western"
     L = lab(s)
-    if L.endswith("s") or L.endswith("T13"):
+    if L.endswith("s") or L.endswith("z"):
         return "metallic"
     return "other"
 
@@ -613,7 +613,7 @@ def s8_suspensions():
         for b in range(0, EDO, 3):
             s = frozenset(list(T_) + [b])
             for t, iv in PT.items():
-                if t in ("g", "g7", "s", "T13"):
+                if t in ("g", "g7", "s", "z"):
                     continue
                 for rr in range(0, EDO, 3):
                     if frozenset((rr + i) % EDO for i in iv) == s:

@@ -136,7 +136,7 @@ full golden overshoot is $\pi(Y)$ planed two sixth-steps in that direction, and 
 $\pi(Y)$ planed one sixth-step. <i>Proof.</i> Rising overshoots of $+1, +2, +3$ sixth-steps put a voice on layers
 1, 2, 0 (falling ones: 2, 1, 0). A golden triad has one note per layer (<a href="ch:ch25#layer-theorem">the layer
 theorem</a>), so a full overshoot uses each size once, in one of $3! = 6$ orders. For C major rising, the orders
-(root, third, fifth) give $(2,1,3)$: vC♯g; $(1,2,3)$: A♭T13 (bronze); $(3,1,2)$: C♯s (silver); the other three are not
+(root, third, fifth) give $(2,1,3)$: vC♯g; $(1,2,3)$: A♭z (bronze); $(3,1,2)$: C♯s (silver); the other three are not
 tertian. A partial overshoot has one landing voice (layer 0) and sizes 1 and 2 on the others, which for C rising gives
 only ^Cg. The layer argument holds for every target; which of the orders is golden depends on the triad, and that part is an
 exhaustive check: the script tests both statements for all 24 major and minor triads and both directions. ∎</p>
@@ -226,10 +226,10 @@ golden-to-Western motion there is, two sixth-steps in contrary motion, and the r
 as it straightens. The leading tone, approached from a sixth-step below, already leans upward.</li>
 <li><b>The golden six-four, falling.</b> IV – vCg/G – V – I. The upper voices G3 C4 E4 of the Western cadential six-four
 fall to G3 B3 D4 when it resolves. Split evenly in 36-ET, that resolution passes through vCg/G and then the bronze chord
-vE♭T13/G. So the golden six-four of Chapter 27, which rises <i>into</i> I over the dominant bass, is also the first
+vE♭z/G. So the golden six-four of Chapter 27, which rises <i>into</i> I over the dominant bass, is also the first
 step of the Western six-four falling <i>into</i> V: the same chord on the same bass, heard in two directions.</li>
 </ol>
-<pianoroll edo="36" notes="G3 C4 E4 ; G3 vC4 ^Eb4 ; G3 ^B3 vEb4 ; G3 B3 D4 ; G3 ^B3 vEb4 ; G3 vC4 ^Eb4 ; G3 C4 E4" labels="C/G ; vCg/G ; vE♭T13/G ; G ; vE♭T13/G ; vCg/G ; C" title="The cadential six-four and the golden authentic cadence: one strict path, traversed both ways over G"></pianoroll>
+<pianoroll edo="36" notes="G3 C4 E4 ; G3 vC4 ^Eb4 ; G3 ^B3 vEb4 ; G3 B3 D4 ; G3 ^B3 vEb4 ; G3 vC4 ^Eb4 ; G3 C4 E4" labels="C/G ; vCg/G ; vE♭z/G ; G ; vE♭z/G ; vCg/G ; C" title="The cadential six-four and the golden authentic cadence: one strict path, traversed both ways over G"></pianoroll>
 <p>The roll above is a palindrome: I⁶₄ – V – I with every step split into sixth-steps. A cadence written this way puts
 vCg/G on both sides of the dominant. <i>Status:</i> the path is a theorem (it is the uniform path); its use is a
 proposal.</p>
@@ -243,7 +243,7 @@ and <a href="ch:ch10#cadences">Chapter 10</a>; the golden six-four as a passing 
 distribution, with vCg at distance 2. Exhaustive (<code>elastic.py</code> §7).</p>
 <p><b>The six-four path.</b> In sixth-steps, $X = (165, 180, 192)$ (G3 C4 E4) and $Y = (165, 177, 186)$ (G3 B3 D4), so
 $d = (0, -1, -2)$ and $P_1 = (165, 179, 190)$ = G3 vC4 ^E♭4, pitch classes $\{21, 35, 10\}$ = vCg;
-$P_2 = (165, 178, 188)$ = G3 ^B3 vE♭4 = vE♭T13. Reversing $X$ and $Y$ reverses the path, which is the golden authentic
+$P_2 = (165, 178, 188)$ = G3 ^B3 vE♭4 = vE♭z. Reversing $X$ and $Y$ reverses the path, which is the golden authentic
 cadence of <a href="ch:ch29#authentic">Chapter 29</a>.</p>
 <p><b>A measurement.</b> Sethares roughness (harmonic partials 1–8, the model of <a href="ch:ch12#tension-curves">Chapter
 12</a>), four notes each, bass included, no unisons, in the voicings of the audio example (C/G, the Western cadential
@@ -567,9 +567,9 @@ two golden chords; a chromatic-mediant cadence from A♭; and the mediant E sett
 <table>
 <caption>Strategies for joining golden and Western chords (costs in sixth-steps; C major home)</caption>
 <tr><th>Strategy</th><th>Traditional analogue</th><th>Mechanism</th><th>Cost</th><th>Example in C</th><th>Works best</th><th>Where</th></tr>
-<tr><td>Strict golden passing</td><td>passing chord</td><td>$P_k = X + kd$, uniform splits</td><td>0 extra</td><td>C – Cg – ^E♭T13/C – A♭</td><td>fifth- and third-related triads of one quality, weak beats</td><td><a href="ch:ch27#quality">27</a></td></tr>
+<tr><td>Strict golden passing</td><td>passing chord</td><td>$P_k = X + kd$, uniform splits</td><td>0 extra</td><td>C – Cg – ^E♭z/C – A♭</td><td>fifth- and third-related triads of one quality, weak beats</td><td><a href="ch:ch27#quality">27</a></td></tr>
 <tr><td>Natural passing</td><td>chromatic passing chords</td><td>uneven splits of whole steps</td><td>0 extra</td><td>F – vF♯g – ^F♯g – G</td><td>stepwise roots</td><td><a href="ch:ch28#escalator">28</a></td></tr>
-<tr><td>Golden cadences</td><td>authentic, plagal, deceptive, Picardy</td><td>passing chords at cadences</td><td>0 extra</td><td>G – vE♭T13/G – vCg/G – C</td><td>phrase ends</td><td><a href="ch:ch29#authentic">29</a></td></tr>
+<tr><td>Golden cadences</td><td>authentic, plagal, deceptive, Picardy</td><td>passing chords at cadences</td><td>0 extra</td><td>G – vE♭z/G – vCg/G – C</td><td>phrase ends</td><td><a href="ch:ch29#authentic">29</a></td></tr>
 <tr><td><b>Overshoot and settle</b></td><td>appoggiatura from beyond; gap-fill</td><td>target lies between source and golden chord; π(Y) planed with the motion</td><td>settle 3 or 6; extra 6 or 12</td><td>G4 B4 D5 – vCg – C</td><td>parallel leaps of any size</td><td>§39.1</td></tr>
 <tr><td>Damped settle</td><td>(spring, as metaphor)</td><td>one voice swings, others creep</td><td>e.g. 8 against 6</td><td>^Bg – Cg – C</td><td>after a full overshoot</td><td>§39.1, proposal</td></tr>
 <tr><td><b>Golden appoggiatura chord</b></td><td>appoggiatura chord, cadential six-four</td><td>golden chord on the beat, resolving by sixth-steps</td><td>2 (Cg → C), 3 (vCg, ^Cg)</td><td>G – Cg – C; ii⁶ – Gg – G</td><td>arrivals on strong beats</td><td>§39.2</td></tr>
@@ -599,7 +599,7 @@ theorem; the use is a proposal.</p>
 pair is a same-quality pair a major third apart, so by the quality theorem it has exactly one golden passing chord, and
 in both cases that chord is a golden image of one of the two triads: A♭ – Cg/A♭ – C passes through π(C) = Cg over the A♭
 bass, and E – Eg – C bends E into π(E) = Eg before falling into C. The strict paths are A♭ – {C ^E♭ vA♭} – Cg/A♭ – C and
-E – Eg – ^GT13/E – C (<code>elastic.py</code> §13). <i>Status:</i> the paths are theorems; calling them cadences is a
+E – Eg – ^Gz/E – C (<code>elastic.py</code> §13). <i>Status:</i> the paths are theorems; calling them cadences is a
 proposal.</p>
 <p><b>The golden backdoor.</b> The jazz backdoor iv – ♭VII – I (Fm – B♭ – C) approaches C from a whole step below. The
 natural passing engine fills B♭ → C with two golden chords on the chromatic root between, B♭ – vBg – ^Bg – C (the

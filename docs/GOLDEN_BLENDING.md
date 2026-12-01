@@ -989,7 +989,7 @@ separately for ch39 and are not printed by elastic.py.)
   π(Y) planed **two** sixth-steps in the direction of motion, and the only additional partial one is π(Y) planed **one**
   (C rising: vC♯g, ^Cg; falling: ^Bg, vCg; Cm rising ^Cg, Cg; falling Bg, ^Bg), independent of the leap size. Proof:
   overshoots of 1, 2, 3 one way sit on three layers, so a full golden overshoot uses each once; of the six orders
-  (2, 1, 3) is golden, (1, 2, 3) bronze (A♭T13), (3, 1, 2) silver (C♯s), three are not tertian.
+  (2, 1, 3) is golden, (1, 2, 3) bronze (A♭z), (3, 1, 2) silver (C♯s), three are not tertian.
 - **Double duty.** vCg (partial overshoot of every falling leap into C) is the strict passing chord of the smooth V → I;
   ^Bg (full overshoot from above) is the last chord of the natural path B♭ – vBg – ^Bg – C.
 - **Cg as overshoot** needs converging voices; sources among the 24 triads: C (voice exchange), F (A → E, F → G), Fm, Cm,
@@ -1016,7 +1016,7 @@ separately for ch39 and are not printed by elastic.py.)
   (six), 12 (six), 15 (six), 18 (three). Cm has the same distribution (vCg at 2).
 - Ten golden triads resolve into C with every voice moving ≤ a semitone; ^Cg and vC♯g fall in every moving voice, vCg
   and ^Bg rise: the overshoot chords of 17.2.
-- **The cadential six-four in 36-ET**: C/G – vCg/G – vE♭T13/G – G (strict path of the upper voices G3 C4 E4 → G3 B3 D4) is
+- **The cadential six-four in 36-ET**: C/G – vCg/G – vE♭z/G – G (strict path of the upper voices G3 C4 E4 → G3 B3 D4) is
   the golden authentic cadence reversed; vCg/G serves both I⁶₄ → V (falling, cost 6) and V → I (rising).
 - Roughness [Measurement, four notes incl. bass, el §14]: Cg 2.292 / C 1.956 (C3 C4 …); Gg 2.903 / G 2.604 (G2 G3 …);
   vCg/G 2.965 / C/G 2.640.
@@ -1061,9 +1061,9 @@ separately for ch39 and are not printed by elastic.py.)
 ### 15.8 Further strategies [path facts exhaustive by the engine, use Proposal; el §13]
 - **Golden backdoor**: Fm – B♭ – vBg – ^Bg – C (natural path; ^Bg → C rises in every voice, 2 + 3 + 1).
 - **Golden chromatic-mediant cadence**: A♭ – Cg/A♭ – C (strict A♭ – {C ^E♭ vA♭} – Cg/A♭ – C) and E – Eg – C (strict
-  E – Eg – ^GT13/E – C): the golden passing chord of each mediant pair is a projection.
+  E – Eg – ^Gz/E – C): the golden passing chord of each mediant pair is a projection.
 - **Golden pedal six-four**: C – vFg/C – C (17.6).
-- **Cadential palindrome**: C/G – vCg/G – vE♭T13/G – G – vE♭T13/G – vCg/G – C.
+- **Cadential palindrome**: C/G – vCg/G – vE♭z/G – G – vE♭z/G – vCg/G – C.
 
 ### 15.9 Audio (textbook/audio/ch39, all expanded by SongMap with explicit voicings)
 `overshoot_def`, `elastic_phrase`, `damped_settle`, `appoggiatura_def`, `suspensions_def`, `anticipation_escape`,

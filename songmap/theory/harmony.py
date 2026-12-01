@@ -19,12 +19,13 @@ QUALITY = {
     # 36edo golden family (docs/GOLDEN_THEORY.md): stacked golden thirds 2/phi ~ 11 sixth-steps
     "g": (0, 11 / 3, 22 / 3), "g7": (0, 11 / 3, 22 / 3, 11),
     "s": (0, 10 / 3, 20 / 3),            # silver: stacked golden minor thirds (0-10-20)
-    "T13": (0, 13 / 3, 26 / 3),          # golden's partner on the equal-third line
+    "z": (0, 13 / 3, 26 / 3),            # bronze: golden's partner on the equal-third line
 }
+OLD_QUALITY = {"T13": "z"}                # former spellings, still read
 DEGREE_INDEX = {3: 1, 5: 2, 7: 3, 9: 4}
 
 
-_QUAL = "|".join(sorted((re.escape(q) for q in QUALITY if q), key=len, reverse=True))
+_QUAL = "|".join(sorted((re.escape(q) for q in (*QUALITY, *OLD_QUALITY) if q), key=len, reverse=True))
 _CHORD = re.compile(r"([\^v]*)([A-G])([#b]?)(" + _QUAL + r")?(?:\(([^)]*)\))?(?:/([\^v]*)([A-G])([#b]?))?")
 _ACC = {"#": 1, "b": -1, "": 0}
 
@@ -35,13 +36,13 @@ def _ud(prefix: str) -> float:
 
 
 def parse_chord(sym: str) -> tuple[float, tuple, float]:
-    """'F#m7/C#' -> (root pc, intervals, bass pc). 36edo: '^C', 'vEbm', 'Cg', 'Cg7', 'C(v3,^5)', 'Cs'."""
+    """'F#m7/C#' -> (root pc, intervals, bass pc). 36edo: '^C', 'vEbm', 'Cg', 'Cg7', 'C(v3,^5)', 'Cs', 'Cz'."""
     m = _CHORD.fullmatch(sym.strip())
     if not m:
         raise NotationError(f"chord '{sym}' not understood; qualities: {', '.join(q or 'maj' for q in QUALITY)}; "
                             "sixth-step roots take ^/v prefixes (^C, vEb); alterations go in parentheses: C(v3,^5)")
     root = pc_semitones(LETTER[m[2].lower()] + _ACC[m[3]] + _ud(m[1]))
-    ivs = list(QUALITY[m[4] or ""])
+    ivs = list(QUALITY[OLD_QUALITY.get(m[4], m[4]) or ""])
     if m[5]:
         for item in m[5].split(","):
             a = re.fullmatch(r"\s*([\^v]+)(\d+)\s*", item)
@@ -73,7 +74,10 @@ class Chord:
     @classmethod
     def parse(cls, sym: str) -> "Chord":
         root, ivs, bass = parse_chord(sym)
-        return cls(sym.strip(), root, ivs, bass)
+        sym = sym.strip()
+        for old, new in OLD_QUALITY.items():             # shown in today's spelling wherever it came from
+            sym = sym.replace(old, new)
+        return cls(sym, root, ivs, bass)
 
     def home_root(self, tonic: int) -> int:
         """Root MIDI note nearest the key's home tonic (within -6..+5 semitones)."""

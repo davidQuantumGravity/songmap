@@ -71,9 +71,9 @@ def chain_pos(p):
 
 # --------------------------------------------------------------------------- chords
 TRI = {"": (0, 12, 21), "m": (0, 9, 21), "aug": (0, 12, 24), "dim": (0, 9, 18),
-       "g": (0, 11, 22), "s": (0, 10, 20), "T13": (0, 13, 26)}
+       "g": (0, 11, 22), "s": (0, 10, 20), "z": (0, 13, 26)}
 CONSONANT = ("", "m")
-METALLIC = ("g", "s", "T13")
+METALLIC = ("g", "s", "z")
 
 
 def chord(r, q):
@@ -758,7 +758,7 @@ def s12_inflections():
         S = frozenset((d + m) % EDO for d, m in zip(sorted(MAJOR), mv))
         c = triad_census(S)
         print(f"   {nm:40s} {names(S):34s} census {c}  Myhill {myhill(S)}  MOS {is_mos(S)}  "
-              + ", ".join(triad_label(chord(r, q)) for r, q in triads_in(S, ("", "m", "g", "s", "T13"))))
+              + ", ".join(triad_label(chord(r, q)) for r, q in triads_in(S, ("", "m", "g", "s", "z"))))
     ms = [x for x in inf if myhill(x[1])]
     print(f"\n  inflections with Myhill's property: {len(ms)}: " + "; ".join(f"{names(S)} {c}" for _, S, c in ms[:6]))
 
@@ -922,7 +922,7 @@ def s17_applied():
             continue
         lab = triad_label(S)
         kind = ("golden" if lab.endswith("g") and "{" not in lab else
-                "metallic" if any(lab.endswith(t) for t in ("s", "T13")) and "{" not in lab else
+                "metallic" if any(lab.endswith(t) for t in ("s", "z")) and "{" not in lab else
                 "western" if "{" not in lab else "other")
         rows[kind] += 1
         lst.append((sum(map(abs, mv)), mv, lab, kind))
@@ -997,7 +997,7 @@ SKETCHES = [
 def s19_roughness():
     H("19. Roughness of the chords used (Sethares model; close position, root C4; measurement)")
     rows = [("C major", (0, 12, 21)), ("C minor", (0, 9, 21)), ("C aug", (0, 12, 24)), ("C dim", (0, 9, 18)),
-            ("Cg golden", (0, 11, 22)), ("Cs silver", (0, 10, 20)), ("CT13 bronze", (0, 13, 26)),
+            ("Cg golden", (0, 11, 22)), ("Cs silver", (0, 10, 20)), ("Cz bronze", (0, 13, 26)),
             ("C(v3) = C vE G", (0, 11, 21)), ("C(^3) = C ^E G", (0, 13, 21)), ("C(^5) = C E ^G", (0, 12, 22)),
             ("Cmaj7", (0, 12, 21, 33)), ("Cg7", (0, 11, 22, 33))]
     print(f"  {'chord':18s} {'harmonic':>9s} {'golden spectrum':>16s}")

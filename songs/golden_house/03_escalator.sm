@@ -2,7 +2,7 @@
 # 126 BPM: a sidechained saw pad, a pluck arpeggio, a rolling off-beat bass, a lead, and long builds.
 # Golden techniques: the golden escalator and the golden authentic cadence (Chapters 28 and 29). In every loop F
 # climbs to G through two golden chords, a beat each, the passing engine moving every voice by sixth-steps; and in
-# the build and the drop G reaches C through vEbT13/G and vCg/G, the four-chord golden authentic cadence, which
+# the build and the drop G reaches C through vEbz/G and vCg/G, the four-chord golden authentic cadence, which
 # lands the drop. The lead holds G through the cadence (G is a tone of every chord in it) and over vF#g (no rub),
 # and rests on ^F#g, whose ^F# lies two sixth-steps under G.
 # Form (80 bars): intro 16, rise 16, breakdown 16, build 8, peak 16, outro 8.
@@ -12,9 +12,9 @@ kit kick=kick/v0(tune=48, sweep=30, decay=.5, click=.3, drive=2) clap=clap/v0 ha
 
 prog loop      "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1"
 prog slow      "Am:2 F:1.5 ~g:0.25 ~g:0.25 G:2 C:2"
-prog climb     "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 G:0.5 vEbT13/G:0.25 vCg/G:0.25"
-prog drop_loop "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbT13/G:0.25 vCg/G:0.25"
-prog ending    "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbT13/G:0.25 vCg/G:0.25 C:4"
+prog climb     "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 G:0.5 vEbz/G:0.25 vCg/G:0.25"
+prog drop_loop "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbz/G:0.25 vCg/G:0.25"
+prog ending    "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbz/G:0.25 vCg/G:0.25 C:4"
 
 # the lead (C major, 0 = C): it holds G over every golden chord
 theme = {deg: "=f 2/8 4/8 7/4 4/8^ 7/8 9/4 | 7/4. 5/8 4/4 2/4 | 5/4 3/4 4/4 r/4 | 6/4 4/4 4/2"}

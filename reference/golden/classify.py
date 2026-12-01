@@ -81,7 +81,7 @@ def equal_third(s):
     return None
 
 
-TNAME = {9: "dim", 10: "silver", 11: "golden", 12: "aug", 13: "T13", 8: "T8", 14: "T14"}
+TNAME = {9: "dim", 10: "silver", 11: "golden", 12: "aug", 13: "bronze", 8: "T8", 14: "T14"}
 
 
 def label(s):
@@ -164,7 +164,7 @@ def main():
         n = equal_third(pcset(other))
         partners[TNAME.get(n, f"T{n}") if n else label(pcset(other))] += 1
     print("partner of the golden chord, over all Western-to-Western paths:", dict(partners))
-    print("Equal-third line T_n = {0, n, 2n}: n = 9 dim, 10 silver, 11 golden, 12 aug, 13 T13.")
+    print("Equal-third line T_n = {0, n, 2n}: n = 9 dim, 10 silver, 11 golden, 12 aug, 13 bronze.")
     print("Caug -> Cg -> Cs -> Cdim is ONE uniform path (root holds; third -1, fifth -2 sixth-steps per chord).")
 
     H("D. Golden sevenths (4 voices, uniform paths)")

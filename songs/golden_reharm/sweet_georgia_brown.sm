@@ -1,25 +1,25 @@
 # Sweet Georgia Brown: golden reharmonization (plain, touched, steeped), made with `songmap reharm` (docs/REHARM.md).
 # Bernie, Pinkard & Casey, 1925. Bars 1-32 of the OpenEWLD lead sheet.
 # The same arrangement each time; only the harmony changes. `touched` never alters the melody.
-#   touched  bar  4.00  cadence   vBbT13/D - vGg/D
-#   touched  bar  8.00  cadence   vEbT13/G - vCg/G
-#   touched  bar 12.00  cadence   vAbT13/C - vFg/C
+#   touched  bar  4.00  cadence   vBbz/D - vGg/D
+#   touched  bar  8.00  cadence   vEbz/G - vCg/G
+#   touched  bar 12.00  cadence   vAbz/C - vFg/C
 #   touched  bar 14.50  strict    vFg/C
 #   touched  bar 16.75  strict    vDg/A
-#   touched  bar 20.00  cadence   vBbT13/D - vGg/D
+#   touched  bar 20.00  cadence   vBbz/D - vGg/D
 #   touched  bar 24.50  strict    Dg/G
 #   touched  bar 27.50  colour    vDg
 #   touched  bar 28.50  strict    Ag
 #   touched  bar 30.25  colour    Ebg
 #   touched  bar 31.25  strict    vCg/G
-#   steeped  bar  4.00  cadence   vBbT13/D - vGg/D
-#   steeped  bar  8.00  cadence   vEbT13/G - vCg/G
-#   steeped  bar 12.00  cadence   vAbT13/C - vFg/C
+#   steeped  bar  4.00  cadence   vBbz/D - vGg/D
+#   steeped  bar  8.00  cadence   vEbz/G - vCg/G
+#   steeped  bar 12.00  cadence   vAbz/C - vFg/C
 #   steeped  bar 14.50  strict    vFg/C
 #   steeped  bar 15.75  colour    Fg   (melody bends: 1)
 #   steeped  bar 16.25  strict    vAg/E
 #   steeped  bar 16.75  strict    vDg/A
-#   steeped  bar 20.00  cadence   vBbT13/D - vGg/D
+#   steeped  bar 20.00  cadence   vBbz/D - vGg/D
 #   steeped  bar 24.50  strict    Dg/G
 #   steeped  bar 25.50  colour    vDg
 #   steeped  bar 26.50  colour    Ag
@@ -39,10 +39,10 @@ plain_bass = {notes: "d--4@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#-
 prog plain_prog "D7:4 G7:4 C7:4 F:1 C7:1 F:1 Em7:0.5 A7:0.5 D7:4 G7:4 Dm:1 A7:1 Dm:1 A7:1 F:0.5 E7:0.5 Eb7:0.5 D7:0.5 G7:0.5 C7:0.5 F:1"
 touched_tune = {notes: "d4@79 e@75 f#@77 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 a4@79 f#@77 | d1@79 | d4@79 e@75 f@76 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 b4@81 a@79 | g1@84 | c4@77 d@73 e@75 c@71 | g@84 e@75 a@79 g@77 | c+2@88 g4@77 e@75 | c@77 c8@71 d4@73 c8@71 d4@73 | a1@86 | r4 c8@71 d4@73 c8@71 d4@73 | a2.@86 a4@79 | g@84 e@75 a2@79 | d4@79 e@75 f#@77 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 a4@79 f#@77 | d1@79 | d4@79 e@75 f@76 d@73 | a@86 f@76 b@81 a@79 | d+2@90 b4@81 a@79 | g1@84 | a4.@86 a@79 r4 | g8@84 e4@75 a4.@79 r4 | a@86 a@79 a@79 a@79 | g8@84 e4@75 a4.@79 r4 | c@77 d@73 f@76 a@79 | c+@88 c#+@83 d+@84 a@79 | g2@84 c+4@82 a@79 | f@82 r2."}
 touched_bass = {notes: "d--4@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 d--@69 d--@79 ^bb--@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 g---@69 g---@79 ^eb--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 c--@69 c--@79 ^ab--@69 | f---@79 a---@69 c--@79 a---@69 | c--@79 e--@69 c--@79 ^ab--@69 | f---@79 a---@69 c--@79 f---@69 | e---@79 g---@69 a---@79 a---@79 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 d--@69 d--@79 ^bb--@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 g---@79 vf#--@69 | d--@79 f--@69 a--@79 d--@69 | a---@79 c#--@69 e--@79 c#--@69 | d--@79 f--@69 vd--@79 ^f--@69 | a---@79 c#--@69 a---@79 vc#--@69 | f---@79 a---@69 e---@79 ab---@69 | eb--@79 eb--@79 d--@79 f#--@69 | g---@79 g---@79 c--@79 e--@69 | f---@79 a---@69 c--@79 a---@69"}
-prog touched_prog "D7:3 vBbT13/D:0.5 vGg/D:0.5 G7:3 vEbT13/G:0.5 vCg/G:0.5 C7:3 vAbT13/C:0.5 vFg/C:0.5 F:1 C7:0.5 vFg/C:0.5 F:1 Em7:0.5 A7:0.25 vDg/A:0.25 D7:3 vBbT13/D:0.5 vGg/D:0.5 G7:3.5 Dg/G:0.5 Dm:1 A7:1 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 F:0.5 E7:0.5 Eb7:0.25 Ebg:0.25 D7:0.5 G7:0.25 vCg/G:0.25 C7:0.5 F:1"
+prog touched_prog "D7:3 vBbz/D:0.5 vGg/D:0.5 G7:3 vEbz/G:0.5 vCg/G:0.5 C7:3 vAbz/C:0.5 vFg/C:0.5 F:1 C7:0.5 vFg/C:0.5 F:1 Em7:0.5 A7:0.25 vDg/A:0.25 D7:3 vBbz/D:0.5 vGg/D:0.5 G7:3.5 Dg/G:0.5 Dm:1 A7:1 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 F:0.5 E7:0.5 Eb7:0.25 Ebg:0.25 D7:0.5 G7:0.25 vCg/G:0.25 C7:0.5 F:1"
 steeped_tune = {notes: "d4@79 e@75 f#@77 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 a4@79 f#@77 | d1@79 | d4@79 e@75 f@76 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 b4@81 a@79 | g1@84 | c4@77 d@73 e@75 c@71 | g@84 e@75 a@79 g@77 | c+2@88 g4@77 e@75 | c@77 c8@71 d4@73 c8@71 d4@73 | a1@86 | r4 c8@71 d4@73 c8@71 d4@73 | a2.@86 va4@79 | g@84 e@75 a2@79 | d4@79 e@75 f#@77 d@73 | a@86 f#@77 b@81 a@79 | d+2@90 a4@79 f#@77 | d1@79 | d4@79 e@75 f@76 d@73 | a@86 f@76 b@81 a@79 | d+2@90 b4@81 a@79 | g1@84 | a4.@86 a@79 r4 | g8@84 e4@75 a4.@79 r4 | a@86 a@79 a@79 a@79 | g8@84 e4@75 a4.@79 r4 | c@77 d@73 f@76 a@79 | c+@88 c#+@83 d+@84 a@79 | g2@84 c+4@82 ^ab@79 | f@82 r2."}
 steeped_bass = {notes: "d--4@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 d--@69 d--@79 ^bb--@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 g---@69 g---@79 ^eb--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 e--@69 g--@79 e--@69 | c--@79 c--@69 c--@79 ^ab--@69 | f---@79 a---@69 c--@79 a---@69 | c--@79 e--@69 c--@79 ^ab--@69 | f---@79 a---@69 a---@79 f---@79 | e---@79 e---@79 a---@79 a---@79 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 f#--@69 a--@79 f#--@69 | d--@79 d--@69 d--@79 ^bb--@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 d--@79 b---@69 | g---@79 b---@69 g---@79 vf#--@69 | d--@79 f--@69 vd--@79 ^f--@69 | a---@79 c#--@69 a---@79 vc#--@69 | d--@79 f--@69 vd--@79 ^f--@69 | a---@79 c#--@69 a---@79 vc#--@69 | f---@79 f---@79 e---@79 e---@79 | eb--@79 eb--@79 d--@79 d--@79 | g---@79 g---@79 c--@79 c--@79 | f---@79 a---@69 c--@79 a---@69"}
-prog steeped_prog "D7:3 vBbT13/D:0.5 vGg/D:0.5 G7:3 vEbT13/G:0.5 vCg/G:0.5 C7:3 vAbT13/C:0.5 vFg/C:0.5 F:1 C7:0.5 vFg/C:0.5 F:0.75 Fg:0.25 Em7:0.25 vAg/E:0.25 A7:0.25 vDg/A:0.25 D7:3 vBbT13/D:0.5 vGg/D:0.5 G7:3.5 Dg/G:0.5 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 F:0.25 Fg:0.25 E7:0.25 Eg:0.25 Eb7:0.25 Ebg:0.25 D7:0.25 vGg/D:0.25 G7:0.25 vCg/G:0.25 C7:0.25 vFg/C:0.25 F:1"
+prog steeped_prog "D7:3 vBbz/D:0.5 vGg/D:0.5 G7:3 vEbz/G:0.5 vCg/G:0.5 C7:3 vAbz/C:0.5 vFg/C:0.5 F:1 C7:0.5 vFg/C:0.5 F:0.75 Fg:0.25 Em7:0.25 vAg/E:0.25 A7:0.25 vDg/A:0.25 D7:3 vBbz/D:0.5 vGg/D:0.5 G7:3.5 Dg/G:0.5 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 Dm:0.5 vDg:0.5 A7:0.5 Ag:0.5 F:0.25 Fg:0.25 E7:0.25 Eg:0.25 Eb7:0.25 Ebg:0.25 D7:0.25 vGg/D:0.25 G7:0.25 vCg/G:0.25 C7:0.25 vFg/C:0.25 F:1"
 plain    32 | melody:plain_tune chords:hold(voices=4, range=[52,70]) bass:plain_bass drums:{ride: {steps: "x..x.xx..x.x", vel: [.42, .24, .16, .34, .24, .16]}, hat: {steps: "...x.....x..", vel: [.3]}} prog=plain_prog dyn=mp swing=0.64
 touched  32 | melody:touched_tune chords:hold(voices=4, range=[52,70]) bass:touched_bass drums:{ride: {steps: "x..x.xx..x.x", vel: [.42, .24, .16, .34, .24, .16]}, hat: {steps: "...x.....x..", vel: [.3]}} prog=touched_prog dyn=mp swing=0.64
 steeped  32 | melody:steeped_tune chords:hold(voices=4, range=[52,70]) bass:steeped_bass drums:{ride: {steps: "x..x.xx..x.x", vel: [.42, .24, .16, .34, .24, .16]}, hat: {steps: "...x.....x..", vel: [.3]}} prog=steeped_prog dyn=mp swing=0.64

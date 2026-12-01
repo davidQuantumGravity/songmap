@@ -43,7 +43,7 @@ The first checks structure and references. The second renders your chapter's aud
 - **Cross-references:** `<a href="ch:ch05#comma">the Pythagorean comma</a>`. These are checked.
 - **Math:** KaTeX, with `$...$` inline and `$$...$$` display. Escape `<` as `&lt;` in prose and math inside HTML. Keep LaTeX simple: `\frac`, `\log_2`, `\varphi`, `\mathbb{Z}_{12}`, `\pmod{12}`, `\approx`, `\cdot`, `^{}`, `_{}`, matrices only if needed.
 - **Figures:**
-  - `<pianoroll edo="36" notes="G2 G3 B3 D4 ; G2 G3 ^B3 vEb4 ; G2 G3 vC4 ^Eb4 ; C3 G3 C4 E4" labels="G ; vEbT13/G ; vCg/G ; C" title="V → I, strict path"></pianoroll>`. Chords are separated by `;`, notes are names with octave (C4 = middle C), and `^`/`v` prefixes are allowed. Keep the pitch range under about two octaves.
+  - `<pianoroll edo="36" notes="G2 G3 B3 D4 ; G2 G3 ^B3 vEb4 ; G2 G3 vC4 ^Eb4 ; C3 G3 C4 E4" labels="G ; vEbz/G ; vCg/G ; C" title="V → I, strict path"></pianoroll>`. Chords are separated by `;`, notes are names with octave (C4 = middle C), and `^`/`v` prefixes are allowed. Keep the pitch range under about two octaves.
   - `<pc-circle edo="12" marks="0 4 7" path="0 7 2 9 4 11 6 1 8 3 10 5 0" title="..."></pc-circle>`. Pitch classes are steps of the EDO (36-ET: C = 0, ^C = 1, vC# = 2, C# = 3, …).
   - Small inline `<svg>` is allowed (use `currentColor` and CSS variables, never hard-coded black or white).
   - Use HTML `<table>` freely.
@@ -76,7 +76,7 @@ master: clean
 
 **Harmony strings:** `Chord:bars` tokens.
 - Chord symbols: C, Cm, Cdim, Caug, Csus4, C7, Cmaj7, Cm7, Cm7b5, Cdim7, C6, Cm6, C9, Cadd9.
-- In 36edo also: `Cg` (golden), `Cg7`, `Cs` (silver), `CT13` (bronze), `^C`, `vEbm`, `C(v3,^5)`, `Cm(^3)`.
+- In 36edo also: `Cg` (golden), `Cg7`, `Cs` (silver), `Cz` (bronze), `^C`, `vEbm`, `C(v3,^5)`, `Cm(^3)`.
 - `N.C.` = silence.
 - Passing placeholders: `~` = System 1 (strict path); `~g`, `~g7` = System 2 (natural). Two in a row = both passing chords P1 and P2.
 
@@ -135,7 +135,7 @@ The golden suite in `golden_audio/` (see `golden_audio/entries.json` for titles)
   | Cg | C vE ^G | 0, 11, 22 | 1 : 2/φ : 4/φ² |
   | Cg7 | C vE ^G B | 0, 11, 22, 33 | 1 : 2/φ : 4/φ² : 8/φ³ |
   | Cs (silver) | C ^E♭ vG | 0, 10, 20 | |
-  | CT13 (bronze) | C ^E vA | 0, 13, 26 | |
+  | Cz (bronze) | C ^E vA | 0, 13, 26 | |
 
   Slash = bass note (vCg/G). Alterations: C(v3,^5).
 - **Intervals:** in cents ("366.91 c") and ratios (3/2, φ). Chord shapes in sixth-steps above the root: (0, 11, 22).

@@ -958,7 +958,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "0fd191bdeed8e51881fcb009bbc081d1465ec5c843e2ee6c3741e2138886e07a",
-      "sha256": "4ef4c99a91456bad820f9edbed668721e45540258028450f9febcb37dd0f002d",
+      "sha256": "cf373054406156c8aa2fc2da12aa97d0a1d2ecec4820561d60ce6f9eaca1c0be",
       "note_digest": "db283dd4542233d059d6614ada901cac2934da986e38790039564760cadbed85",
       "frames": 496,
       "changes": [
@@ -1480,7 +1480,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "d2b75ef196204aca45ede693039a8430b814b1b276a5a0dbd72ebaa99ea0cb3c",
-      "sha256": "4fb3c38e2dbe072add7e8b3d9a189a5a4b097b12c6477d4caf0be4d3ae03f898",
+      "sha256": "f857b9065caad3356be18b2df7a99d16d7ac47565b4abb977123656def52f99f",
       "note_digest": "a08c64dbcf3d527e53a0b222deb4ee43d41dd93ef2f62b314feb086a914feb52",
       "frames": 1174,
       "changes": [
@@ -1807,7 +1807,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "be1bcc7ed70ef3c0ec055381dce4137d701f8a81fc4420a685520b15c3c44113",
-      "sha256": "41ef1db561f109ebc592da6ca60046d869d4a7c6e92bf5503144ddb229c8fe9d",
+      "sha256": "5a051f1ff948212cc525890130ec7d023a9945c1f12a9b57aeacc3951893c0e7",
       "note_digest": "f82513e87825a610c33c58d27561945c46376b10f6396dd0d77b21ce2c676d22",
       "frames": 810,
       "changes": [
@@ -3344,7 +3344,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "13b6ccfcc15306d697d2f76313fc1ecdb09f5fdf8e633ecd0297df9e07adba8c",
-      "sha256": "f8ed78e33ae2c10a9b03d4b5190cc8366284fa1204f0b762c1d7e518b528484a",
+      "sha256": "c0c0a98efb6d9bd8ff5fad59e0bf719a2770fd98628394e0c7a2be8ee7528c7c",
       "note_digest": "62b262886c2804b0db8baf4b7fdfecde1fd85163b6ea3ea75d273c6abaf4c4e1",
       "frames": 975,
       "changes": [
@@ -3489,7 +3489,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "33508b97773e913ab701bd0d4fce3d5abd47eb5611d53b67eff7b993b62670d0",
-      "sha256": "33fc903ceec193a5b67c06905fe521540f647ae3c3ef7cfb4ca3d893048a1cfa",
+      "sha256": "0c8b883f71874a06777d942bda7f28e6a90f36daab1c1cbd3fba95f480a027d4",
       "note_digest": "2bead02e9b785c9c6db1eceaa23c22f679cce6ee6d8dc71baf65b112374acb2d",
       "frames": 555,
       "changes": [
@@ -3509,7 +3509,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "c65cb5045ba6d316d0c49d71ed2f52c6354df15c524a06c1ad6f7b75a563a99f",
-      "sha256": "6af411502a9a4e2d5e46f3dffe32e7613c7cfc30eecde113710d4392f60fdee8",
+      "sha256": "ebae3a5d7d604a3ff9ad60c6a60ccb3e677874ab6fdf315729d61133143eca11",
       "note_digest": "4f2b083c5938c56ff168734a1cc8f090a37d16694830ee1b413ed041853d7e77",
       "frames": 875,
       "changes": [
@@ -3529,7 +3529,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "291544ea46334e51af60deaa123a06600a50b3669e05a86178a3a77e875d2e13",
-      "sha256": "baeeb5f71b6105fcb83ef6a2d5f58732a9ef530b5d3d96a63aeb96bed302fe1a",
+      "sha256": "dcf1683ec444a2fcf529c08d9df1b584e2fcaf4aeb98cac6d94fd1b95c7c6daf",
       "note_digest": "305adccab52a5a2b67a8643f4f8870ddcc346344920ef713ff5fddb021658db7",
       "frames": 795,
       "changes": [
@@ -3649,7 +3649,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "9f1adb19efc59837eb250f5d74273bbe7aee4ea4b3cc5ad4dc11cbd9a7d85828",
-      "sha256": "b440f95d372d9670a01688d6eeef71877a29bcd92c6b3f4a3b0c26a4008710e2",
+      "sha256": "482ab2cda37c70208e11395603958f5a7d0fa8547899a5f467ca92b6502cefa9",
       "note_digest": "fec62efd1ad9570e783f7fdb48fbc6f8f8388b6c0ee0cc25dc9909b92ab9fb65",
       "frames": 1029,
       "changes": [
@@ -3735,7 +3735,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "b8eb5c6c9be0df8f6f0ef2927d7dd1cd78e1a83e6954ef4ff4cdbfe8949fcbe9",
-      "sha256": "85ef41b2b34e72016f34ab98c3e96a756f27f2fcc76c8cff8b4a077330922754",
+      "sha256": "6bb37add4395ba7aa60ede833efa61095e38b0681de67610cffcb135f0b59b7f",
       "note_digest": "5d71bdb0fb5ec68cdb81a7582156002a79b856f25e683f665023f1abc9578858",
       "frames": 1057,
       "changes": [
@@ -3755,7 +3755,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "94be529c872869c4fd2742bc97bb51d6aa5e3ccb25fc61e63a93949420825722",
-      "sha256": "b0d4aa94bce92f17a90046516f2500540331b782776451c45f4cc4ee6d46be5b",
+      "sha256": "afe9e1acf7c180e5f3aed05f8524173604953e9b7a6b6704c2f9cb755d843ac7",
       "note_digest": "af58810b06e5b8d1a174ccc4a7a1590b0af8619beb999b4d118e5ef72173035d",
       "frames": 776,
       "changes": [
@@ -6806,7 +6806,7 @@
       "status": "updated",
       "reason": "Uses the previously balanced SFZ song edition.",
       "original_sha256": "3296ae5104a07d7ce020e79e0776a57473967c4eba7ff3149107d88ec90c77e0",
-      "sha256": "a28afa015f0edc357643df27231a4063e20c2f2c7621671dac1eee66a9df409b",
+      "sha256": "4bd8ed30bcf1c464c25b1a8ffd7d22781e659fd88e627d6de59f2c799b202772",
       "note_digest": "2a15934ae5c23e324b4f1dc0985a1cd5387adde72a914223a505702cc5b758a0",
       "frames": 4520,
       "changes": [
@@ -6870,7 +6870,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "67074d90eea64ea727bcc2868a825aa56aeba8979cd6fddc32f9ab573880a015",
-      "sha256": "8ff336fa896569637bfd45d48ace62058c421c7536f4e427c995ac75a3654a11",
+      "sha256": "f108ed6f4825c6d131db3eed08f73cec2c7158470492c47db9f2d7de5dd4bd4b",
       "note_digest": "6e12984301f7b65f23cea3d582396d5112e0e5e70700cf111a850f72787ad500",
       "frames": 390,
       "changes": [
@@ -7457,8 +7457,8 @@
       "playback_source": "textbook/audio/ch49/escalator.songmap.yaml",
       "status": "retained",
       "reason": "Intentional sustained, electronic, spectral or controlled demonstration.",
-      "original_sha256": "9de4124953b49e7b606867337509426743f396ede45831bcccd7ef7f1207e570",
-      "sha256": "9de4124953b49e7b606867337509426743f396ede45831bcccd7ef7f1207e570",
+      "original_sha256": "a42f63a52a97ac9fbac541b86690ac5216893ff8149f041334c3932bc1324a41",
+      "sha256": "a42f63a52a97ac9fbac541b86690ac5216893ff8149f041334c3932bc1324a41",
       "note_digest": "52982d063b64fea83ae9e56bcecdc4142ae7d231274f5b1dd8cfa853622c2f2a",
       "frames": 4691,
       "changes": []
@@ -7470,8 +7470,8 @@
       "playback_source": "textbook/audio/ch49/escalator_ab.songmap.yaml",
       "status": "retained",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
-      "original_sha256": "3351f7bffa6edf924b6345b9555f146a76edfbcf3fdff7d95c2c574f37de4f01",
-      "sha256": "3351f7bffa6edf924b6345b9555f146a76edfbcf3fdff7d95c2c574f37de4f01",
+      "original_sha256": "2bc11eebb82c0f0f21f4a529060b5390695e2a9eb9d234aaf5a814b099d03ddc",
+      "sha256": "2bc11eebb82c0f0f21f4a529060b5390695e2a9eb9d234aaf5a814b099d03ddc",
       "note_digest": "68a4ec007deb93f5fd0e3608d4512cdc05dbe9515fbdea41331086bc83c03f8e",
       "frames": 547,
       "changes": []
@@ -7942,7 +7942,7 @@
       "status": "updated",
       "reason": "Sampled musical voices; engineered golden spectra, electronic patches and long pedals retained.",
       "original_sha256": "424bb0f47b084c9e8fecd1552658fa212ef7720798d1b0e20e0b5711543b2f13",
-      "sha256": "ce4758829264ba277cd5cfabf3b21ae0691140aee48cb50bcfa92596518e18c1",
+      "sha256": "120dbf89e1c96d6587ec855e06768e9500415d3abf07731707b69395b5f3670c",
       "note_digest": "7f04ee7c9e7cb158fa7829aeca07635d58e66ef9704bb3559ff3a6100fd4699f",
       "frames": 1065,
       "changes": [
@@ -8565,8 +8565,8 @@
       "playback_source": "songs/sfz_revisited/golden/01_golden_hour_lullaby.sm",
       "status": "updated",
       "reason": "Previously balanced SFZ edition; original score retained.",
-      "original_sha256": "b18fecd039f174f081c2c5ce31d31541ccf11b8104d52866eb947d74c6741c8c",
-      "sha256": "ba07db97361c43ffd8574decea801377c059469ec6e8346873ed081bf4b194b9",
+      "original_sha256": "c5c58d457d0a8431f05d17b370508a83de64e2d5ad41ecf59238bf4c470587a4",
+      "sha256": "671d834317582272e8869ec43a65d467e0279a447dd7243d6efcdbc67fa5eea1",
       "note_digest": "2a15934ae5c23e324b4f1dc0985a1cd5387adde72a914223a505702cc5b758a0",
       "frames": 4520,
       "changes": []
@@ -8630,8 +8630,8 @@
       "playback_source": "songs/golden/v1/01_golden_hour_lullaby.sm",
       "status": "retained",
       "reason": "Historical archive, sampled edition/audition, or intentional synthesis.",
-      "original_sha256": "d3d90d97bdcad854bcbf791cf59d4446af1c7e12c86176c77ce631fd1970bc1f",
-      "sha256": "d3d90d97bdcad854bcbf791cf59d4446af1c7e12c86176c77ce631fd1970bc1f",
+      "original_sha256": "ce899f76e7e87f91914e831ddc40e962be82952e7516c654fe0971de1c4d45cb",
+      "sha256": "ce899f76e7e87f91914e831ddc40e962be82952e7516c654fe0971de1c4d45cb",
       "changes": []
     },
     {
@@ -8711,8 +8711,8 @@
       "playback_source": "songs/golden_house/03_escalator.sm",
       "status": "retained",
       "reason": "Historical archive, sampled edition/audition, or intentional synthesis.",
-      "original_sha256": "b880332aaad10cf538045529170d9b6b548d7c9bc8e97f3297aa78501cad31af",
-      "sha256": "b880332aaad10cf538045529170d9b6b548d7c9bc8e97f3297aa78501cad31af",
+      "original_sha256": "ff7835488d5fab9e600291d589dac1ab0c86d83efc91a586770ff2e25ef43168",
+      "sha256": "ff7835488d5fab9e600291d589dac1ab0c86d83efc91a586770ff2e25ef43168",
       "changes": []
     },
     {
@@ -9019,8 +9019,8 @@
       "playback_source": "songs/sfz_revisited/golden/01_golden_hour_lullaby.sm",
       "status": "retained",
       "reason": "Historical archive, sampled edition/audition, or intentional synthesis.",
-      "original_sha256": "ba07db97361c43ffd8574decea801377c059469ec6e8346873ed081bf4b194b9",
-      "sha256": "ba07db97361c43ffd8574decea801377c059469ec6e8346873ed081bf4b194b9",
+      "original_sha256": "671d834317582272e8869ec43a65d467e0279a447dd7243d6efcdbc67fa5eea1",
+      "sha256": "671d834317582272e8869ec43a65d467e0279a447dd7243d6efcdbc67fa5eea1",
       "changes": []
     },
     {

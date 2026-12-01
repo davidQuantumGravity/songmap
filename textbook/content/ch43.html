@@ -124,7 +124,7 @@ C9, Cadd9 and others), 36edo songs have the golden family:</p>
 <tr><td><code>Cg</code></td><td>C vE ^G</td><td>0, 11, 22</td><td>golden triad, exact 1 : 2/φ : 4/φ²</td></tr>
 <tr><td><code>Cg7</code></td><td>C vE ^G B</td><td>0, 11, 22, 33</td><td>golden seventh, exact 1 : 2/φ : 4/φ² : 8/φ³</td></tr>
 <tr><td><code>Cs</code></td><td>C ^E♭ vG</td><td>0, 10, 20</td><td>silver triad, the average of C, Cm, Cdim</td></tr>
-<tr><td><code>CT13</code></td><td>C ^E vA</td><td>0, 13, 26</td><td>bronze triad, golden's passing partner</td></tr>
+<tr><td><code>Cz</code></td><td>C ^E vA</td><td>0, 13, 26</td><td>bronze triad, golden's passing partner</td></tr>
 <tr><td><code>C(v3,^5)</code></td><td>C vE ^G</td><td>0, 11, 22</td><td>alteration list: any chord tone bent by sixth-steps</td></tr>
 <tr><td><code>vCg/G</code></td><td>vC ^E♭ G over G</td><td>35, 10, 21</td><td>slash: a bass note (here the golden six-four)</td></tr>
 </table>
@@ -144,7 +144,7 @@ $$f = 440\cdot 2^{(s - 207)/36}\ \text{Hz}.$$
 <p>Example: vE4 has $m = 64$, $s = 191$, $f = 440\cdot 2^{-16/36} = 323.34$ Hz. The exact golden third above C4
 (261.63 Hz) is $261.63\cdot 2/\varphi = 323.39$ Hz: the 36-ET note is 0.24 c flat.</p>
 <p><b>Chord qualities as interval lists</b> (in semitones, as the parser stores them):</p>
-$$\texttt{g} = \left(0, \tfrac{11}{3}, \tfrac{22}{3}\right),\quad \texttt{g7} = \left(0, \tfrac{11}{3}, \tfrac{22}{3}, 11\right),\quad \texttt{s} = \left(0, \tfrac{10}{3}, \tfrac{20}{3}\right),\quad \texttt{T13} = \left(0, \tfrac{13}{3}, \tfrac{26}{3}\right).$$
+$$\texttt{g} = \left(0, \tfrac{11}{3}, \tfrac{22}{3}\right),\quad \texttt{g7} = \left(0, \tfrac{11}{3}, \tfrac{22}{3}, 11\right),\quad \texttt{s} = \left(0, \tfrac{10}{3}, \tfrac{20}{3}\right),\quad \texttt{z} = \left(0, \tfrac{13}{3}, \tfrac{26}{3}\right).$$
 <p>An alteration list adds $\pm\tfrac13$ per mark to the named chord tone. For <code>C(v3,^5)</code>:
 $(0, 4, 7) + (0, -\tfrac13, +\tfrac13) = (0, \tfrac{11}{3}, \tfrac{22}{3})$, which is exactly <code>Cg</code>.</p>
 <p><b>Golden scales from the chain.</b> A golden scale is a window of the golden chain, whose generator φ is 25
@@ -183,9 +183,9 @@ string bridges back to its first chord, as in the first example of this chapter.
 (<code>songmap/theory/passing.py</code>):</p>
 <table>
 <tr><th>Harmony string</th><th>Resolved chords</th></tr>
-<tr><td><code>G:1 ~:0.5 ~:0.5 C:2</code></td><td>G – vE♭T13/G – vCg/G – C</td></tr>
+<tr><td><code>G:1 ~:0.5 ~:0.5 C:2</code></td><td>G – vE♭z/G – vCg/G – C</td></tr>
 <tr><td><code>C:1.5 ~:0.5 F:2</code></td><td>C – vFg/C – F</td></tr>
-<tr><td><code>C:1 ~:0.5 ~:0.5 Ab:2</code></td><td>C – Cg – ^E♭T13/C – A♭</td></tr>
+<tr><td><code>C:1 ~:0.5 ~:0.5 Ab:2</code></td><td>C – Cg – ^E♭z/C – A♭</td></tr>
 <tr><td><code>F:1 ~:0.5 ~:0.5 G:2</code></td><td>F – vF♯dim(v3) – vA♭g7(v7)/^F♯ – G</td></tr>
 <tr><td><code>F:1 ~g:0.5 ~g:0.5 G:2</code></td><td>F – vF♯g – ^F♯g – G</td></tr>
 <tr><td><code>G:1 ~g:0.5 ~g:0.5 Am:2</code></td><td>G – vA♭g – A♭g – Am</td></tr>
@@ -231,7 +231,7 @@ penalties for incomplete voicings); and finally more even splits.</li>
 $$P_1 = \tfrac{2X + Y}{3}, \qquad P_2 = \tfrac{X + 2Y}{3},$$
 <p>the averaging principle of <a href="ch:ch25#averaging">Chapter 25</a> (voices that leap are held instead, as the bass
 is here). For V → I in C the engine's lines, in sixth-steps (C4 = 180), are</p>
-<pianoroll edo="36" notes="G2 G3 B3 D4 ; G2 G3 ^B3 vEb4 ; G2 G3 vC4 ^Eb4 ; C3 G3 C4 E4" labels="G ; vEbT13/G ; vCg/G ; C" title="V → I, strict path: the engine's lines"></pianoroll>
+<pianoroll edo="36" notes="G2 G3 B3 D4 ; G2 G3 ^B3 vEb4 ; G2 G3 vC4 ^Eb4 ; C3 G3 C4 E4" labels="G ; vEbz/G ; vCg/G ; C" title="V → I, strict path: the engine's lines"></pianoroll>
 <table>
 <tr><th>voice</th><th>G</th><th>$P_1$</th><th>$P_2$</th><th>C</th><th>moves</th></tr>
 <tr><td>soprano</td><td>186 (D4)</td><td>188 (vE♭4)</td><td>190 (^E♭4)</td><td>192 (E4)</td><td>+2 +2 +2</td></tr>
@@ -239,7 +239,7 @@ is here). For V → I in C the engine's lines, in sixth-steps (C4 = 180), are</p
 <tr><td>tenor</td><td>165 (G3)</td><td>165</td><td>165</td><td>165 (G3)</td><td>0 0 0</td></tr>
 <tr><td>bass</td><td>129 (G2)</td><td>129</td><td>129</td><td>144 (C3)</td><td>leap: held, then +15</td></tr>
 </table>
-<p>$P_1 = \{G, {}^\wedge B, {}^v E\flat\}$ is the bronze triad vE♭T13 over G and $P_2 = \{G, {}^v C, {}^\wedge E\flat\}$ is
+<p>$P_1 = \{G, {}^\wedge B, {}^v E\flat\}$ is the bronze triad vE♭z over G and $P_2 = \{G, {}^v C, {}^\wedge E\flat\}$ is
 the golden triad vCg over G: the golden six-four.</p>
 </div>
 </section>
@@ -339,7 +339,7 @@ table above reports.</p></details>
 <p><b>Exercise 43.4 (writing).</b> Write a harmony string for I – vi – IV – V – I in C in which the IV → V move passes through
 the golden escalator and the V → I move through the golden six-four, each bar of four beats.</p>
 <details class="answer"><summary>Answer</summary><p>One solution: <code>"C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 ~:0.25 ~:0.25 C:1"</code>.
-It resolves to C – Am – F – vF♯g – ^F♯g – G – vE♭T13/G – vCg/G – C.</p></details>
+It resolves to C – Am – F – vF♯g – ^F♯g – G – vE♭z/G – vCg/G – C.</p></details>
 </div>
 <div class="exercise">
 <p><b>Exercise 43.5 (spelling).</b> Spell the golden7 scale on D (every note two semitones higher than on C).</p>

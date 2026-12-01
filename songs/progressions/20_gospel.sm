@@ -2,19 +2,19 @@
 # The bass climbs F, F-sharp, G while the choir holds on: church harmony at full sail.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  1.75  colour    Fg
-#   bar  2.75  cadence   vC#T13/F - vBbg/F
+#   bar  2.75  cadence   vC#z/F - vBbg/F
 #   bar  4.75  colour    Fg
-#   bar  6.75  cadence   vAbT13/C - vFg/C
+#   bar  6.75  cadence   vAbz/C - vFg/C
 #   bar  7.25  strict    vBbg/F
 #   bar  8.25  strict    vFg
-#   bar  8.75  cadence   vAbT13/C - vFg/C
+#   bar  8.75  cadence   vAbz/C - vFg/C
 #   bar  9.75  colour    Fg
 #   bar 11.38  colour    Bbg
 #   bar 12.50  colour    Fg
 #   bar 13.75  colour    Fg
-#   bar 14.75  cadence   vAbT13/C - vFg/C
+#   bar 14.75  cadence   vAbz/C - vFg/C
 #   bar 15.75  colour    Bbg
-#   bar 16.75  cadence   vAbT13/C - vFg/C
+#   bar 16.75  cadence   vAbz/C - vFg/C
 song "The gospel climb" 76 4/4 F fps=30 seed=20 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/horn(attack=.05, release_mul=.15) comp=sampler/knight_piano bass=sampler/flatwound_bass pad=organ/gospel
 kit kick=sampler/red_zeppelin_kick(gain_db=0,pan=0) snare=sampler/red_zeppelin_snare(gain_db=0,pan=0) rim=sampler/red_zeppelin_sidestick(gain_db=0,pan=0) hat=sampler/red_zeppelin_hat(gain_db=0,pan=.15) ohat=sampler/red_zeppelin_hat_open(gain_db=-3,pan=.15) ride=sampler/red_zeppelin_ride(gain_db=0,pan=-.2) cym=sampler/red_zeppelin_crash(gain_db=-6,pan=-.2) tom=sampler/red_zeppelin_tom(gain_db=0,pan=.1)
@@ -43,8 +43,8 @@ golden_end_bass = {notes: "f--16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | ................ | ................ | ................ | ................ | X.....X.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ...X..xxxXXX"} chords="F:1 F7:1 Bb:0.5 Bdim7:0.5 F/C:1 F:1 C7:1 F:0.5 Bb:0.5 F:0.5 C7:0.5" dyn=mp<mf
 plain_second 8 | lead:plain_second_lead comp:plain_second_comp pad:plain_second_pad bass:plain_second_bass drums:{kick: "X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X.....", snare: "...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X..xxxXXX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="F:1 F7:1 Bb:0.5 Bdim7:0.5 F/C:1 F:1 C7:1 F:0.5 Bb:0.5 F:0.5 C7:0.5" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass drums:{kick: "X..............."} chords="F:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | ................ | ................ | ................ | ................ | X.....X.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ...X..xxxXXX"} chords="F:0.75 Fg:0.25 F7:0.75 vC#T13/F:0.125 vBbg/F:0.125 Bb:0.5 Bdim7:0.5 F/C:0.75 Fg:0.25 F:1 C7:0.75 vAbT13/C:0.125 vFg/C:0.125 F:0.25 vBbg/F:0.25 Bb:0.5 F:0.25 vFg:0.25 C7:0.25 vAbT13/C:0.125 vFg/C:0.125" dyn=mp<mf
-golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X.....", snare: "...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X..xxxXXX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="F:0.75 Fg:0.25 F7:1 Bb:0.375 Bbg:0.125 Bdim7:0.5 F/C:0.5 Fg:0.5 F:0.75 Fg:0.25 C7:0.75 vAbT13/C:0.125 vFg/C:0.125 F:0.5 Bb:0.25 Bbg:0.25 F:0.5 C7:0.25 vAbT13/C:0.125 vFg/C:0.125" dyn=mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | ................ | ................ | ................ | ................ | X.....X.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ...X..xxxXXX"} chords="F:0.75 Fg:0.25 F7:0.75 vC#z/F:0.125 vBbg/F:0.125 Bb:0.5 Bdim7:0.5 F/C:0.75 Fg:0.25 F:1 C7:0.75 vAbz/C:0.125 vFg/C:0.125 F:0.25 vBbg/F:0.25 Bb:0.5 F:0.25 vFg:0.25 C7:0.25 vAbz/C:0.125 vFg/C:0.125" dyn=mp<mf
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X..x.. | X.....X.....", snare: "...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X.....X.. | ...X..xxxXXX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="F:0.75 Fg:0.25 F7:1 Bb:0.375 Bbg:0.125 Bdim7:0.5 F/C:0.5 Fg:0.5 F:0.75 Fg:0.25 C7:0.75 vAbz/C:0.125 vFg/C:0.125 F:0.5 Bb:0.25 Bbg:0.25 F:0.5 C7:0.25 vAbz/C:0.125 vFg/C:0.125" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass drums:{kick: "X..............."} chords="F:1" dyn=mf>mp
 mix lead 19.43 hall=0.2 | comp -7.93 hall=0.14 | bass 11.01 hall=0.03 | pad -12.73 hall=0.26 | drums -9.88 hall=.05
 master standard lufs=-18 glue=none

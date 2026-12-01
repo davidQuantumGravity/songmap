@@ -1,5 +1,5 @@
 # V -> I/5 twice: first directly (each voice moves a half step or holds), then on the strict path of
-# 36-ET, where every half step is split into three sixth-steps: G - vEbT13/G - vCg/G - C/G.
+# 36-ET, where every half step is split into three sixth-steps: G - vEbz/G - vCg/G - C/G.
 # Upper voices G3 B3 D4 G4 -> G3 C4 E4 G4 (displacement 0, +1, +2, 0 semitones), bass G2 held.
 songmap: 0.2
 title: "Splitting the half step"

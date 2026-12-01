@@ -3,9 +3,9 @@
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  1.88  colour    Abg
 #   bar  2.50  colour    vFg
-#   bar  4.50  cadence   vBT13/Eb - vAbg/Eb
+#   bar  4.50  cadence   vBz/Eb - vAbg/Eb
 #   bar  7.50  colour    Dbg
-#   bar  8.50  cadence   vBT13/Eb - vAbg/Eb
+#   bar  8.50  cadence   vBz/Eb - vAbg/Eb
 song "Doo-wop changes" 72 4/4 Ab fps=30 seed=3 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/tenor_sax comp=sampler/knight_piano bass=sampler/upright_bass pad=organ/soft_chorale
 kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
@@ -34,8 +34,8 @@ golden_end_bass = {notes: "ab--16*15@81 r16"}
 plain_first 4 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | x.....x.....", snare: "................ | ................ | ................ | ...x..xxxxXx"} chords="Ab:1 Fm:1 Db:1 Eb:1" dyn=mp<mf
 plain_second 4 | lead:plain_second_lead comp:plain_second_comp pad:plain_second_pad bass:plain_second_bass drums:{kick: "x.....x..... | x.....x..... | x.....x..... | x.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x..xxxxXx", hat: "xooxooxooxoo | xooxooxooxoo | xooxooxooxoo | ............"} chords="Ab:1 Fm:1 Db:1 Eb:1" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass chords="Ab:1" dyn=mf>mp
-golden_first 4 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | x.....x.....", snare: "................ | ................ | ................ | ...x..xxxxXx"} chords="Ab:0.875 Abg:0.125 Fm:0.5 vFg:0.5 Db:1 Eb:0.5 vBT13/Eb:0.25 vAbg/Eb:0.25" dyn=mp<mf
-golden_second 4 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.....x..... | x.....x..... | x.....x..... | x.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x..xxxxXx", hat: "xooxooxooxoo | xooxooxooxoo | xooxooxooxoo | ............"} chords="Ab:1 Fm:1 Db:0.5 Dbg:0.5 Eb:0.5 vBT13/Eb:0.25 vAbg/Eb:0.25" dyn=mf
+golden_first 4 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............", rim: "...x.....x.. | ...x.....x.. | ...x.....x.. | ............", kick: "................ | ................ | ................ | x.....x.....", snare: "................ | ................ | ................ | ...x..xxxxXx"} chords="Ab:0.875 Abg:0.125 Fm:0.5 vFg:0.5 Db:1 Eb:0.5 vBz/Eb:0.25 vAbg/Eb:0.25" dyn=mp<mf
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.....x..... | x.....x..... | x.....x..... | x.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x..xxxxXx", hat: "xooxooxooxoo | xooxooxooxoo | xooxooxooxoo | ............"} chords="Ab:1 Fm:1 Db:0.5 Dbg:0.5 Eb:0.5 vBz/Eb:0.25 vAbg/Eb:0.25" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass chords="Ab:1" dyn=mf>mp
 mix lead 16.02 hall=0.2 | comp -7.19 hall=0.14 | bass 9.17 hall=0.03 | pad -6.53 hall=0.26 | drums -8.57 hall=.05
 master standard lufs=-18 glue=none

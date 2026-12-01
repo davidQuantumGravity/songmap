@@ -3,9 +3,9 @@
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  1.75  pair      Cg - vFg/C
 #   bar  2.25  strict    vBbg/F
-#   bar  2.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar  2.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar  5.75  pair      Cg - vFg/C
-#   bar  6.75  cadence   vF#T13/Bb - vEbg/Bb
+#   bar  6.75  cadence   vF#z/Bb - vEbg/Bb
 #   bar  9.75  strict    vFg/C
 song "The baroque sequence" 92 4/4 Gm fps=30 seed=37 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/oboe comp=sampler/english_harpsichord bass=sampler/cello(attack=.03, release_mul=.1) arp=sampler/violins_soft
@@ -34,7 +34,7 @@ golden_end_bass = {notes: "g--16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass chords="Gm:0.5 Cm:0.5 F:0.5 Bb:0.5 Eb:0.5 Adim:0.5 D:0.5 Gm:1 Cm:0.5 F:0.5 Bb:0.5 Eb:0.5 Adim:0.5 D:0.5 Gm:0.5" dyn=mp<mf
 plain_second 4 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass chords="Gm:0.5 Cm:0.5 F:0.5 Bb:0.5 Eb:0.5 Adim:0.5 D:0.5 Gm:0.5" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="Gm:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="Gm:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vBbg/F:0.25 Bb:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Adim:0.5 D:0.5 Gm:1 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.5 Bb:0.25 vF#T13/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Adim:0.5 D:0.5 Gm:0.5" dyn=mp<mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="Gm:0.5 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.25 vBbg/F:0.25 Bb:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Adim:0.5 D:0.5 Gm:1 Cm:0.25 Cg:0.125 vFg/C:0.125 F:0.5 Bb:0.25 vF#z/Bb:0.125 vEbg/Bb:0.125 Eb:0.5 Adim:0.5 D:0.5 Gm:0.5" dyn=mp<mf
 golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass chords="Gm:0.5 Cm:0.25 vFg/C:0.25 F:0.5 Bb:0.5 Eb:0.5 Adim:0.5 D:0.5 Gm:0.5" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="Gm:1" dyn=mf>mp
 mix lead 26.8 hall=0.2 | comp -1.46 hall=0.14 | bass 2.35 hall=0.03 | arp 8.23 hall=0.22

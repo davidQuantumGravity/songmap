@@ -25,7 +25,7 @@ from itertools import permutations, product
 
 EDO = 36
 NAMES = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"]
-TYPES = {"g": (0, 11, 22), "g7": (0, 11, 22, 33), "s": (0, 10, 20), "T13": (0, 13, 26),
+TYPES = {"g": (0, 11, 22), "g7": (0, 11, 22, 33), "s": (0, 10, 20), "z": (0, 13, 26),
          "": (0, 12, 21), "m": (0, 9, 21), "dim": (0, 9, 18), "aug": (0, 12, 24),
          "sus4": (0, 15, 21), "sus2": (0, 6, 21), "7": (0, 12, 21, 30), "maj7": (0, 12, 21, 33),
          "m7": (0, 9, 21, 30), "m7b5": (0, 9, 18, 30), "dim7": (0, 9, 18, 27), "mmaj7": (0, 9, 21, 33),
@@ -52,7 +52,7 @@ def steps(x: float) -> int:
 
 @dataclass(frozen=True)
 class Label:
-    name: str          # chord symbol in songmap notation (parseable for g, g7, s, T13 and Western types)
+    name: str          # chord symbol in songmap notation (parseable for g, g7, s, z and Western types)
     kind: str          # golden | golden_pedal | equal_third | western | planing | altered
     root: int          # sixth-steps
     ivs: tuple         # sixth-steps above the root (sorted)
@@ -67,7 +67,7 @@ def classify(voices: tuple) -> Label:
     for t, iv in TYPES.items():
         for r in sorted(s):
             if frozenset((r + i) % EDO for i in iv) == s:
-                kind = ("golden" if t in GOLDEN_T else "equal_third" if t in ("s", "T13")
+                kind = ("golden" if t in GOLDEN_T else "equal_third" if t in ("s", "z")
                         else "western" if r % 3 == 0 else "planing")
                 return Label(name36(r) + t + ("" if r == bass else "/" + name36(bass)), kind, r, iv, bass)
     for t in GOLDEN_T:
@@ -77,7 +77,7 @@ def classify(voices: tuple) -> Label:
     # nearest Western/golden chord with micro-alterations (root exact)
     best = None
     for t, iv in TYPES.items():
-        if t in ("s", "T13"):
+        if t in ("s", "z"):
             continue
         for r in sorted(s):
             devs, ok = {}, True

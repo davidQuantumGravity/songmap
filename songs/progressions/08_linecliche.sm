@@ -3,17 +3,17 @@
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  1.75  colour    Cg
 #   bar  3.75  colour    Cg
-#   bar  4.75  cadence   vAbT13/C - vFg/C
+#   bar  4.75  cadence   vAbz/C - vFg/C
 #   bar  5.75  colour    Fg
 #   bar  6.75  colour    vFg
 #   bar  7.75  colour    Cg
-#   bar  8.75  cadence   vEbT13/G - vCg/G
+#   bar  8.75  cadence   vEbz/G - vCg/G
 #   bar  9.75  colour    Cg
 #   bar 11.75  colour    Cg
-#   bar 12.50  cadence   vAbT13/C - vFg/C
+#   bar 12.50  cadence   vAbz/C - vFg/C
 #   bar 13.75  colour    Fg
 #   bar 14.75  colour    vFg
-#   bar 16.75  cadence   vEbT13/G - vCg/G
+#   bar 16.75  cadence   vEbz/G - vCg/G
 song "The rising line" 88 4/4 C fps=30 seed=8 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/cello(attack=.05, release_mul=.15) comp=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass arp=sampler/nylon_guitar pad=sampler/violins_soft
 kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
@@ -46,8 +46,8 @@ golden_end_bass = {notes: "c--16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass chords="C:1 Caug:1 C6:1 C7:1 F:1 Fm:1 C:1 G7:1" dyn=mp<mf
 plain_second 8 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp pad:plain_second_pad bass:plain_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="C:1 Caug:1 C6:1 C7:1 F:1 Fm:1 C:1 G7:1" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass chords="C:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="C:0.75 Cg:0.25 Caug:1 C6:0.75 Cg:0.25 C7:0.75 vAbT13/C:0.125 vFg/C:0.125 F:0.75 Fg:0.25 Fm:0.75 vFg:0.25 C:0.75 Cg:0.25 G7:0.75 vEbT13/G:0.125 vCg/G:0.125" dyn=mp<mf
-golden_second 8 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="C:0.75 Cg:0.25 Caug:1 C6:0.75 Cg:0.25 C7:0.5 vAbT13/C:0.25 vFg/C:0.25 F:0.75 Fg:0.25 Fm:0.75 vFg:0.25 C:1 G7:0.75 vEbT13/G:0.125 vCg/G:0.125" dyn=mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="C:0.75 Cg:0.25 Caug:1 C6:0.75 Cg:0.25 C7:0.75 vAbz/C:0.125 vFg/C:0.125 F:0.75 Fg:0.25 Fm:0.75 vFg:0.25 C:0.75 Cg:0.25 G7:0.75 vEbz/G:0.125 vCg/G:0.125" dyn=mp<mf
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="C:0.75 Cg:0.25 Caug:1 C6:0.75 Cg:0.25 C7:0.5 vAbz/C:0.25 vFg/C:0.25 F:0.75 Fg:0.25 Fm:0.75 vFg:0.25 C:1 G7:0.75 vEbz/G:0.125 vCg/G:0.125" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass chords="C:1" dyn=mf>mp
 mix lead 19.45 hall=0.2 | comp 1.55 hall=0.14 | bass 8.12 hall=0.03 | arp 25.05 hall=0.22 | pad 3.61 hall=0.26 | drums 0 hall=.05
 master standard lufs=-18 glue=none

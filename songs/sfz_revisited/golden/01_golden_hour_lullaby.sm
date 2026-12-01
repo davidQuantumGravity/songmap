@@ -5,7 +5,7 @@
 # harp, bass, flute and strings gather and swell, and everything settles back to sleep.
 # Golden technique: System 1/2 golden passing chords (docs/GOLDEN_THEORY.md §2, §4.2) inside a Western lullaby:
 #   I-IV, IV-I, I-V and V-I through one strict golden chord (~) on beat 4; IV-V through the golden escalator
-#   (F:0.5 ~g ~g G); the bridge closes with the four-chord golden authentic cadence G - vEbT13/G - vCg/G - C;
+#   (F:0.5 ~g ~g G); the bridge closes with the four-chord golden authentic cadence G - vEbz/G - vCg/G - C;
 #   the coda is the golden plagal amen (ii - IV - golden - I).
 # Craft: golden chords sit on weak beats and every sounding part moves through them (voice-led hold/pulse
 # piano and strings, voice-led bass, rel arpeggios); the melodies rest or hold a common tone there
@@ -23,7 +23,7 @@ song "Golden Hour Lullaby" 72 4/4 C fps=30 seed=21 tail=4 tuning=36edo
 inst keys=sampler/grand_piano mel=sampler/grand_piano gtr=sampler/folk_harp low=clean/bass wash=pad/still bell=clean/glass flute=sampler/flute
 
 prog lull "C:0.75 ~:0.25 F:0.75 ~:0.25 C:0.75 ~:0.25 G:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.75 ~:0.25 C:1"
-prog dusk "Am:0.75 ~:0.25 Em:1 F:0.75 ~:0.25 C:1 Dm:0.75 ~:0.25 Am:1 F:1 G:0.5 vEbT13/G:0.25 vCg/G:0.25"
+prog dusk "Am:0.75 ~:0.25 Em:1 F:0.75 ~:0.25 C:1 Dm:0.75 ~:0.25 Am:1 F:1 G:0.5 vEbz/G:0.25 vCg/G:0.25"
 prog open "C:1 F:0.75 ~:0.25 C:1 G:0.75 ~:0.25"
 prog amen "Dm:1 F:0.75 ~:0.25 C:2"
 

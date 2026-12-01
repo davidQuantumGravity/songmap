@@ -9,7 +9,7 @@
 #   bar  8.75  pair      vAbg - Abg
 #   bar  9.50  colour    vAg
 #   bar 10.75  strict    vFg
-#   bar 12.75  cadence   vEbT13/G - vCg/G
+#   bar 12.75  cadence   vEbz/G - vCg/G
 song "The sensitive loop" 84 4/4 C fps=30 seed=2 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/cello(attack=.05, release_mul=.15) comp=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass arp=sampler/nylon_guitar pad=sampler/violas(attack=.12, release_mul=.2)
 kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
@@ -43,7 +43,7 @@ plain_first 8 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp 
 plain_second 4 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp pad:plain_second_pad bass:plain_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Am:1 F:1 C:1 G:1" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass chords="C:1" dyn=mf>mp
 golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="Am:1 F:0.75 vFg:0.25 C:0.75 Cg:0.25 G:0.75 vAbg:0.125 Abg:0.125 Am:0.75 vAg:0.25 F:0.5 vFg:0.5 C:1 G:0.75 vAbg:0.125 Abg:0.125" dyn=mp<mf
-golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Am:0.5 vAg:0.5 F:0.75 vFg:0.25 C:1 G:0.75 vEbT13/G:0.125 vCg/G:0.125" dyn=mf
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp pad:golden_second_pad bass:golden_second_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o. | o.o.o.o.o.o.o.o."} chords="Am:0.5 vAg:0.5 F:0.75 vFg:0.25 C:1 G:0.75 vEbz/G:0.125 vCg/G:0.125" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass chords="C:1" dyn=mf>mp
 mix lead 19.1 hall=0.2 | comp 1.58 hall=0.14 | bass 9.74 hall=0.03 | arp 24.64 hall=0.22 | pad -0.59 hall=0.26 | drums 0 hall=.05
 master standard lufs=-18 glue=none

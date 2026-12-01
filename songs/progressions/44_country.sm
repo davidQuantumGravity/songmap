@@ -2,7 +2,7 @@
 # Boom-chick guitar and a fiddle: the honest three chords of country and bluegrass.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  2.75  strict    vCg
-#   bar  4.50  cadence   vBbT13/D - vGg/D
+#   bar  4.50  cadence   vBbz/D - vGg/D
 #   bar  5.50  strict    vCg/G
 #   bar  6.50  strict    vCg
 #   bar  9.75  strict    vCg/G
@@ -40,7 +40,7 @@ golden_end_bass = {notes: "g--16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass drums:{kick: "x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | X...X...", snare: "..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..x.xxXx"} chords="G:1 C:1 G:1 D:1 G:1 C:1 G:0.5 D:0.5 G:1" dyn=mp<mf
 plain_second 8 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass drums:{kick: "X...X... | X...X... | X...X... | X...X... | X...X... | X...X... | X...X... | X...X...", snare: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.xxXx", hat: "xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | ........"} chords="G:1 C:1 G:1 D:1 G:1 C:1 G:0.5 D:0.5 G:1" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="G:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass drums:{kick: "x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | X...X...", snare: "..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..x.xxXx"} chords="G:1 C:0.75 vCg:0.25 G:1 D:0.5 vBbT13/D:0.25 vGg/D:0.25 G:0.5 vCg/G:0.5 C:0.5 vCg:0.5 G:0.5 D:0.5 G:1" dyn=mp<mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass drums:{kick: "x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | x...x... | X...X...", snare: "..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..o...o. | ..x.xxXx"} chords="G:1 C:0.75 vCg:0.25 G:1 D:0.5 vBbz/D:0.25 vGg/D:0.25 G:0.5 vCg/G:0.5 C:0.5 vCg:0.5 G:0.5 D:0.5 G:1" dyn=mp<mf
 golden_second 8 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{kick: "X...X... | X...X... | X...X... | X...X... | X...X... | X...X... | X...X... | X...X...", snare: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.xxXx", hat: "xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | xoxoxoxo | ........"} chords="G:0.75 vCg/G:0.25 C:0.75 vCg:0.25 G:0.75 Gg:0.25 D:0.75 vGg/D:0.25 G:0.75 vCg/G:0.25 C:0.5 vCg:0.5 G:0.25 vGg:0.25 D:0.5 G:1" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="G:1" dyn=mf>mp
 mix lead 27.12 hall=0.2 | comp -0.58 hall=0.14 | bass 7.47 hall=0.03 | arp 6.94 hall=0.22 | drums -8.48 hall=.05

@@ -5,17 +5,17 @@
 #   bar  2.75  colour    vF#g
 #   bar  3.75  strict    vGg/D
 #   bar  4.38  strict    ^Abg
-#   bar  4.75  cadence   vFT13/A - vDg/A
+#   bar  4.75  cadence   vFz/A - vDg/A
 #   bar  5.25  colour    Dg
 #   bar  5.75  colour    Ag
 #   bar  7.25  colour    Gg
 #   bar  8.38  strict    ^Abg
-#   bar  8.75  cadence   vFT13/A - vDg/A
+#   bar  8.75  cadence   vFz/A - vDg/A
 #   bar  9.75  colour    Ag
 #   bar 10.25  strict    F#g/B
-#   bar 11.75  cadence   vBbT13/D - vGg/D
+#   bar 11.75  cadence   vBbz/D - vGg/D
 #   bar 12.38  strict    ^Abg
-#   bar 12.75  cadence   vFT13/A - vDg/A
+#   bar 12.75  cadence   vFz/A - vDg/A
 song "The canon" 72 4/4 D fps=30 seed=35 tail=3 mood=balanced tuning=36edo
 inst lead=sampler/solo_violin_soft comp=sampler/violins(attack=.05, release_mul=.14) bass=sampler/double_bass_vibrato arp=sampler/violas_pizzicato
 plain_first_lead = {notes: "f#+2@83 e+@75 | d+@79 c#+@72 | b@77 a@69 | b@77 c#+4@72 r | a@75 d+@73 c#+@72 a@69 | b@77 d+@73 c#+@72 r | b@77 g@67 a@69 f#@67 | g@74 b@71 c#+@72 r"}
@@ -41,8 +41,8 @@ golden_end_bass = {notes: "d--16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass chords="D:0.5 A:0.5 Bm:0.5 F#m:0.5 G:0.5 D:0.5 G:0.5 A:0.5 D:0.5 A:0.5 Bm:0.5 F#m:0.5 G:0.5 D:0.5 G:0.5 A:0.5" dyn=mp<mf
 plain_second 4 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass chords="D:0.5 A:0.5 Bm:0.5 F#m:0.5 G:0.5 D:0.5 G:0.5 A:0.5" dyn=mf
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="D:1" dyn=mf>mp
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass chords="D:0.5 A:0.25 Bbg:0.25 Bm:0.5 F#m:0.25 vF#g:0.25 G:0.5 D:0.25 vGg/D:0.25 G:0.375 ^Abg:0.125 A:0.25 vFT13/A:0.125 vDg/A:0.125 D:0.25 Dg:0.25 A:0.25 Ag:0.25 Bm:0.5 F#m:0.5 G:0.25 Gg:0.25 D:0.5 G:0.375 ^Abg:0.125 A:0.25 vFT13/A:0.125 vDg/A:0.125" dyn=mp<mf
-golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass chords="D:0.5 A:0.25 Ag:0.25 Bm:0.25 F#g/B:0.25 F#m:0.5 G:0.5 D:0.25 vBbT13/D:0.125 vGg/D:0.125 G:0.375 ^Abg:0.125 A:0.25 vFT13/A:0.125 vDg/A:0.125" dyn=mf
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass chords="D:0.5 A:0.25 Bbg:0.25 Bm:0.5 F#m:0.25 vF#g:0.25 G:0.5 D:0.25 vGg/D:0.25 G:0.375 ^Abg:0.125 A:0.25 vFz/A:0.125 vDg/A:0.125 D:0.25 Dg:0.25 A:0.25 Ag:0.25 Bm:0.5 F#m:0.5 G:0.25 Gg:0.25 D:0.5 G:0.375 ^Abg:0.125 A:0.25 vFz/A:0.125 vDg/A:0.125" dyn=mp<mf
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass chords="D:0.5 A:0.25 Ag:0.25 Bm:0.25 F#g/B:0.25 F#m:0.5 G:0.5 D:0.25 vBbz/D:0.125 vGg/D:0.125 G:0.375 ^Abg:0.125 A:0.25 vFz/A:0.125 vDg/A:0.125" dyn=mf
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="D:1" dyn=mf>mp
 mix lead 19.19 hall=0.2 | comp 0 hall=0.14 | bass 8.5 hall=0.03 | arp 10.5 hall=0.22
 master standard lufs=-18 glue=none

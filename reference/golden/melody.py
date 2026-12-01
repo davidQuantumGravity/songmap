@@ -153,7 +153,7 @@ def s1_palette():
         print(f"    golden triads ({len(gt)}): {' '.join(name36(r) + 'g' for r in gt)}")
         gs = golden_sevenths(S)
         print(f"    golden sevenths ({len(gs)}): {' '.join(name36(r) + 'g7' for r in gs)}")
-        oth = {q: tri_list(S, q) for q in ("", "m", "aug", "dim", "s", "T13")}
+        oth = {q: tri_list(S, q) for q in ("", "m", "aug", "dim", "s", "z")}
         print("    other triads: " + "; ".join(f"{q or 'maj'}: {' '.join(v)}" for q, v in oth.items() if v) or "none")
         semis = [(a, (a + 3) % EDO) for a in sorted(S) if (a + 3) % EDO in S]
         print(f"    semitone steps (3 sixth-steps; leaning pairs): {', '.join(f'{name36(a)}-{name36(b)}' for a, b in semis)}")

@@ -16,9 +16,9 @@ This document classifies golden passing harmony rigorously, inverts it (golden h
 **Names used throughout:**
 - **golden** = stacked golden thirds (0-11-22 sixth-steps);
 - **silver** = stacked golden minor thirds (0-10-20), the average of major, minor and diminished;
-- **bronze** = the T13 chord (0-13-26), golden reflected through augmented, golden's constant passing partner.
+- **bronze** = the `z` chord (0-13-26), golden reflected through augmented, golden's constant passing partner.
 
-Chord symbols: `Cg`, `Cs`, `CT13`. The full mathematics and history (commas, limma and apotome, well-formed scales, the averaging principle) are in [GOLDEN_MATH.md](GOLDEN_MATH.md).
+Chord symbols: `Cg`, `Cs`, `Cz`. The full mathematics and history (commas, limma and apotome, well-formed scales, the averaging principle) are in [GOLDEN_MATH.md](GOLDEN_MATH.md).
 
 ## 0. The averaging principle (the founding idea)
 
@@ -39,7 +39,7 @@ The author's description ("the golden third is 2/3 major, 1/3 minor; the golden 
 3. **Quality theorem.** Strict golden passing chords join only triads of the *same quality* (major–major or minor–minor) whose roots are a **third or a fifth** apart. Each such pair has exactly **one**.
    - In a major key that means **I–IV, I–V, ii–vi and iii–vi**, plus every chromatic mediant (I–♭VI, I–III, I–VI, I–♭III).
 4. **Root rules.** The golden chord's root is fixed by the pair: the upper root for major pairs and the lower root for minor pairs, shifted by 0, ^ or v (or vv) depending on the interval.
-5. **Never twice; partner theorem.** A uniform path never has two golden passing chords. The other passing chord is always an *equal-third* triad: **bronze** (T13, two stacked thirds of 13 sixth-steps, third ≈ 9/7), or **silver** (only between augmented and diminished).
+5. **Never twice; partner theorem.** A uniform path never has two golden passing chords. The other passing chord is always an *equal-third* triad: **bronze** (`z`, two stacked thirds of 13 sixth-steps, third ≈ 9/7), or **silver** (only between augmented and diminished).
 6. **Equal-third line.** Diminished (9) – silver (10) – golden (11) – augmented (12) – bronze (13) are evenly spaced points on one straight line of chord space, and one uniform path runs along it: Caug → Cg → Cs → Cdim.
 7. **Natural paths.** If whole steps may split unevenly (half steps stay 1 + 1 + 1), golden passing extends to stepwise progressions:
    - Roots a whole step apart get **two golden chords on the chromatic root between them** (IV → v#IVg → ^#IVg → V).
@@ -97,15 +97,15 @@ The author's description ("the golden third is 2/3 major, 1/3 minor; the golden 
 | Root layer | Motion (root, third, fifth) | X | P₁ | P₂ | Y |
 |---|---|---|---|---|---|
 | 0 | (0, −1, −2) | Caug | **Cg** | C silver | Cdim |
-| 0 | (0, −1, +1) | C | **Cg** | ^E♭ T13 | A♭ |
-| 0 | (0, +2, +1) | Cm | **Cg** | vA♭ T13 | Fm |
+| 0 | (0, −1, +1) | C | **Cg** | ^E♭z | A♭ |
+| 0 | (0, +2, +1) | Cm | **Cg** | vA♭z | Fm |
 | 0 | (0, +2, −2) | A♭ | **Cg** | {C ^E vG} | {C F F#} |
-| 1 | (−2, 0, −1) | C#m | **^Cg** | ^G T13 | Em |
-| 1 | (−2, 0, +2) | C#dim | **^Cg** | vC T13 | Esus4 |
+| 1 | (−2, 0, −1) | C#m | **^Cg** | ^Gz | Em |
+| 1 | (−2, 0, +2) | C#dim | **^Cg** | vCz | Esus4 |
 | 1 | (+1, 0, −1) | Caug | **^Cg** | vC# silver | C#dim |
-| 1 | (+1, 0, +2) | C | **^Cg** | E T13 | A |
-| 2 | (−1, −2, 0) | C# | **vC#g** | vE T13 | A♭ |
-| 2 | (−1, +1, 0) | C#m | **vC#g** | A♭ T13 | Fm |
+| 1 | (+1, 0, +2) | C | **^Cg** | Ez | A |
+| 2 | (−1, −2, 0) | C# | **vC#g** | vEz | A♭ |
+| 2 | (−1, +1, 0) | C#m | **vC#g** | A♭z | Fm |
 | 2 | (+2, −2, 0) | Fm | **vC#g** | {^C# vE A♭} | {D E♭ A♭} |
 | 2 | (+2, +1, 0) | Caug | **vC#g** | ^C# silver | Ddim |
 
@@ -113,11 +113,11 @@ The author's description ("the golden third is 2/3 major, 1/3 minor; the golden 
 
 ### 2.2 Never twice, and the partner theorem
 - **Never twice:** no uniform path has both passing chords golden. This was checked exhaustively; it also follows because P₂ − P₁ = d shifts the two moving voices off the golden interval pattern.
-- **Partner theorem:** on every Western-to-Western path, the passing chord that isn't golden is an **equal-third triad** T_n = {0, n, 2n}: bronze (T13) in 168 paths, and silver (T10) in 72 paths.
+- **Partner theorem:** on every Western-to-Western path, the passing chord that isn't golden is an **equal-third triad** T_n = {0, n, 2n}: bronze (n = 13) in 168 paths, and silver (n = 10) in 72 paths.
 - **Silver appears only between augmented and diminished triads.**
 
 ### 2.3 The equal-third line
-- Chords T_n = (0, n, 2n) for n = 9 (diminished), 10 (**silver**), 11 (**golden**), 12 (augmented) and 13 (**bronze**, T13) lie on one straight line of voice-leading space.
+- Chords T_n = (0, n, 2n) for n = 9 (diminished), 10 (**silver**), 11 (**golden**), 12 (augmented) and 13 (**bronze**) lie on one straight line of voice-leading space.
 - **Caug → Cg → Cs → Cdim is a single uniform path**: the root holds, the third falls one sixth-step per chord, the fifth two.
 - **Centroids:**
   - Cg = (C + Cm + Caug)/3.
@@ -159,7 +159,7 @@ All the Romantic **chromatic mediants** qualify, so golden harmony is native to 
 
 ### 2.5 Golden sevenths
 Strict paths reach a golden seventh between Western chords in only **4 types** (up to transposition and reversal; 96 paths):
-- **m7 ↔ maj7 a semitone lower**: C#m7 → ^Cg7 → ^G T13 → Cmaj7, and C#m7 → vC#g7 → A♭ T13 → C#maj7.
+- **m7 ↔ maj7 a semitone lower**: C#m7 → ^Cg7 → ^Gz → Cmaj7, and C#m7 → vC#g7 → A♭z → C#maj7.
 - **augmented ↔ diminished seventh**: Caug → ^Cg7 → … → C#dim7.
 
 Golden sevenths become common on **natural paths**, as parallel or chromatic seventh motion:
@@ -192,7 +192,7 @@ Golden sevenths become common on **natural paths**, as parallel or chromatic sev
 ### 2.7 Four-part realizations (worked)
 **V → I (strict, unique):**
 ```
-S: D4   vEb4  ^Eb4  E4        P1 = vEb T13 / G  (bronze partner)
+S: D4   vEb4  ^Eb4  E4        P1 = vEbz / G  (bronze partner)
 A: B3   ^B3   vC4   C4        P2 = vCg / G      golden, over the dominant pedal
 T: G3   G3    G3    G3
 B: G2   G2    G2    C3
@@ -203,8 +203,8 @@ This is the **golden cadential six-four**:
 - **V7 → I (natural):** G7 – G g7(^^3,^5) – vCg/G – C. The seventh F rises through F# to G, as Bach often lets an inner-voice seventh rise.
 
 Further four-part realizations:
-- **I–IV–V–I:** C – vA♭T13/C – **vFg/C** – F – **vF#g – ^F#g** – G – vE♭T13/G – **vCg/G** – C. Four golden passing chords, all voices stepwise.
-- **ii–V–I:** Dm – **Dg – vGg/D** – G – vE♭T13/G – **vCg/G** – C.
+- **I–IV–V–I:** C – vA♭z/C – **vFg/C** – F – **vF#g – ^F#g** – G – vE♭z/G – **vCg/G** – C. Four golden passing chords, all voices stepwise.
+- **ii–V–I:** Dm – **Dg – vGg/D** – G – vE♭z/G – **vCg/G** – C.
 
 ---
 
@@ -324,7 +324,7 @@ Voice lines for each are in [GOLDEN_PROGRESSIONS.md](GOLDEN_PROGRESSIONS.md) und
 
 | Name | Progression | Notes |
 |---|---|---|
-| **Golden authentic cadence** | V – vIg/V – I | G – vCg/G – C (3-chord); or G – vE♭T13/G – vCg/G – C (4-chord) |
+| **Golden authentic cadence** | V – vIg/V – I | G – vCg/G – C (3-chord); or G – vE♭z/G – vCg/G – C (4-chord) |
 | **Golden full cadence** | I – vIVg – IV – v#IVg – ^#IVg – V – vIg – I | 4 golden passing chords, all stepwise |
 | **Golden ii–V–I** | ii – IIg – vVg/II – V – vIg/V – I | Dm – Dg – vGg/D – G – vCg/G – C |
 | **Golden jazz cadence** | ii7 – IIg7 – vVg/II – V – … – Imaj7 | The golden seventh on the supertonic |
@@ -363,7 +363,7 @@ Rendered by `python reference/golden/render_examples.py` into `reference/golden/
 
 | File | What to listen for |
 |---|---|
-| `01_golden_authentic_cadence.wav` | V – vE♭T13/G – **vCg/G** – I: the leading tone and 2nd degree rising through sixth-steps; the golden six-four |
+| `01_golden_authentic_cadence.wav` | V – vE♭z/G – **vCg/G** – I: the leading tone and 2nd degree rising through sixth-steps; the golden six-four |
 | `02_golden_full_cadence.wav` | I–IV–V–I with 4 golden passing chords, incl. the IV → vF#g → ^F#g → V "escalator" |
 | `03_golden_ii_V_I.wav` | Dm – Dg – vGg/D – G – … – vCg/G – C |
 | `04_golden_staircase.wav` | The diatonic ladder I → vi, each step approached through golden chromatic chords |
@@ -376,7 +376,7 @@ Rendered by `python reference/golden/render_examples.py` into `reference/golden/
 
 **Resolved by the author (2026-10-20):**
 - The averaging principle is a founding principle (§0).
-- T13 is named **bronze**.
+- The chord (0-13-26) is named **bronze**, symbol `z` (December 2026; it was written T13 before).
 - Silver = 0-10-20, the dark-side average (major + minor + diminished).
 - Both passing systems are explored, System 1 first, then System 2.
 - Listening: musical demos of 45 s to 2 min per technique, each paired with simple definition clips (see `golden_audio/index.html`).

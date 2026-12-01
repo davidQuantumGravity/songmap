@@ -27,7 +27,7 @@ ROMAN = ["I", "bII", "II", "bIII", "III", "IV", "#IV", "V", "bVI", "VI", "bVII",
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(HERE, "..", "..", "docs"))
 
-TYPES = {"g": (0, 11, 22), "g7": (0, 11, 22, 33), "silver": (0, 10, 20), "T13": (0, 13, 26),
+TYPES = {"g": (0, 11, 22), "g7": (0, 11, 22, 33), "silver": (0, 10, 20), "z": (0, 13, 26),
          "": (0, 12, 21), "m": (0, 9, 21), "dim": (0, 9, 18), "aug": (0, 12, 24),
          "sus4": (0, 15, 21), "sus2": (0, 6, 21), "7": (0, 12, 21, 30), "maj7": (0, 12, 21, 33),
          "m7": (0, 9, 21, 30), "m7b5": (0, 9, 18, 30), "dim7": (0, 9, 18, 27), "mmaj7": (0, 9, 21, 33),
@@ -74,7 +74,7 @@ def classify(voices):
     for t, iv in TYPES.items():
         for r in s:
             if pcset(r + i for i in iv) == s:
-                kind = "golden" if t in GOLDEN_T else "equal_third" if t in ("silver", "T13") else                     ("western" if r % 3 == 0 else "planing")
+                kind = "golden" if t in GOLDEN_T else "equal_third" if t in ("silver", "z") else                     ("western" if r % 3 == 0 else "planing")
                 a, b = sl(r)
                 return name36(r) + t + a, roman36(r) + t + b, kind
     for t in GOLDEN_T:
@@ -83,7 +83,7 @@ def classify(voices):
                 return f"{name36(r)}{t}/{name36(bass)}", f"{roman36(r)}{t}/{roman36(bass)}", "golden_pedal"
     best = None                                     # nearest micro-altered chord, root exact
     for t, iv in TYPES.items():
-        if t in ("silver", "T13"):
+        if t in ("silver", "z"):
             continue
         for r in s:
             devs, ok = {}, True
@@ -312,7 +312,7 @@ def main():
          "**Names.**",
          "- `^` = up one sixth-step (+33 c), `v` = down one.",
          "- `g` = golden triad, `g7` = golden seventh.",
-         "- `silver` = {0, 10, 20}; `T13` = {0, 13, 26} (equal-third triads).",
+         "- `silver` = {0, 10, 20}; `z` (bronze) = {0, 13, 26} (equal-third triads).",
          "- `Xg/Y` = golden chord over pedal Y.",
          "- An off-grid ordinary chord such as `vF#` is *planing*: a Western chord shifted onto another layer.",
          "- Parenthesised alterations name the micro-altered tones.",

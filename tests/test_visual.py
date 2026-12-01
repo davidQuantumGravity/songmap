@@ -30,7 +30,7 @@ def test_score_follows_the_arrangement(make_song):
     arr = expand(_song(make_song, "G:1 ~:0.5 ~:0.5 C:2", {"chords": "hold"}, 4))
     sc = score_of(arr)
     assert sc.edo == 36
-    assert [c.symbol for c in sc.chords] == ["G", "vEbT13/G", "vCg/G", "C"]
+    assert [c.symbol for c in sc.chords] == ["G", "vEbz/G", "vCg/G", "C"]
     spb = arr.timeline.beat_to_sec(1)
     t = sc.chords[2].start + 0.1                       # inside vCg/G
     assert sorted(round(n.pitch * 3) for n in sc.sounding(t)) == sorted(round(p * 3) for p in arr.parts["chords"][2].pitches)

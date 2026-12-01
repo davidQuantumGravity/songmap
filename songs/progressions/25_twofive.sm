@@ -1,12 +1,12 @@
 # The two–five–one (ii7–V7–Imaj7): a passage on one progression, plain and then with golden passing chords.
 # The sentence jazz speaks in: every standard is full of it.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
-#   bar  2.50  cadence   vC#T13/F - vBbg/F
+#   bar  2.50  cadence   vC#z/F - vBbg/F
 #   bar  4.75  strict    Bg
 #   bar  5.75  colour    vCg
-#   bar  6.50  cadence   vC#T13/F - vBbg/F
+#   bar  6.50  cadence   vC#z/F - vBbg/F
 #   bar  8.75  strict    Bg
-#   bar 10.50  cadence   vC#T13/F - vBbg/F
+#   bar 10.50  cadence   vC#z/F - vBbg/F
 #   bar 12.75  strict    Bg
 #   bar 13.50  strict    Cg
 #   bar 14.75  strict    vBbg/F
@@ -34,8 +34,8 @@ golden_end_bass = {notes: "bb---16*15@81 r16"}
 plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ....x.xX"} chords="Cm7:1 F7:1 Bbmaj7:2 Cm7:1 F7:1 Bbmaj7:2" dyn=mp<mf swing=0.65
 plain_second 8 | lead:plain_second_lead comp:plain_second_comp bass:plain_second_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "...o..o. | .......o | ...o..o. | .......o | ...o..o. | .......o | ...o..o. | ....x.xX", kick: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="Cm7:1 F7:1 Bbmaj7:2 Cm7:1 F7:1 Bbmaj7:2" dyn=mf swing=0.65
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass drums:{kick: "X..............."} chords="Bbmaj7:1" dyn=mf>mp swing=0.65
-golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ....x.xX"} chords="Cm7:1 F7:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25 Cm7:0.75 vCg:0.25 F7:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25" dyn=mp<mf swing=0.65
-golden_second 8 | lead:golden_second_lead comp:golden_second_comp bass:golden_second_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "...o..o. | .......o | ...o..o. | .......o | ...o..o. | .......o | ...o..o. | ....x.xX", kick: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="Cm7:1 F7:0.5 vC#T13/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25 Cm7:0.5 Cg:0.5 F7:0.75 vBbg/F:0.25 Bbmaj7:2" dyn=mf swing=0.65
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "................ | ................ | ................ | ................ | ................ | ................ | ................ | ....x.xX"} chords="Cm7:1 F7:0.5 vC#z/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25 Cm7:0.75 vCg:0.25 F7:0.5 vC#z/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25" dyn=mp<mf swing=0.65
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp bass:golden_second_bass drums:{ride: "X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX.xx | X.xxX...", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x...x. | ..x.....", snare: "...o..o. | .......o | ...o..o. | .......o | ...o..o. | .......o | ...o..o. | ....x.xX", kick: "o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | o.o.o.o. | ........"} chords="Cm7:1 F7:0.5 vC#z/F:0.25 vBbg/F:0.25 Bbmaj7:1.75 Bg:0.25 Cm7:0.5 Cg:0.5 F7:0.75 vBbg/F:0.25 Bbmaj7:2" dyn=mf swing=0.65
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass drums:{kick: "X..............."} chords="Bbmaj7:1" dyn=mf>mp swing=0.65
 mix lead 20.57 hall=0.2 | comp 0.97 hall=0.14 | bass 7.48 hall=0.03 | drums -1.22 hall=.05
 master standard lufs=-18 glue=none

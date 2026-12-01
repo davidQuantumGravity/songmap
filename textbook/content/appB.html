@@ -65,7 +65,7 @@ pitch class $t$ (<a href="ch:appA#modular">Appendix A</a>).</p>
 <tr><td>$\mathbb{Z}_{12}$, $\mathbb{Z}_{36}$</td><td>pitch classes of 12-ET and 36-ET (integers mod 12, mod 36)</td><td><a href="ch:ch08#pitch-classes">§8.1</a>, <a href="ch:ch24#sixth-steps">§24.1</a></td></tr>
 <tr><td>$\lambda(p) = p \bmod 3$</td><td>the layer of a 36-ET pitch class</td><td><a href="ch:ch24#layers">§24.2</a></td></tr>
 <tr><td>$T_n$, $I_n$</td><td>transposition $x \mapsto x + n$ and inversion $x \mapsto n - x$</td><td><a href="ch:ch08#pitch-classes">§8.1</a>, <a href="ch:ch20#operations">§20.2</a></td></tr>
-<tr><td>$T_n = \{0, n, 2n\}$</td><td>the equal-third triad with thirds of $n$ sixth-steps (T8, T13, …); read from context, since $T_n$ also denotes transposition</td><td><a href="ch:ch25#metallic">§25.4</a></td></tr>
+<tr><td>$T_n = \{0, n, 2n\}$</td><td>the equal-third triad with thirds of $n$ sixth-steps (T8 is one of them); read from context, since $T_n$ also denotes transposition</td><td><a href="ch:ch25#metallic">§25.4</a></td></tr>
 <tr><td>$M_k$</td><td>multiplication $x \mapsto kx$ ($M_5$, $M_7$ in $\mathbb{Z}_{12}$; $M_{11}$, $M_{13}$ in $\mathbb{Z}_{36}$)</td><td><a href="ch:ch20#multiplication">§20.3</a>, <a href="ch:ch33#m11">§33.2</a></td></tr>
 <tr><td>$P$, $R$, $I$, $RI$ (rows)</td><td>prime, retrograde, inversion and retrograde inversion forms of a row</td><td><a href="ch:ch21#forms">§21.2</a></td></tr>
 <tr><td>$P$, $L$, $R$ (triads)</td><td>parallel, leading-tone exchange and relative moves of neo-Riemannian theory</td><td><a href="ch:ch04#tonnetz">§4.4</a></td></tr>
@@ -91,8 +91,8 @@ vB♭).</p>
 <h3>Qualities</h3>
 <p>The qualities SongMap accepts, shown on C (generated from <code>songmap/theory/harmony.py</code>; in 36-ET the
 interval lists are stored in semitones, so a sixth-step is 1/3):</p>
-<table><tr><th>Symbol on C</th><th>Quality</th><th>Notes</th><th>Semitones (as stored)</th><th>Sixth-steps</th></tr><tr><td><code>C</code></td><td>major</td><td>C E G</td><td>0, 4, 7</td><td>0, 12, 21</td></tr><tr><td><code>Cm</code></td><td>minor</td><td>C E♭ G</td><td>0, 3, 7</td><td>0, 9, 21</td></tr><tr><td><code>Cdim</code></td><td>diminished</td><td>C E♭ F♯</td><td>0, 3, 6</td><td>0, 9, 18</td></tr><tr><td><code>Caug</code></td><td>augmented</td><td>C E A♭</td><td>0, 4, 8</td><td>0, 12, 24</td></tr><tr><td><code>C5</code></td><td>power chord (root and fifth)</td><td>C G</td><td>0, 7</td><td>0, 21</td></tr><tr><td><code>Csus2</code></td><td>suspended second</td><td>C D G</td><td>0, 2, 7</td><td>0, 6, 21</td></tr><tr><td><code>Csus4</code></td><td>suspended fourth</td><td>C F G</td><td>0, 5, 7</td><td>0, 15, 21</td></tr><tr><td><code>C6</code></td><td>major sixth chord</td><td>C E G A</td><td>0, 4, 7, 9</td><td>0, 12, 21, 27</td></tr><tr><td><code>Cm6</code></td><td>minor sixth chord</td><td>C E♭ G A</td><td>0, 3, 7, 9</td><td>0, 9, 21, 27</td></tr><tr><td><code>C7</code></td><td>dominant seventh</td><td>C E G B♭</td><td>0, 4, 7, 10</td><td>0, 12, 21, 30</td></tr><tr><td><code>Cmaj7</code></td><td>major seventh</td><td>C E G B</td><td>0, 4, 7, 11</td><td>0, 12, 21, 33</td></tr><tr><td><code>Cm7</code></td><td>minor seventh</td><td>C E♭ G B♭</td><td>0, 3, 7, 10</td><td>0, 9, 21, 30</td></tr><tr><td><code>Cm7b5</code></td><td>half-diminished seventh</td><td>C E♭ F♯ B♭</td><td>0, 3, 6, 10</td><td>0, 9, 18, 30</td></tr><tr><td><code>Cdim7</code></td><td>diminished seventh</td><td>C E♭ F♯ A</td><td>0, 3, 6, 9</td><td>0, 9, 18, 27</td></tr><tr><td><code>Cadd9</code></td><td>added ninth</td><td>C E G D</td><td>0, 4, 7, 14</td><td>0, 12, 21, 42</td></tr><tr><td><code>Cmadd9</code></td><td>minor added ninth</td><td>C E♭ G D</td><td>0, 3, 7, 14</td><td>0, 9, 21, 42</td></tr><tr><td><code>C9</code></td><td>dominant ninth</td><td>C E G B♭ D</td><td>0, 4, 7, 10, 14</td><td>0, 12, 21, 30, 42</td></tr><tr><td><code>Cmaj9</code></td><td>major ninth</td><td>C E G B D</td><td>0, 4, 7, 11, 14</td><td>0, 12, 21, 33, 42</td></tr><tr><td><code>Cm9</code></td><td>minor ninth</td><td>C E♭ G B♭ D</td><td>0, 3, 7, 10, 14</td><td>0, 9, 21, 30, 42</td></tr><tr><td><code>Cg</code></td><td>golden triad (36edo)</td><td>C vE ^G</td><td>0, 11/3, 22/3</td><td>0, 11, 22</td></tr><tr><td><code>Cg7</code></td><td>golden seventh (36edo)</td><td>C vE ^G B</td><td>0, 11/3, 22/3, 11</td><td>0, 11, 22, 33</td></tr><tr><td><code>Cs</code></td><td>silver triad (36edo)</td><td>C ^E♭ vG</td><td>0, 10/3, 20/3</td><td>0, 10, 20</td></tr><tr><td><code>CT13</code></td><td>bronze triad (36edo)</td><td>C ^E vA</td><td>0, 13/3, 26/3</td><td>0, 13, 26</td></tr></table>
-<pianoroll edo="36" notes="C4 E4 G4 ; C4 vE4 ^G4 ; C4 ^Eb4 vG4 ; C4 ^E4 vA4 ; C4 vE4 ^G4 B4 ; G3 vC4 ^Eb4" labels="C ; Cg ; Cs ; CT13 ; Cg7 ; vCg/G" title="The golden-system qualities on C, and a slash chord: the golden six-four vCg/G"></pianoroll>
+<table><tr><th>Symbol on C</th><th>Quality</th><th>Notes</th><th>Semitones (as stored)</th><th>Sixth-steps</th></tr><tr><td><code>C</code></td><td>major</td><td>C E G</td><td>0, 4, 7</td><td>0, 12, 21</td></tr><tr><td><code>Cm</code></td><td>minor</td><td>C E♭ G</td><td>0, 3, 7</td><td>0, 9, 21</td></tr><tr><td><code>Cdim</code></td><td>diminished</td><td>C E♭ F♯</td><td>0, 3, 6</td><td>0, 9, 18</td></tr><tr><td><code>Caug</code></td><td>augmented</td><td>C E A♭</td><td>0, 4, 8</td><td>0, 12, 24</td></tr><tr><td><code>C5</code></td><td>power chord (root and fifth)</td><td>C G</td><td>0, 7</td><td>0, 21</td></tr><tr><td><code>Csus2</code></td><td>suspended second</td><td>C D G</td><td>0, 2, 7</td><td>0, 6, 21</td></tr><tr><td><code>Csus4</code></td><td>suspended fourth</td><td>C F G</td><td>0, 5, 7</td><td>0, 15, 21</td></tr><tr><td><code>C6</code></td><td>major sixth chord</td><td>C E G A</td><td>0, 4, 7, 9</td><td>0, 12, 21, 27</td></tr><tr><td><code>Cm6</code></td><td>minor sixth chord</td><td>C E♭ G A</td><td>0, 3, 7, 9</td><td>0, 9, 21, 27</td></tr><tr><td><code>C7</code></td><td>dominant seventh</td><td>C E G B♭</td><td>0, 4, 7, 10</td><td>0, 12, 21, 30</td></tr><tr><td><code>Cmaj7</code></td><td>major seventh</td><td>C E G B</td><td>0, 4, 7, 11</td><td>0, 12, 21, 33</td></tr><tr><td><code>Cm7</code></td><td>minor seventh</td><td>C E♭ G B♭</td><td>0, 3, 7, 10</td><td>0, 9, 21, 30</td></tr><tr><td><code>Cm7b5</code></td><td>half-diminished seventh</td><td>C E♭ F♯ B♭</td><td>0, 3, 6, 10</td><td>0, 9, 18, 30</td></tr><tr><td><code>Cdim7</code></td><td>diminished seventh</td><td>C E♭ F♯ A</td><td>0, 3, 6, 9</td><td>0, 9, 18, 27</td></tr><tr><td><code>Cadd9</code></td><td>added ninth</td><td>C E G D</td><td>0, 4, 7, 14</td><td>0, 12, 21, 42</td></tr><tr><td><code>Cmadd9</code></td><td>minor added ninth</td><td>C E♭ G D</td><td>0, 3, 7, 14</td><td>0, 9, 21, 42</td></tr><tr><td><code>C9</code></td><td>dominant ninth</td><td>C E G B♭ D</td><td>0, 4, 7, 10, 14</td><td>0, 12, 21, 30, 42</td></tr><tr><td><code>Cmaj9</code></td><td>major ninth</td><td>C E G B D</td><td>0, 4, 7, 11, 14</td><td>0, 12, 21, 33, 42</td></tr><tr><td><code>Cm9</code></td><td>minor ninth</td><td>C E♭ G B♭ D</td><td>0, 3, 7, 10, 14</td><td>0, 9, 21, 30, 42</td></tr><tr><td><code>Cg</code></td><td>golden triad (36edo)</td><td>C vE ^G</td><td>0, 11/3, 22/3</td><td>0, 11, 22</td></tr><tr><td><code>Cg7</code></td><td>golden seventh (36edo)</td><td>C vE ^G B</td><td>0, 11/3, 22/3, 11</td><td>0, 11, 22, 33</td></tr><tr><td><code>Cs</code></td><td>silver triad (36edo)</td><td>C ^E♭ vG</td><td>0, 10/3, 20/3</td><td>0, 10, 20</td></tr><tr><td><code>Cz</code></td><td>bronze triad (36edo)</td><td>C ^E vA</td><td>0, 13/3, 26/3</td><td>0, 13, 26</td></tr></table>
+<pianoroll edo="36" notes="C4 E4 G4 ; C4 vE4 ^G4 ; C4 ^Eb4 vG4 ; C4 ^E4 vA4 ; C4 vE4 ^G4 B4 ; G3 vC4 ^Eb4" labels="C ; Cg ; Cs ; Cz ; Cg7 ; vCg/G" title="The golden-system qualities on C, and a slash chord: the golden six-four vCg/G"></pianoroll>
 <p>In prose the Western chapters also write ° for diminished (vii°), + for augmented (I+) and ø for half-diminished
 (iiø7). The chord T8 = C vE♭ ^F, silver reflected through diminished, has no quality symbol; it is written as an
 altered chord, Cdim(v3,vv5).</p>
@@ -118,7 +118,7 @@ to the chord: vFg/C is a golden triad "over a pedal" when C is not one of its no
 
 <h3>Names produced by the passing engine</h3>
 <p>When SongMap fills a placeholder (§B.4) it names the chord it found, in the same notation: golden (vCg/G),
-equal-third (vE♭T13/G, Cs), Western on the 12-ET layer, <b>planing</b> (a Western chord on another layer, such as ^Em),
+equal-third (vE♭z/G, Cs), Western on the 12-ET layer, <b>planing</b> (a Western chord on another layer, such as ^Em),
 or <b>micro-altered</b>, the nearest named chord with alterations (vF♯dim(v3), vA♭g7(v7)/^F♯). A set that is none of
 these is printed as its notes in braces, as in {C F F♯}. The engine also recognizes mmaj7 (minor-major seventh, steps
 0, 9, 21, 33), so dictionary entries such as Fmmaj7(v3,^7) appear in <a href="ch:ch29#plagal">§29.2</a>; that quality
@@ -137,13 +137,13 @@ of x"); inversions take figured-bass superscripts (I⁶ = C/E, I⁶₄ = C/G; se
 <tr><td>vIVg</td><td>vFg (vF ^A♭ C)</td><td>IIg, IIg7</td><td>Dg, Dg7</td></tr>
 <tr><td>♭VIg</td><td>A♭g</td><td>v♭VIg</td><td>vA♭g</td></tr>
 <tr><td>v♯IVg, ^♯IVg</td><td>vF♯g, ^F♯g</td><td>vIg/V</td><td>vCg over G (the golden six-four)</td></tr>
-<tr><td>v♭IIIT13/V</td><td>vE♭T13 over G</td><td>I(^m3)</td><td>C with a third of 10 sixth-steps = Cm(^3)</td></tr>
+<tr><td>v♭IIIz/V</td><td>vE♭z over G</td><td>I(^m3)</td><td>C with a third of 10 sixth-steps = Cm(^3)</td></tr>
 </table>
-<p>For example the golden ii–V–I is Dm – Dg – vGg/D – G – vE♭T13/G – vCg/G – C, or ii – IIg – vVg/II – V –
-v♭IIIT13/V – vIg/V – I (<a href="ch:ch29#authentic">§29.1</a>).</p>
+<p>For example the golden ii–V–I is Dm – Dg – vGg/D – G – vE♭z/G – vCg/G – C, or ii – IIg – vVg/II – V –
+v♭IIIz/V – vIg/V – I (<a href="ch:ch29#authentic">§29.1</a>).</p>
 
 <h3>Paths</h3>
-<p>A passing progression is written X → P₁ → P₂ → Y or with dashes, G – vE♭T13/G – vCg/G – C. "At 1/3" and "at 2/3"
+<p>A passing progression is written X → P₁ → P₂ → Y or with dashes, G – vE♭z/G – vCg/G – C. "At 1/3" and "at 2/3"
 (P₁ and P₂) name the two positions of a three-step path (<a href="ch:ch27#uniform-path">§27.2</a>).</p>
 </section>
 
@@ -227,7 +227,7 @@ ignored, which is useful for YAML anchors. An unknown key is an error that sugge
 
 <h3>Tuning</h3>
 <p><code>tuning: 36edo</code> allows sixth-step pitches anywhere: ^/v prefixes on notes, degrees, chord-relative tones,
-chord roots, bass notes and keys, the qualities g, g7, s and T13, alteration lists, golden keys and passing
+chord roots, bass notes and keys, the qualities g, g7, s and z, alteration lists, golden keys and passing
 placeholders. In a <code>12edo</code> song any pitch off the 12-ET grid is an error whose message names the fix, so a
 Western example cannot drift off the grid by a typo. The accent mark ^ is a <i>suffix</i> after the duration and never
 clashes with the up prefix: <code>^c4^</code> is C up, a quarter note, accented.</p>
@@ -266,7 +266,7 @@ or planing, micro-altered. Because progressions loop, a placeholder at the end o
 chord. Examples, as resolved by the engine:</p>
 <table>
 <tr><th>Harmony string</th><th>Chords</th></tr>
-<tr><td><code>G:1 ~:0.5 ~:0.5 C:2</code></td><td>G – vE♭T13/G – vCg/G – C</td></tr>
+<tr><td><code>G:1 ~:0.5 ~:0.5 C:2</code></td><td>G – vE♭z/G – vCg/G – C</td></tr>
 <tr><td><code>G:1 ~:1 C:2</code></td><td>G – vCg/G – C</td></tr>
 <tr><td><code>C:1.5 ~:0.5 F:2</code></td><td>C – vFg/C – F</td></tr>
 <tr><td><code>F:1 ~g:0.5 ~g:0.5 G:2</code></td><td>F – vF♯g – ^F♯g – G</td></tr>

@@ -43,7 +43,7 @@ QUALITY_TEXT = {
     "g7": ("golden seventh", "a golden triad with an 11-semitone seventh on top: the golden colour with a maj7 shimmer"),
     "s": ("silver triad", "stacked silver thirds (10 sixth-steps, 3.33 semitones): a minor-ish, cooler shade between minor and "
                           "neutral, with a fifth narrowed by a sixth-step"),
-    "T13": ("golden partner", "thirds of 13 sixth-steps (4.33 semitones): a stretched, wide major colour"),
+    "z": ("bronze triad", "golden's partner: thirds of 13 sixth-steps (4.33 semitones): a stretched, wide major colour"),
 }
 
 FUNCTION_TEXT = {
@@ -109,9 +109,9 @@ def roman(root: float, intervals: tuple, key: str) -> dict:
     num = NUMERALS[deg].lower() if minorish else NUMERALS[deg]
     suffix = {"dim": "°", "dim7": "°7", "m7b5": "ø7", "aug": "+", "7": "7", "m7": "7", "maj7": "maj7", "9": "9",
               "m9": "9", "maj9": "maj9", "6": "6", "m6": "6", "sus2": "sus2", "sus4": "sus4", "add9": "add9",
-              "madd9": "add9", "mmaj7": "maj7", "g": "g", "g7": "g7", "s": "s", "T13": "T"}.get(q or "", "")
+              "madd9": "add9", "mmaj7": "maj7", "g": "g", "g7": "g7", "s": "s", "z": "z"}.get(q or "", "")
     ud = "↑" * micro if micro > 0 else "↓" * -micro           # sixth-steps (not "v", which reads as a numeral)
-    golden = q in ("g", "g7", "s", "T13") or micro != 0
+    golden = q in ("g", "g7", "s", "z") or micro != 0
     if golden:
         func = "golden"
     elif in_scale is None:

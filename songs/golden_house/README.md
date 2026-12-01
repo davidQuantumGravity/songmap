@@ -10,7 +10,7 @@ the Songbook (appendix H) for review.
 |---|---|---|---|---|
 | 1 | [Colour Field](01_colour_field.sm) | deep house, A minor, 122 BPM, swung | colour chords by projection on the organ stabs (Fmaj7 → Fg7, E7 → Eg, Am → vAg); the golden Picardy ending | 2:26 |
 | 2 | [Two-Step Gold](02_two_step_gold.sm) | UK garage, E minor, 132 BPM, 2-step | the golden deceptive cadence D – vEbg – Ebg – Em as the bass walk-up on the swung pickups | 2:15 |
-| 3 | [Escalator](03_escalator.sm) | progressive house, C major, 126 BPM | the golden escalator F – vF#g – ^F#g – G in every loop; the golden authentic cadence G – vEbT13/G – vCg/G – C lands the drop | 2:36 |
+| 3 | [Escalator](03_escalator.sm) | progressive house, C major, 126 BPM | the golden escalator F – vF#g – ^F#g – G in every loop; the golden authentic cadence G – vEbz/G – vCg/G – C lands the drop | 2:36 |
 | 4 | [Quasicrystal](04_quasicrystal.sm) | tech house, D minor, 124 BPM | Fibonacci-word percussion over a straight kick (a 9-bar near-repeat instead of a 1-, 2- or 4-bar loop); a close Dg7 whose beats drift through the 16th notes; a golden home on the golden circle and golden modal mixture back to Dm9 | 2:54 |
 | 5 | [Silver Lift](05_silver_lift.sm) | melodic progressive house, 128 BPM | golden giant steps C – Cg – Ab – Abg – E – Eg – C in the build; the last drop rises a silver third, C → ^Eb, pivoting through Fg | 2:23 |
 

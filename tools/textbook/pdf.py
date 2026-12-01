@@ -79,7 +79,7 @@ def _links(frag: str) -> str:
 
 def _media(chid: str, frag: str) -> str:
     def video(m):
-        poster, cap = m[1], m[2]
+        poster, cap = m[1].split("?")[0], m[2]            # without the version the site adds
         img = poster if os.path.exists(os.path.join(PRINT_DIR, poster)) else None
         body = (f'<img src="{img}" alt="">' if img else '<div class="audio-only">Video example</div>')
         cap = re.sub(r'\s*<a class="mp3"[^>]*>MP3</a>', "", cap)
@@ -89,6 +89,8 @@ def _media(chid: str, frag: str) -> str:
                   video, frag, flags=re.S)
     frag = re.sub(r'<div class="player"><span class="ico">[^<]*</span><audio[^>]*></audio></div>',
                   '<div class="audio-only">♪ Audio example: listen online</div>', frag)
+    frag = re.sub(r'<div class="ab-fallback">.*?</div>',
+                  '<div class="audio-only">♪ Versions to compare: listen online</div>', frag, flags=re.S)
     return frag
 
 

@@ -195,8 +195,8 @@
      ]
     ],
     "p1": [
-     "vAbT13/C",
-     "vbVIT13/I",
+     "vAbz/C",
+     "vbVIz/I",
      "equal_third"
     ],
     "p2": [
@@ -233,8 +233,8 @@
      ]
     ],
     "p1": [
-     "vAbT13/C",
-     "vbVIT13/I",
+     "vAbz/C",
+     "vbVIz/I",
      "equal_third"
     ],
     "p2": [
@@ -633,8 +633,8 @@
      ]
     ],
     "p1": [
-     "vAbT13/C",
-     "vbVIT13/I",
+     "vAbz/C",
+     "vbVIz/I",
      "equal_third"
     ],
     "p2": [
@@ -1320,8 +1320,8 @@
      "golden"
     ],
     "p2": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ]
    },
@@ -1358,8 +1358,8 @@
      "golden"
     ],
     "p2": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ]
    }
@@ -5000,8 +5000,8 @@
      "golden"
     ],
     "p2": [
-     "vCT13/E",
-     "vIT13/III",
+     "vCz/E",
+     "vIz/III",
      "equal_third"
     ]
    },
@@ -5038,8 +5038,8 @@
      "golden"
     ],
     "p2": [
-     "vCT13/E",
-     "vIT13/III",
+     "vCz/E",
+     "vIz/III",
      "equal_third"
     ]
    }
@@ -8355,8 +8355,8 @@
      ]
     ],
     "p1": [
-     "vC#T13/F",
-     "vbIIT13/IV",
+     "vC#z/F",
+     "vbIIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -8393,8 +8393,8 @@
      ]
     ],
     "p1": [
-     "vC#T13/F",
-     "vbIIT13/IV",
+     "vC#z/F",
+     "vbIIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -8440,8 +8440,8 @@
      "golden"
     ],
     "p2": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ]
    },
@@ -8478,8 +8478,8 @@
      "golden"
     ],
     "p2": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ]
    }
@@ -9315,8 +9315,8 @@
      ]
     ],
     "p1": [
-     "vEbT13/G",
-     "vbIIIT13/V",
+     "vEbz/G",
+     "vbIIIz/V",
      "equal_third"
     ],
     "p2": [
@@ -9353,8 +9353,8 @@
      ]
     ],
     "p1": [
-     "vEbT13/G",
-     "vbIIIT13/V",
+     "vEbz/G",
+     "vbIIIz/V",
      "equal_third"
     ],
     "p2": [
@@ -10233,8 +10233,8 @@
      ]
     ],
     "p1": [
-     "vEbT13/G",
-     "vbIIIT13/V",
+     "vEbz/G",
+     "vbIIIz/V",
      "equal_third"
     ],
     "p2": [
@@ -10520,8 +10520,8 @@
      "golden"
     ],
     "p2": [
-     "^BbT13/G",
-     "^bVIIT13/V",
+     "^Bbz/G",
+     "^bVIIz/V",
      "equal_third"
     ]
    },
@@ -10558,8 +10558,8 @@
      "golden"
     ],
     "p2": [
-     "^BbT13/G",
-     "^bVIIT13/V",
+     "^Bbz/G",
+     "^bVIIz/V",
      "equal_third"
     ]
    }
@@ -11720,8 +11720,8 @@
      "golden"
     ],
     "p2": [
-     "vFT13/A",
-     "vIVT13/VI",
+     "vFz/A",
+     "vIVz/VI",
      "equal_third"
     ]
    },
@@ -11758,8 +11758,8 @@
      "golden"
     ],
     "p2": [
-     "vFT13/A",
-     "vIVT13/VI",
+     "vFz/A",
+     "vIVz/VI",
      "equal_third"
     ]
    }
@@ -21320,8 +21320,8 @@
      "altered"
     ],
     "p2": [
-     "ET13",
-     "IIIT13",
+     "Ez",
+     "IIIz",
      "equal_third"
     ]
    },
@@ -27960,8 +27960,8 @@
      "altered"
     ],
     "p2": [
-     "AT13",
-     "VIT13",
+     "Az",
+     "VIz",
      "equal_third"
     ]
    },
@@ -30360,8 +30360,8 @@
      "altered"
     ],
     "p2": [
-     "BT13",
-     "VIIT13",
+     "Bz",
+     "VIIz",
      "equal_third"
     ]
    },
@@ -32915,8 +32915,8 @@
      ]
     ],
     "p1": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ],
     "p2": [
@@ -32953,8 +32953,8 @@
      ]
     ],
     "p1": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ],
     "p2": [
@@ -33315,8 +33315,8 @@
      ]
     ],
     "p1": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ],
     "p2": [
@@ -33353,8 +33353,8 @@
      ]
     ],
     "p1": [
-     "^EbT13/C",
-     "^bIIIT13/I",
+     "^Ebz/C",
+     "^bIIIz/I",
      "equal_third"
     ],
     "p2": [
@@ -33640,8 +33640,8 @@
      "golden"
     ],
     "p2": [
-     "vAbT13/C",
-     "vbVIT13/I",
+     "vAbz/C",
+     "vbVIz/I",
      "equal_third"
     ]
    },
@@ -33678,8 +33678,8 @@
      "golden"
     ],
     "p2": [
-     "vAbT13/C",
-     "vbVIT13/I",
+     "vAbz/C",
+     "vbVIz/I",
      "equal_third"
     ]
    }
@@ -34915,8 +34915,8 @@
      ]
     ],
     "p1": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -34953,8 +34953,8 @@
      ]
     ],
     "p1": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -35875,8 +35875,8 @@
      ]
     ],
     "p1": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -35913,8 +35913,8 @@
      ]
     ],
     "p1": [
-     "^AbT13/F",
-     "^bVIT13/IV",
+     "^Abz/F",
+     "^bVIz/IV",
      "equal_third"
     ],
     "p2": [
@@ -38435,8 +38435,8 @@
      ]
     ],
     "p1": [
-     "vBT13/Eb",
-     "vVIIT13/bIII",
+     "vBz/Eb",
+     "vVIIz/bIII",
      "equal_third"
     ],
     "p2": [
@@ -38473,8 +38473,8 @@
      ]
     ],
     "p1": [
-     "vBT13/Eb",
-     "vVIIT13/bIII",
+     "vBz/Eb",
+     "vVIIz/bIII",
      "equal_third"
     ],
     "p2": [
@@ -40915,8 +40915,8 @@
      ]
     ],
     "p1": [
-     "vET13/Ab",
-     "vIIIT13/bVI",
+     "vEz/Ab",
+     "vIIIz/bVI",
      "equal_third"
     ],
     "p2": [
@@ -40953,8 +40953,8 @@
      ]
     ],
     "p1": [
-     "vET13/Ab",
-     "vIIIT13/bVI",
+     "vEz/Ab",
+     "vIIIz/bVI",
      "equal_third"
     ],
     "p2": [
@@ -41080,8 +41080,8 @@
      "golden"
     ],
     "p2": [
-     "^BT13/Ab",
-     "^VIIT13/bVI",
+     "^Bz/Ab",
+     "^VIIz/bVI",
      "equal_third"
     ]
    },
@@ -41118,8 +41118,8 @@
      "golden"
     ],
     "p2": [
-     "^BT13/Ab",
-     "^VIIT13/bVI",
+     "^Bz/Ab",
+     "^VIIz/bVI",
      "equal_third"
     ]
    }
@@ -43075,8 +43075,8 @@
      ]
     ],
     "p1": [
-     "vF#T13/Bb",
-     "v#IVT13/bVII",
+     "vF#z/Bb",
+     "v#IVz/bVII",
      "equal_third"
     ],
     "p2": [
@@ -43113,8 +43113,8 @@
      ]
     ],
     "p1": [
-     "vF#T13/Bb",
-     "v#IVT13/bVII",
+     "vF#z/Bb",
+     "v#IVz/bVII",
      "equal_third"
     ],
     "p2": [
@@ -45800,8 +45800,8 @@
      "golden"
     ],
     "p2": [
-     "^ET13/C#",
-     "^IIIT13/bII",
+     "^Ez/C#",
+     "^IIIz/bII",
      "equal_third"
     ]
    },
@@ -45838,8 +45838,8 @@
      "golden"
     ],
     "p2": [
-     "^ET13/C#",
-     "^IIIT13/bII",
+     "^Ez/C#",
+     "^IIIz/bII",
      "equal_third"
     ]
    }
@@ -46755,8 +46755,8 @@
      ]
     ],
     "p1": [
-     "vBbT13/D",
-     "vbVIIT13/II",
+     "vBbz/D",
+     "vbVIIz/II",
      "equal_third"
     ],
     "p2": [
@@ -46793,8 +46793,8 @@
      ]
     ],
     "p1": [
-     "vBbT13/D",
-     "vbVIIT13/II",
+     "vBbz/D",
+     "vbVIIz/II",
      "equal_third"
     ],
     "p2": [
@@ -47193,8 +47193,8 @@
      ]
     ],
     "p1": [
-     "vBbT13/D",
-     "vbVIIT13/II",
+     "vBbz/D",
+     "vbVIIz/II",
      "equal_third"
     ],
     "p2": [
@@ -47880,8 +47880,8 @@
      "golden"
     ],
     "p2": [
-     "^FT13/D",
-     "^IVT13/II",
+     "^Fz/D",
+     "^IVz/II",
      "equal_third"
     ]
    },
@@ -47918,8 +47918,8 @@
      "golden"
     ],
     "p2": [
-     "^FT13/D",
-     "^IVT13/II",
+     "^Fz/D",
+     "^IVz/II",
      "equal_third"
     ]
    }
@@ -48760,8 +48760,8 @@
      "golden"
     ],
     "p2": [
-     "^GT13/E",
-     "^VT13/III",
+     "^Gz/E",
+     "^Vz/III",
      "equal_third"
     ]
    },
@@ -48798,8 +48798,8 @@
      "golden"
     ],
     "p2": [
-     "^GT13/E",
-     "^VT13/III",
+     "^Gz/E",
+     "^Vz/III",
      "equal_third"
     ]
    }
@@ -49720,8 +49720,8 @@
      "golden"
     ],
     "p2": [
-     "^GT13/E",
-     "^VT13/III",
+     "^Gz/E",
+     "^Vz/III",
      "equal_third"
     ]
    },
@@ -49758,8 +49758,8 @@
      "golden"
     ],
     "p2": [
-     "^GT13/E",
-     "^VT13/III",
+     "^Gz/E",
+     "^Vz/III",
      "equal_third"
     ]
    }
@@ -50435,8 +50435,8 @@
      ]
     ],
     "p1": [
-     "vCT13/E",
-     "vIT13/III",
+     "vCz/E",
+     "vIz/III",
      "equal_third"
     ],
     "p2": [
@@ -50473,8 +50473,8 @@
      ]
     ],
     "p1": [
-     "vCT13/E",
-     "vIT13/III",
+     "vCz/E",
+     "vIz/III",
      "equal_third"
     ],
     "p2": [
@@ -51320,8 +51320,8 @@
      "golden"
     ],
     "p2": [
-     "^CT13/A",
-     "^IT13/VI",
+     "^Cz/A",
+     "^Iz/VI",
      "equal_third"
     ]
    },
@@ -51358,8 +51358,8 @@
      "golden"
     ],
     "p2": [
-     "^CT13/A",
-     "^IT13/VI",
+     "^Cz/A",
+     "^Iz/VI",
      "equal_third"
     ]
    }
@@ -51720,8 +51720,8 @@
      "golden"
     ],
     "p2": [
-     "^CT13/A",
-     "^IT13/VI",
+     "^Cz/A",
+     "^Iz/VI",
      "equal_third"
     ]
    },
@@ -51758,8 +51758,8 @@
      "golden"
     ],
     "p2": [
-     "^CT13/A",
-     "^IT13/VI",
+     "^Cz/A",
+     "^Iz/VI",
      "equal_third"
     ]
    }
@@ -52675,8 +52675,8 @@
      ]
     ],
     "p1": [
-     "vFT13/A",
-     "vIVT13/VI",
+     "vFz/A",
+     "vIVz/VI",
      "equal_third"
     ],
     "p2": [
@@ -52713,8 +52713,8 @@
      ]
     ],
     "p1": [
-     "vFT13/A",
-     "vIVT13/VI",
+     "vFz/A",
+     "vIVz/VI",
      "equal_third"
     ],
     "p2": [
@@ -69609,13 +69609,13 @@
   "Authentic cadence V\u2013I": {
    "roman": [
     "V",
-    "vbIIIT13/V",
+    "vbIIIz/V",
     "vIg/V",
     "I"
    ],
    "chords": [
     "G",
-    "vEbT13/G",
+    "vEbz/G",
     "vCg/G",
     "C"
    ],
@@ -69649,25 +69649,25 @@
   "Full cadence I\u2013IV\u2013V\u2013I": {
    "roman": [
     "I",
-    "vbVIT13/I",
+    "vbVIz/I",
     "vIVg/I",
     "IV",
     "v#IVg",
     "^#IVg",
     "V",
-    "vbIIIT13/V",
+    "vbIIIz/V",
     "vIg/V",
     "I"
    ],
    "chords": [
     "C",
-    "vAbT13/C",
+    "vAbz/C",
     "vFg/C",
     "F",
     "vF#g",
     "^F#g",
     "G",
-    "vEbT13/G",
+    "vEbz/G",
     "vCg/G",
     "C"
    ],
@@ -70353,7 +70353,7 @@
   "Minor plagal I\u2013IV\u2013iv\u2013I": {
    "roman": [
     "I",
-    "vbVIT13/I",
+    "vbVIz/I",
     "vIVg/I",
     "IV",
     "IVg(v5)",
@@ -70365,7 +70365,7 @@
    ],
    "chords": [
     "C",
-    "vAbT13/C",
+    "vAbz/C",
     "vFg/C",
     "F",
     "Fg(v5)",
@@ -70442,7 +70442,7 @@
    "roman": [
     "I",
     "Ig",
-    "^bIIIT13/I",
+    "^bIIIz/I",
     "bVI",
     "?",
     "Ig/bVI",
@@ -70451,7 +70451,7 @@
    "chords": [
     "C",
     "Cg",
-    "^EbT13/C",
+    "^Ebz/C",
     "Ab",
     "{C ^Eb vAb Ab}",
     "Cg/Ab",
@@ -70520,7 +70520,7 @@
     "?",
     "?",
     "I",
-    "vbVIT13/I",
+    "vbVIz/I",
     "vIVg/I",
     "IV",
     "v#IVg",
@@ -70544,7 +70544,7 @@
     "{vF F vF# A}",
     "{^E F ^F# A}",
     "C",
-    "vAbT13/C",
+    "vAbz/C",
     "vFg/C",
     "F",
     "vF#g",
@@ -70692,7 +70692,7 @@
     "IIg",
     "vVg/II",
     "V",
-    "vbIIIT13/V",
+    "vbIIIz/V",
     "vIg/V",
     "I"
    ],
@@ -70701,7 +70701,7 @@
     "Dg",
     "vGg/D",
     "G",
-    "vEbT13/G",
+    "vEbz/G",
     "vCg/G",
     "C"
    ],
@@ -71137,7 +71137,7 @@
   "Golden plagal-authentic I\u2013IV\u2013I\u2013V\u2013I": {
    "roman": [
     "I",
-    "vbVIT13/I",
+    "vbVIz/I",
     "vIVg/I",
     "IV",
     "vIVg/IV",
@@ -71146,13 +71146,13 @@
     "vIg/I",
     "Immaj7(v3,^7)",
     "V",
-    "vbIIIT13/V",
+    "vbIIIz/V",
     "vIg/V",
     "I"
    ],
    "chords": [
     "C",
-    "vAbT13/C",
+    "vAbz/C",
     "vFg/C",
     "F",
     "vFg/F",
@@ -71161,7 +71161,7 @@
     "vCg/C",
     "Cmmaj7(v3,^7)",
     "G",
-    "vEbT13/G",
+    "vEbz/G",
     "vCg/G",
     "C"
    ],
@@ -71250,7 +71250,7 @@
    "roman": [
     "I",
     "Ig",
-    "^bIIIT13/I",
+    "^bIIIz/I",
     "bVI",
     "^bVIg/bVI",
     "vVIg7(v3,^5,^7)/bVI",
@@ -71262,7 +71262,7 @@
    "chords": [
     "C",
     "Cg",
-    "^EbT13/C",
+    "^Ebz/C",
     "Ab",
     "^Abg/Ab",
     "vAg7(v3,^5,^7)/Ab",

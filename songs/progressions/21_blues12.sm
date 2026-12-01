@@ -1,7 +1,7 @@
 # The twelve-bar blues (I7–IV7–I7–V7–IV7–I7): a passage on one progression, plain and then with golden passing chords.
 # Twelve bars, three chords, a call and its answer: the form under rock and roll, rhythm and blues and most of jazz.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
-#   bar  4.50  cadence   vEbT13/G - vCg/G
+#   bar  4.50  cadence   vEbz/G - vCg/G
 #   bar  6.50  strict    vCg
 #   bar  8.50  strict    vGg
 #   bar  9.50  colour    Dg
@@ -33,7 +33,7 @@ golden_end_bass = {notes: "g--16*15@81 r16"}
 plain_first 6 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{kick: "X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...X..x.xXxX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="G7:4 C7:2" dyn=mp<mf swing=0.66
 plain_second 6 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass drums:{kick: "X....xx..... | X....xx..... | X....xx..... | X....xx..... | X....xx..... | X.....x.....", snare: "...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..x.xXxX", ride: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="G7:2 D7:1 C7:1 G7:1 D7:1" dyn=mf swing=0.66
 plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass drums:{kick: "X..............."} chords="G7:1" dyn=mf>mp swing=0.66
-golden_first 6 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{kick: "X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...X..x.xXxX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="G7:3.5 vEbT13/G:0.25 vCg/G:0.25 C7:1.5 vCg:0.5" dyn=mp<mf swing=0.66
+golden_first 6 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{kick: "X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x..... | X.....x.....", snare: "...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...x.....x.. | ...X..x.xXxX", hat: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="G7:3.5 vEbz/G:0.25 vCg/G:0.25 C7:1.5 vCg:0.5" dyn=mp<mf swing=0.66
 golden_second 6 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{kick: "X....xx..... | X....xx..... | X....xx..... | X....xx..... | X....xx..... | X.....x.....", snare: "...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..o..X.. | ...X..x.xXxX", ride: "x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | x.ox.ox.ox.o | ............"} chords="G7:1.5 vGg:0.5 D7:0.5 Dg:0.5 C7:1 G7:0.75 vGg:0.25 D7:0.75 vGg/D:0.25" dyn=mf swing=0.66
 golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass drums:{kick: "X..............."} chords="G7:1" dyn=mf>mp swing=0.66
 mix lead 19.68 hall=0.2 | comp -5.71 hall=0.14 | bass 8.03 hall=0.03 | arp 2.31 hall=0.22 | drums -9.62 hall=.05

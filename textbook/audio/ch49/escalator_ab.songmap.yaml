@@ -1,5 +1,5 @@
 # Escalator (ch49, "Escalator"): Am - F - G - C plain, then golden: F climbs to G through vF#g and ^F#g (a beat
-# each), and G reaches C through the golden authentic cadence, vEbT13/G and vCg/G (half a beat each, G on top).
+# each), and G reaches C through the golden authentic cadence, vEbz/G and vCg/G (half a beat each, G on top).
 songmap: 0.2
 title: "Escalator A/B"
 tempo: 126
@@ -19,7 +19,7 @@ instruments:
 
 sections:
   - {name: plain, bars: 4, parts: {drums: {steps: {kick: X...X...X...X..., hat: {steps: "..x...x...x...x.", vel: [0.4, 0.34]}}}, bass: {rel: "r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16 r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16", oct: -2}, pad: {style: hold, range: [50, 67]}, arp: up}, harmony: "Am:1 F:1 G:1 C:1", dyn: "mp<mf"}
-  - {name: golden, bars: 4, parts: {drums: {steps: {kick: X...X...X...X..., hat: {steps: "..x...x...x...x.", vel: [0.4, 0.34]}}}, bass: {rel: "r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16 r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16", oct: -2}, pad: {style: hold, range: [50, 67]}, arp: up}, harmony: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbT13/G:0.25 vCg/G:0.25 C:1", dyn: "mp<mf"}
+  - {name: golden, bars: 4, parts: {drums: {steps: {kick: X...X...X...X..., hat: {steps: "..x...x...x...x.", vel: [0.4, 0.34]}}}, bass: {rel: "r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16 r/16 R/16^ R/16 R/16 r/16 R/16 R/16 R/16", oct: -2}, pad: {style: hold, range: [50, 67]}, arp: up}, harmony: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbz/G:0.25 vCg/G:0.25 C:1", dyn: "mp<mf"}
 
 mix:
   pad: {gain_db: -4, sidechain: {from: kick, depth: 0.7, release: 0.214, attack: 0.0005}, send: {hall: 0.25}}

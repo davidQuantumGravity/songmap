@@ -2,7 +2,7 @@
 # 126 BPM: a sidechained saw pad, a pluck arpeggio, a rolling off-beat bass, a lead, and long builds.
 # Golden techniques: the golden escalator and the golden authentic cadence (Chapters 28 and 29). In every loop F
 # climbs to G through two golden chords, a beat each, the passing engine moving every voice by sixth-steps; and in
-# the build and the drop G reaches C through vEbT13/G and vCg/G, the four-chord golden authentic cadence, which
+# the build and the drop G reaches C through vEbz/G and vCg/G, the four-chord golden authentic cadence, which
 # lands the drop. The lead holds G through the cadence (G is a tone of every chord in it) and over vF#g (no rub),
 # and rests on ^F#g, whose ^F# lies two sixth-steps under G.
 # Form (80 bars): intro 16, rise 16, breakdown 16, build 8, peak 16, outro 8.
@@ -26,7 +26,7 @@ instruments:
   drums: {kit: {kick: {use: kick/v0, tune: 48, sweep: 30, decay: 0.5, click: 0.3, drive: 2}, clap: clap/v0, hat: hat/v0, ohat: hat/v0_open, snare: {use: snare/v0, tone: 200, snap: 0.5, noise_decay: 0.25}}}
 
 harmony:
-  progressions: {loop: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1", slow: "Am:2 F:1.5 ~g:0.25 ~g:0.25 G:2 C:2", climb: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 G:0.5 vEbT13/G:0.25 vCg/G:0.25", drop_loop: "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbT13/G:0.25 vCg/G:0.25", ending: "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbT13/G:0.25 vCg/G:0.25 C:4"}
+  progressions: {loop: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1", slow: "Am:2 F:1.5 ~g:0.25 ~g:0.25 G:2 C:2", climb: "Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:1 G:0.5 vEbz/G:0.25 vCg/G:0.25", drop_loop: "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbz/G:0.25 vCg/G:0.25", ending: "C:1 Am:1 F:0.5 ~g:0.25 ~g:0.25 G:0.5 vEbz/G:0.25 vCg/G:0.25 C:4"}
 
 sections:
   - {name: intro, bars: 16, parts: {drums: {steps: {kick: X...X...X...X..., hat: {steps: "..x...x...x...x.", vel: [0.4, 0.34, 0.44, 0.32]}}}, bass: {rel: "r/8 R/8^ r/8 R/8 r/8 R/8^ r/8 R/8", oct: -2}, pad: {style: hold, range: [50, 67]}}, harmony: loop, dyn: "p<mp"}

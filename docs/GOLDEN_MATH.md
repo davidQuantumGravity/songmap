@@ -144,7 +144,7 @@ Stack two equal thirds of *n* sixth-steps, T_n = {0, n, 2n}:
 
 - These are evenly spaced points on **one straight line**. One uniform path runs Caug → Cg → Cs → Cdim (the root holds; the third falls one sixth-step and the fifth two per chord).
 - **Bronze is golden's partner:** on every strict path between two major triads (or two minor triads) a third or fifth apart, the passing chord that isn't golden is bronze (or silver, between augmented and diminished). Example: V → I = G – vE♭ bronze – vCg – C.
-- **Naming.** "Silver" is fixed by the averaging principle (the dark-side centroid). "Bronze" names T13, continuing the metallic-means sequence golden (1), silver (2), bronze (3). The metallic-mean numbers themselves (1+√2, (3+√13)/2) are *not* these chords' ratios; the names follow the ordering, not the numbers.
+- **Naming.** "Silver" is fixed by the averaging principle (the dark-side centroid). "Bronze" names the chord (0, 13, 26), symbol `z`, continuing the metallic-means sequence golden (1), silver (2), bronze (3). The metallic-mean numbers themselves (1+√2, (3+√13)/2) are *not* these chords' ratios; the names follow the ordering, not the numbers.
 
 **Which stacked thirds cycle through all 36 notes?**
 

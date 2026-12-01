@@ -168,7 +168,7 @@ def portfolios():
         technique="On the strict path from V to I, the leading tone climbs B → ^B → vC → C and the second degree climbs "
                   "D → vE♭ → ^E♭ → E over the held dominant bass. The second passing chord is <b>vCg</b>, the golden triad "
                   "a sixth-step below the tonic, sitting over the dominant like a classical cadential six-four. Its "
-                  "partner, the first passing chord, is the bronze triad vE♭T13.",
+                  "partner, the first passing chord, is the bronze triad vE♭z.",
         definition=definition("Definition: the golden six-four", 80,
                               "G:1 ~:0.5 ~:0.5 C:1.5 N.C.:0.5 Bb:1 ~:0.5 ~:0.5 Eb:1.5 N.C.:0.5 E:1 ~:0.5 ~:0.5 A:1.5 N.C.:0.5"),
         def_text="V → I in C, E♭ and A: the dominant, the bronze partner, the golden six-four, then the tonic. Dry, sustained organ.",
@@ -282,7 +282,7 @@ def portfolios():
                   "<b>silver</b> (10: C ^E♭ vG, the average of major, minor and diminished), <b>golden</b> (11), "
                   "augmented (12) and <b>bronze</b> (13: C ^E vA, golden mirrored through augmented). One uniform path "
                   "runs Caug → Cg → Cs → Cdim, with the third falling one sixth-step and the fifth two per chord. On every "
-                  "strict path between two major triads, golden's passing partner is bronze (V–I: G – vE♭T13 – vCg – C).",
+                  "strict path between two major triads, golden's passing partner is bronze (V–I: G – vE♭z – vCg – C).",
         definition=definition("Definition: the equal-third line", 66, "Caug:1 Cg:1 Cs:1 Cdim:1 Cs:1 Cg:1 Caug:2 G:1 ~:0.5 ~:0.5 C:2"),
         def_text="Augmented → golden → silver → diminished and back, then V → I with its bronze-then-golden passing pair.",
         piece=song("Metallic Means", 60, 107, {"organ": ORGAN, "gpad": GPAD, "low": CBASS, "bell": BELL},
@@ -675,7 +675,7 @@ Western harmony together.</p>
 <tr><td><b>Cg</b> golden triad</td><td>C vE ^G</td><td>0, 11, 22</td><td>two stacked golden thirds, 1 : 2/φ : 4/φ²</td></tr>
 <tr><td><b>Cg7</b> golden seventh</td><td>C vE ^G B</td><td>0, 11, 22, 33</td><td>three stacked golden thirds, 1 : 2/φ : 4/φ² : 8/φ³. In 36-ET this is Cmaj7 with the third bent down and the fifth bent up</td></tr>
 <tr><td><b>Cs</b> silver triad</td><td>C ^E♭ vG</td><td>0, 10, 20</td><td>two stacked golden minor thirds</td></tr>
-<tr><td><b>CT13</b> bronze triad</td><td>C ^E vA</td><td>0, 13, 26</td><td>two stacked bronze thirds; golden's mirror image through the augmented triad</td></tr>
+<tr><td><b>Cz</b> bronze triad</td><td>C ^E vA</td><td>0, 13, 26</td><td>two stacked bronze thirds; golden's mirror image through the augmented triad</td></tr>
 </table>
 <p><b>Reading chord names:</b>
 <ul>
@@ -729,7 +729,7 @@ itself decides which ones they are. Two systems:</p>
 <tr><td>alto</td><td>B3</td><td>^B3</td><td>vC4</td><td>C4</td></tr>
 <tr><td>tenor</td><td>G3</td><td>G3</td><td>G3</td><td>G3</td></tr>
 <tr><td>bass</td><td>G2</td><td>G2</td><td>G2</td><td>C3</td></tr>
-<tr><td>chord</td><td>G</td><td>vE♭T13/G (bronze)</td><td><b>vCg/G</b> (golden)</td><td>C</td></tr>
+<tr><td>chord</td><td>G</td><td>vE♭z/G (bronze)</td><td><b>vCg/G</b> (golden)</td><td>C</td></tr>
 </table>
 <p>The golden chord vCg sits a sixth-step below the tonic, over the dominant bass, like a classical cadential six-four.</p>
 

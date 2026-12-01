@@ -16,7 +16,7 @@ def _song(make_song, harmony, parts, bars):
 def test_voiced_chords_move_by_sixth_steps_through_golden_passing(make_song):
     arr = expand(_song(make_song, "G:1 ~:0.5 ~:0.5 C:2", {"chords": "hold"}, 4))
     evs = arr.parts["chords"]
-    assert [arr.harmony.chord_at(e.beat).symbol for e in evs] == ["G", "vEbT13/G", "vCg/G", "C"]
+    assert [arr.harmony.chord_at(e.beat).symbol for e in evs] == ["G", "vEbz/G", "vCg/G", "C"]
     # the engine's own four lines (docs/GOLDEN_THEORY.md, golden six-four): G pedal, upper voices by sixth-steps
     assert [e.pitches[0] for e in evs] == [43, 43, 43, 48]
     for a, b in zip(evs, evs[1:]):

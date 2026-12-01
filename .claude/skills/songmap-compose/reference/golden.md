@@ -12,7 +12,7 @@ This reference focuses on Western-led blending. Long golden-home passages can us
 |---|---|
 | `Cg`, `Cg7` | golden triad, golden seventh (the golden 7th is exactly a 12-ET major 7th) |
 | `Cmaj9(v3,^5,^^9)` | verified golden ninth: 0,11,22,33,44 sixth-steps; `g9` is not a supported shorthand |
-| `Cs`, `CT13` | silver (0-10-20), bronze (0-13-26) |
+| `Cs`, `Cz` | silver (0-10-20), bronze (0-13-26) |
 | `^C`, `vEb`, `^F#m` | roots a sixth-step up or down; also on notes and degrees: `^c4`, `v3/4` |
 | `Am(^3)`, `C(v3,^5)` | alterations by sixth-steps |
 | `~`, `~g` in a progression | a placeholder the passing engine fills: `~` = strict (one golden chord), `~g` = natural (two in a row) |
@@ -28,7 +28,7 @@ golden Dorian) … `golden7_06` (darkest); `golden10_36` is the "35" decatonic, 
 ## Techniques that blend well (each worked in `songs/golden/`)
 
 1. **Passing chords** (`01`). On a weak beat between I–IV, IV–I, V–I, I–V: `C:0.75 ~:0.25 F:1`. The golden escalator for IV–V:
-   `F:0.5 ~g:0.25 ~g:0.25 G:1`. Golden authentic cadence: `G:0.5 vEbT13/G:0.25 vCg/G:0.25 C:1`.
+   `F:0.5 ~g:0.25 ~g:0.25 G:1`. Golden authentic cadence: `G:0.5 vEbz/G:0.25 vCg/G:0.25 C:1`.
 2. **Deceptive sparkle** (`02`). `D:0.75 ~g:0.125 ~g:0.125 Em:1` gives D – vEbg – Ebg – Em, and a `rel:` bass on 8ths
    climbs D – vEb – Eb – E.
 3. **Colour chords** (`03`). A diatonic chord bends into its golden projection for half a bar: `Fmaj7:0.5 Fg:0.5`,

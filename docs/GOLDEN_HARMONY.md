@@ -256,14 +256,14 @@ tuning: 36edo           # unifying tuning: Western exact, golden within 0.75 c
 | `Cg` | C vE ^G | ✅ **first focus** |
 | `Cg7` | C vE ^G B | ✅ **first focus** |
 | `Cs` | C ^Eb vG | ✅ silver (0-10-20), the average of major, minor and diminished |
-| `CT13` | C ^E vA | ✅ **bronze** (0-13-26), golden's passing partner |
+| `Cz` | C ^E vA | ✅ **bronze** (0-13-26), golden's passing partner |
 | `C(v3,^5)` | | general alteration lists: any chord tone bent by sixth-steps, so the whole micro-altered family is writable: `C(^5)`, `C(v3,^^5)`, `Cmaj7(v3,^5,^7)`. `Cg` = `C(v3,^5)` |
 | `Cg@chain` | 1 : φ : φ² | chain voicing (likewise `Cg7@chain` = 1 : φ : φ² : φ³) |
 
 ### 5.4 Passing-chord placeholders (the voice-leading expansion, written compactly)
 ```
 # YAML: harmony: {progressions: {walk: "..."}} or a section's harmony: "..."
-"G:1 ~:0.5 ~:0.5 C:2"          # System 1 (strict): both passing chords of the unique path (vEbT13/G, vCg/G)
+"G:1 ~:0.5 ~:0.5 C:2"          # System 1 (strict): both passing chords of the unique path (vEbz/G, vCg/G)
 "C:1.5 ~:0.5 F:2"              # System 1, one placeholder: the strict path's better passing chord (vFg/C)
 "F:1 ~g:0.5 ~g:0.5 G:2"        # System 2 (natural): two golden chords (vF#g, ^F#g)
 "G7:1.5 ~g7:0.5 Abmaj7:2"      # prefer a golden seventh
@@ -294,7 +294,7 @@ b  4 | bell:sustain strings:sustain(dyn=pp) prog=shine -keys | !swell@+2(part=st
 | # | Component | Status / details |
 |---|---|---|
 | 1 | **Tuning layer** | ✅ `Tuning(36)`, `tuning: 36edo`, ups/downs parsing (`split_updown`), grid check. *Still to add:* `GoldenExact` (exact φ cents) |
-| 2 | **Parser** | ✅ `^`/`v` everywhere; `g`, `g7`, `s`, `T13` qualities; alteration lists `C(v3,^5)`; `~`, `~g`, `~g7` placeholders; scales golden3/4/7/10/13/23 and silver13. *Still to add:* `@chain` voicing |
+| 2 | **Parser** | ✅ `^`/`v` everywhere; `g`, `g7`, `s`, `z` qualities (the old spelling `T13` is still read); alteration lists `C(v3,^5)`; `~`, `~g`, `~g7` placeholders; scales golden3/4/7/10/13/23 and silver13. *Still to add:* `@chain` voicing |
 | 3 | **Passing-chord engine** `theory/passing.py` | ✅ Systems 1 and 2, four-part (bass + three upper voices), classification (golden, golden-over-pedal, silver or bronze, planing, micro-altered) |
 | 4 | **Golden theory catalog** `theory/golden.py` | Chain, MOS scales, 36 transpositions, golden triads in a scale, centroid, `deform()` |
 | 5 | **Consonance and beat analysis** `analysis/` | Roughness and harmonic entropy on the instruments' real rendered spectra; **beat spectrum** and **combination-tone map**; tension curve and beat-rate curve in `qa.json`/`qa.png`; QA rules `golden_resolves`, `tension_profile`, `beats_in_band` |

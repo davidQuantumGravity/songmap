@@ -48,7 +48,7 @@ def test_grace_with_prefix_and_accent_suffix():
 
 
 @pytest.mark.parametrize("sym, root, ivs", [
-    ("Cg", 0, (0, 11, 22)), ("Cg7", 0, (0, 11, 22, 33)), ("Cs", 0, (0, 10, 20)), ("CT13", 0, (0, 13, 26)),
+    ("Cg", 0, (0, 11, 22)), ("Cg7", 0, (0, 11, 22, 33)), ("Cs", 0, (0, 10, 20)), ("Cz", 0, (0, 13, 26)),
     ("^F#m", 19, (0, 9, 21)), ("vC", 35, (0, 12, 21)), ("C(v3,^5)", 0, (0, 11, 22)), ("vEbg7", 8, (0, 11, 22, 33))])
 def test_chord_symbols_36(sym, root, ivs):
     r, iv, _ = H.parse_chord(sym)
@@ -71,7 +71,7 @@ def test_golden_scales():
 
 def test_passing_placeholders():
     seq = [c.symbol for c, _ in H.parse_progression("G ~ ~ C")]
-    assert seq == ["G", "vEbT13/G", "vCg/G", "C"]                    # the unique strict path (V -> I)
+    assert seq == ["G", "vEbz/G", "vCg/G", "C"]                    # the unique strict path (V -> I)
     assert [c.symbol for c, _ in H.parse_progression("F ~g ~g G")] == ["F", "vF#g", "^F#g", "G"]
     with pytest.raises(NotationError, match="placeholder"):
         H.parse_progression("C ~x F")
@@ -86,3 +86,9 @@ def test_tuning_key_and_grid_check(make_song):
         expand(make_song(song))
     arr = expand(make_song({**song, "tuning": "36edo"}))
     assert any(abs(p * 3 - round(p * 3)) < 1e-6 and p % 1 for e in arr.parts["chords"] for p in e.pitches)
+
+
+def test_bronze_is_written_z_and_its_old_spelling_is_still_read():
+    from songmap.theory.harmony import Chord
+    old, new = Chord.parse("vEbT13/G"), Chord.parse("vEbz/G")
+    assert old == new and old.symbol == "vEbz/G"

@@ -3,7 +3,7 @@
     {
       "key": "golden/01_golden_hour_lullaby",
       "title": "Golden Hour Lullaby",
-      "source_sha256": "b18fecd039f174f081c2c5ce31d31541ccf11b8104d52866eb947d74c6741c8c",
+      "source_sha256": "c5c58d457d0a8431f05d17b370508a83de64e2d5ad41ecf59238bf4c470587a4",
       "score": "songs/sfz_revisited/golden/01_golden_hour_lullaby.sm",
       "note_digest": "2a15934ae5c23e324b4f1dc0985a1cd5387adde72a914223a505702cc5b758a0",
       "frames": 4520,
@@ -43,7 +43,7 @@
       ],
       "before_render": "songs/golden/renders/01_golden_hour_lullaby",
       "after_render": "songs/sfz_revisited/golden/renders/01_golden_hour_lullaby",
-      "score_sha256": "ba07db97361c43ffd8574decea801377c059469ec6e8346873ed081bf4b194b9",
+      "score_sha256": "671d834317582272e8869ec43a65d467e0279a447dd7243d6efcdbc67fa5eea1",
       "qa": {
         "lufs": -21.91,
         "true_peak_db": -0.99,
