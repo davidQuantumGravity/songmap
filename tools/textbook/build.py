@@ -311,7 +311,7 @@ def file_hash(p):
 # ------------------------------------------------------------------------------------------------
 # page processing
 # ------------------------------------------------------------------------------------------------
-TAG = re.compile(r"<(audio-ex|audio-ref|pianoroll|pc-circle)\b([^>]*?)(/?)>(?:\s*</\1>)?", re.S)
+TAG = re.compile(r"<(audio-ex|audio-ref|ab-ex|pianoroll|pc-circle)\b([^>]*?)(/?)>(?:\s*</\1>)?", re.S)
 ATTR = re.compile(r'([\w-]+)\s*=\s*"([^"]*)"')
 
 
@@ -319,6 +319,34 @@ def figcap(attrs) -> str:
     """A figure's title becomes an HTML caption (wraps, and can hold math) rather than SVG text."""
     t = attrs.get("title") or attrs.get("caption")
     return f"<figcaption>{t}</figcaption>" if t else ""
+
+
+AB_DIR = os.path.join(ROOT, "songs", "progressions", "renders")
+
+
+def ab_figure(chid, attrs, problems, audio_jobs, audio_list) -> str:
+    """<ab-ex src="01_axis" caption="...">: a passage plain and with golden passing chords, switched while it plays.
+    The audio and its chord times come from tools/progressions.py (songs/progressions/renders, not committed)."""
+    name, cap = attrs.get("src", ""), attrs.get("caption", "")
+    facts = os.path.join(AB_DIR, name, "info.json")
+    if not os.path.exists(facts):
+        problems.append(f"{chid}: ab-ex '{name}' has no audio: run tools/progressions.py")
+        return f'<p class="err">[no audio for {html.escape(name)}]</p>'
+    info = json.load(open(facts, encoding="utf-8"))
+    audio = []
+    for v, label in (("plain", "Original"), ("golden", "Golden")):
+        rel = f"audio/progressions/{name}/{v}.mp3"
+        src = os.path.join(AB_DIR, name, v + ".mp3")
+        audio_jobs.append(("copy:" + src, os.path.join(OUT, rel)))
+        ver = hashlib.sha256(open(src, "rb").read()).hexdigest()[:12]
+        what = "with golden passing chords" if v == "golden" else "the progression as it is"
+        if not any(x[3].startswith(rel) for x in audio_list):
+            audio_list.append((chid, f"{info['title']}, {label.lower()}", f"{info['numerals']}: {what}.", f"{rel}?v={ver}"))
+        audio.append(f'<audio preload="none" controls data-version="{v}" aria-label="{label}" src="../{rel}?v={ver}"></audio>')
+    data = {"beat": info["beat"], "bar": info["bar"],
+            "versions": {v: {"chords": x["progression"], "golden": x["golden"]} for v, x in info["versions"].items()}}
+    return (f'<figure class="audio ab" data-ab="{html.escape(json.dumps(data, separators=(",", ":")), quote=True)}">'
+            f'<div class="ab-fallback">{"".join(audio)}</div><figcaption>{cap}</figcaption></figure>')
 
 
 def process(chid, frag, ids, sec_ids, problems, audio_jobs, audio_list):
@@ -358,6 +386,8 @@ def process(chid, frag, ids, sec_ids, problems, audio_jobs, audio_list):
                 return (f'<figure class="audio suite"><div class="player"><span class="ico">♫</span>'
                         f'<audio controls preload="none" src="../{media_rel}"></audio></div>'
                         f'<figcaption>{attrs.get("caption", "")}</figcaption></figure>')
+            if tag == "ab-ex":
+                return ab_figure(chid, attrs, problems, audio_jobs, audio_list)
             if tag == "pianoroll":
                 return f'<figure class="svgfig">{svg_pianoroll(attrs)}{figcap(attrs)}</figure>'
             if tag == "pc-circle":

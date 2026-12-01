@@ -129,7 +129,7 @@ def publish_credits(site):
     from songmap.instruments.sampler.library import manifest
     site = Path(site)
     sources = manifest()["sources"]
-    items = "".join(f'<li>{s["credit"]}: <a href="{s["url"]}">{s["repo"]}</a>, {s["license"]}; source revision <code>{s["revision"]}</code>.</li>' for s in sources.values())
+    items = "".join(f'<li>{s["credit"]}: <a href="{s["url"]}">{s.get("repo") or s["url"]}</a>, {s["license"]}; source revision <code>{s["revision"]}</code>.</li>' for s in sources.values())
     body = ('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
             '<title>Audio edition and instrument credits</title><link rel="stylesheet" href="assets/style.css">'
             '<main style="max-width:55rem;margin:3rem auto;padding:1rem"><h1>Audio edition and instrument credits</h1>'
@@ -138,7 +138,7 @@ def publish_credits(site):
             'Instrument changes preserve the written pitches, rhythms, form, tuning settings and cue timing.</p>'
             '<p>Recordings retain natural tuning and vibrato; equal-tempered score pitches describe the playback targets. '
             'Pure-tone and spectral comparisons use generated tones. Mastering follows each source score.</p>'
-            f'<ul>{items}</ul><p>The recordings are dedicated under CC0 1.0. Source audio is installed separately; '
+            f'<ul>{items}</ul><p>Most of the recordings are dedicated under CC0 1.0; each source above names its own license. Source audio is installed separately; '
             'the website contains finished renders, not the sample library.</p>'
             '<p><a href="audio-refresh.json">Complete clip decisions and source hashes</a> · <a href="index.html">Back to the book</a></p></main></html>')
     (site / "audio-credits.html").write_text(body, encoding="utf-8")

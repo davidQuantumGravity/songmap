@@ -195,6 +195,17 @@ figure.audio .ico { flex: none; display: grid; place-items: center; width: 38px;
   background: linear-gradient(135deg, var(--pc), color-mix(in oklab, var(--pc) 60%, var(--gold))); }
 figure.audio.suite .ico { background: linear-gradient(135deg, #e8bb45, #b8860b); }
 figure.audio audio { flex: 1; min-width: 0; height: 40px; }
+figure.ab .ab-ui { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+figure.ab .ab-fallback:not([hidden]) { display: grid; gap: 6px; }
+figure.ab button { font: 600 14px var(--ui); color: inherit; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; min-height: 40px; cursor: pointer; }
+figure.ab .ab-play { min-width: 76px; border-color: currentColor; }
+figure.ab .ab-pick { display: inline-flex; gap: 6px; }
+figure.ab button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, var(--card)); }
+figure.ab input[type="range"] { flex: 1 1 160px; min-width: 0; accent-color: var(--accent); }
+figure.ab .ab-chords { flex: 1 0 100%; min-height: 1.6em; font: 14px/1.6 ui-monospace, Consolas, monospace; color: var(--muted); }
+figure.ab .ab-chords span { margin-right: 10px; }
+figure.ab .ab-chords .g { color: var(--accent); }
+figure.ab .ab-chords .now { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 figure.audio.video { padding: 8px 8px 6px; }
 figure.audio.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); }
 figcaption a.mp3 { font: 600 11px var(--ui); letter-spacing: .06em; text-decoration: none; border: 1px solid var(--line);

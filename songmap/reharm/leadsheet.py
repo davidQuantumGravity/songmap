@@ -113,8 +113,10 @@ class LeadSheet:
     def transpose(self, semitones: int) -> "LeadSheet":
         if not semitones:
             return self
-        flat = _root(self.key)[0] + semitones
-        names = SHARPS if flat % 12 in (2, 4, 7, 9, 11) else FLATS
+        major = (_root(self.key)[0] + semitones + (3 if self.key.endswith("m") else 0)) % 12
+        names = list(FLATS)
+        if major in (2, 4, 7, 9, 11):                           # a sharp key: its own notes as sharps, borrowed ones as usual
+            names = [SHARPS[p] if (p - major) % 12 in (0, 2, 4, 5, 7, 9, 11) or p in (1, 6) else FLATS[p] for p in range(12)]
         key = names[(_root(self.key)[0] + semitones) % 12] + ("m" if self.key.endswith("m") else "")
         return replace(self, key=key, melody=[replace(t, pitch=t.pitch + semitones) for t in self.melody],
                        chords=[(b, _move(s, semitones, names)) for b, s in self.chords])

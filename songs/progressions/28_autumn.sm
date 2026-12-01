@@ -1,0 +1,48 @@
+# The circle of fifths (ii7–V7–I–IV–vii°–III7–vi): a passage on one progression, plain and then with golden passing chords.
+# Seven roots fall by fifths through the whole key, major melting into minor: the autumn standard, here as a waltz.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  1.67  strict    vGg/D
+#   bar  2.67  strict    vCg/G
+#   bar  3.67  strict    vFg/C
+#   bar  6.67  colour    Eg
+#   bar  8.67  strict    Ag
+#   bar  9.67  strict    vGg/D
+#   bar 10.67  strict    vCg/G
+#   bar 12.67  colour    Fg7
+#   bar 14.67  colour    Eg
+#   bar 16.33  strict    Ag
+#   bar 17.67  strict    vGg/D
+#   bar 18.67  strict    vCg/G
+#   bar 19.67  strict    vFg/C
+#   bar 22.67  colour    Eg
+song "The circle of fifths" 132 3/4 Am fps=30 seed=28 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/flute(attack=.03, release_mul=.15) comp=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass arp=sampler/vibraphone
+kit kick=sampler/blonde_bop_kick(gain_db=-4,pan=0) snare=sampler/blonde_bop_snare(gain_db=-3,pan=0) rim=sampler/blonde_bop_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_hat_pedal(gain_db=0,pan=.15) ride=sampler/blonde_bop_ride(gain_db=0,pan=-.15)
+plain_first_lead = {notes: "a+4@79 c++@75 d++@76 | d++2@83 r4 | g+@77 b+@74 c++@75 | c++2@81 r4 | f+@76 a+@73 b+@74 | b+2@80 r4 | e+@75 a+@73 b+@74 | c++2@81 r4 | c++@81 a+@73 f+@69 | f+2@76 r4 | b+@80 g+@71 e+@69 | e+2@75 r4 | a+@79 f+@69 d+@67 | d+@74 e+@69 r | a@70 c+@66 e+@69 | a+2@79 r4"}
+plain_first_comp = {notes: "[f-,c,d,a]4.@94 [f-,c,d,a]8@65 r4 | [f-,b-,d,g]4.@90 [f-,b-,d,g]8@69 r4 | [e-,b-,c,g]4.@94 [e-,b-,c,g]8@65 r4 | [e-,a-,c,f]4.@90 [e-,a-,c,f]8@69 r4 | [f-,a-,b-,d]4.@94 [f-,a-,b-,d]8@65 r4 | [e-,ab-,b-,d]4.@90 [e-,ab-,b-,d]8@69 r4 | [e-,g-,a-,c]4.@94 [e-,g-,a-,c]8@65 r4 | [e-,g-,a-,c]4.@90 [e-,g-,a-,c]8@69 r4 | [f-,a-,c,d]4.@94 [f-,a-,c,d]8@65 r4 | [f-,g-,b-,d]4.@90 [f-,g-,b-,d]8@69 r4 | [e-,g-,b-,c]4.@94 [e-,g-,b-,c]8@65 r4 | [e-,f-,a-,c]4.@90 [e-,f-,a-,c]8@69 r4 | [f-,a-,b-,d]4.@94 [f-,a-,b-,d]8@65 r4 | [e-,ab-,b-,d]4.@90 [e-,ab-,b-,d]8@69 r4 | [e-,g-,a-,c]4.@94 [e-,g-,a-,c]8@65 r4 | [e-,g-,a-,c]4.@90 [e-,g-,a-,c]8@69 r4"}
+plain_first_bass = {notes: "d--16*11@81 r16 | g--16*11@81 r16 | c--16*11@81 r16 | f--16*11@81 r16 | b---16*11@81 r16 | e--16*11@81 r16 | a---16*11@81 r16 | a---16*11@81 r16 | d--16*11@81 r16 | g--16*11@81 r16 | c--16*11@81 r16 | f--16*11@81 r16 | b---16*11@81 r16 | e--16*11@81 r16 | a---16*11@81 r16 | a---16*11@81 r16"}
+plain_second_lead = {notes: "a+4@79 c++@75 d++@76 | d++2@83 r4 | g+@77 b+@74 c++@75 | c++2@81 r4 | f+@76 a+@73 b+@74 | b+2@80 r4 | e+@75 a+@73 b+@74 | c++2@81 r4"}
+plain_second_comp = {notes: "[f-,a-,c,d]4.@94 [f-,a-,c,d]4@65 [f-,a-,c,d]8@69 [f-,g-,b-,d]4.@90 [f-,g-,b-,d]4@69 [f-,g-,b-,d]8@65 [e-,g-,b-,c]4.@94 [e-,g-,b-,c]4@65 [e-,g-,b-,c]8@69 [e-,f-,a-,c]4.@90 [e-,f-,a-,c]4@69 [e-,f-,a-,c]8@65 [f-,a-,b-,d]4.@94 [f-,a-,b-,d]4@65 [f-,a-,b-,d]8@69 [e-,ab-,b-,d]4.@90 [e-,ab-,b-,d]4@69 [e-,ab-,b-,d]8@65 [e-,g-,a-,c]16*23@79 r16 & r2. | r | r | r | r | r | [e-,g-,a-,c]4.@94 [e-,g-,a-,c]4@65 [e-,g-,a-,c]8@69 | [e-,g-,a-,c]4.@90 [e-,g-,a-,c]4@69 [e-,g-,a-,c]8@65"}
+plain_second_arp = {notes: "a-4@81 d@71 f@75 | g-@77 d@75 f@71 | g-@81 c@71 e@75 | a-@77 e@75 f@71 | a-@81 d@71 f@75 | ab-@77 d@75 e@71 | g-@81 c@71 e@75 | g-@77 c@75 e@71"}
+plain_second_bass = {notes: "d--4@81 f--@69 a--@74 g--@81 b--@74 d-@69 c--@81 e--@69 g--@74 f--@81 a--@74 c-@69 b---@81 d--@69 f--@74 e--@81 ab--@74 b--@69 a---16*23@81 r16 & r2. | r | r | r | r | r | a---4@81 c--@69 e--@74 | a---@81 c--@74 e--@69"}
+plain_end_lead = {notes: "a+2.@79"}
+plain_end_comp = {notes: "[e-,g-,a-,c]2.@94"}
+plain_end_bass = {notes: "a---16*11@81 r16"}
+golden_first_lead = {notes: "a+4@79 c++@75 d++@76 | d++2@83 r4 | g+@77 b+@74 c++@75 | c++2@81 r4 | f+@76 a+@73 b+@74 | b+2@80 r4 | e+@75 a+@73 b+@74 | c++2@81 r4 | c++@81 a+@73 f+@69 | f+2@76 r4 | b+@80 g+@71 e+@69 | e+2@75 r4 | a+@79 f+@69 d+@67 | d+@74 e+@69 r | a@70 c+@66 e+@69 | a+2@79 r4"}
+golden_first_comp = {notes: "[f-,c,d,a]4.@94 [f-,c,d,a]8@65 [vg-,^bb-,d,vg]4@72 | [f-,b-,d,g]4.@90 [f-,b-,d,g]8@69 [g-,vc,^eb,g]4@69 | [b-,c,e,g]4.@94 [b-,c,e,g]8@65 [^ab-,c,vf,^ab]4@72 | [a-,c,e,f]4.@90 [a-,c,e,f]8@69 r4 | [a-,b-,d,f]4.@94 [a-,b-,d,f]8@65 r4 | [ab-,b-,d,e]4.@90 [ab-,b-,d,e]8@69 [vab-,^b-,e,vab]4@69 | [g-,c,e,a]4.@94 [g-,c,e,a]8@65 r4 | [g-,c,e,a]4.@90 [g-,c,e,a]8@69 [a-,vc#,^e,a]4@69 | [c,d,f,a]4.@94 [c,d,f,a]8@65 [vg-,^bb-,d,vg]4@72 | [f-,b-,d,g]4.@90 [f-,b-,d,g]8@69 [g-,vc,^eb,g]4@69 | [b-,c,e,g]4.@94 [b-,c,e,g]8@65 r4 | [a-,c,e,f]4.@90 [a-,c,e,f]8@69 [va-,^c,e,f]4@69 | [a-,b-,d,f]4.@94 [a-,b-,d,f]8@65 r4 | [ab-,b-,d,e]4.@90 [ab-,b-,d,e]8@69 [vab-,^b-,e,vab]4@69 | [g-,c,e,a]4.@94 [g-,c,e,a]8@65 r4 | [g-,c,e,a]@90 [a-,vc#,^e,a]8@72 [a-,vc#,^e,a]@69 r4"}
+golden_first_bass = {notes: "d--2@81 d--4@74 | g--2@81 g--4@69 | c--2@81 c--4@74 | f--16*11@81 r16 | b---16*11@81 r16 | e--2@81 e--4@69 | a---16*11@81 r16 | a---2@81 a---4@69 | d--2@81 d--4@74 | g--2@81 g--4@69 | c--16*11@81 r16 | f--2@81 f--4@69 | b---16*11@81 r16 | e--2@81 e--4@69 | a---16*11@81 r16 | a---4@81 a---2@74"}
+golden_second_lead = {notes: "a+4@79 c++@75 d++@76 | d++2@83 r4 | g+@77 b+@74 c++@75 | c++2@81 r4 | f+@76 a+@73 b+@74 | b+2@80 r4 | e+@75 a+@73 b+@74 | c++2@81 r4"}
+golden_second_comp = {notes: "[c,d,f,a]4.@94 [c,d,f,a]8@65 [vg-,^bb-,d,vg]@72 [vg-,^bb-,d,vg]@69 [f-,b-,d,g]4.@90 [f-,b-,d,g]8@69 [g-,vc,^eb,g]@69 [g-,vc,^eb,g]@65 [b-,c,e,g]4.@94 [b-,c,e,g]8@65 [^ab-,c,vf,^ab]@72 [^ab-,c,vf,^ab]@69 [a-,c,e,f]4.@90 [a-,c,e,f]4@69 [a-,c,e,f]8@65 [a-,b-,d,f]4.@94 [a-,b-,d,f]4@65 [a-,b-,d,f]8@69 [ab-,b-,d,e]4.@90 [ab-,b-,d,e]8@69 [vab-,^b-,e,vab]@69 [vab-,^b-,e,vab]@65 [g-,c,e,a]16*23@79 r16 & r2. | r | r | r | r | r | [g-,c,e,a]4.@94 [g-,c,e,a]4@65 [g-,c,e,a]8@69 | [g-,c,e,a]4.@90 [g-,c,e,a]4@69 [g-,c,e,a]8@65"}
+golden_second_arp = {notes: "a-4@81 d@71 vg@75 | b-@77 d@75 ^eb@71 | g-@81 c@71 vf@75 | a-@77 e@75 f@71 | a-@81 d@71 f@75 | ab-@77 d@75 e@71 | g-@81 c@71 e@75 | g-@77 c@75 e@71"}
+golden_second_bass = {notes: "d--4@81 f--@69 d--@74 g--@81 b--@74 g--@69 c--@81 e--@69 c--@74 f--@81 a--@74 c-@69 b---@81 d--@69 f--@74 e--@81 ab--@74 e--@69 a---16*23@81 r16 & r2. | r | r | r | r | r | a---4@81 c--@69 e--@74 | a---@81 c--@74 e--@69"}
+golden_end_lead = {notes: "a+2.@79"}
+golden_end_comp = {notes: "[g-,c,e,a]2.@94"}
+golden_end_bass = {notes: "a---16*11@81 r16"}
+plain_first 16 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{ride: "x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x."} chords="Dm7:1 G7:1 Cmaj7:1 Fmaj7:1 Bm7b5:1 E7:1 Am7:2 Dm7:1 G7:1 Cmaj7:1 Fmaj7:1 Bm7b5:1 E7:1 Am7:2" dyn=mp<mf swing=0.62
+plain_second 8 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass drums:{ride: "X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx", hat: "..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x.", snare: ".....o | ...o.. | .....o | ...o.. | .....o | ...o.. | .....o | ...o.."} chords="Dm7:1 G7:1 Cmaj7:1 Fmaj7:1 Bm7b5:1 E7:1 Am7:2" dyn=mf swing=0.62
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass drums:{kick: "X..............."} chords="Am7:1" dyn=mf>mp swing=0.62
+golden_first 16 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{ride: "x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x. | x.x.x."} chords="Dm7:0.66666667 vGg/D:0.33333333 G7:0.66666667 vCg/G:0.33333333 Cmaj7:0.66666667 vFg/C:0.33333333 Fmaj7:1 Bm7b5:1 E7:0.66666667 Eg:0.33333333 Am7:1.66666667 Ag:0.33333333 Dm7:0.66666667 vGg/D:0.33333333 G7:0.66666667 vCg/G:0.33333333 Cmaj7:1 Fmaj7:0.66666667 Fg7:0.33333333 Bm7b5:1 E7:0.66666667 Eg:0.33333333 Am7:1.33333333 Ag:0.66666667" dyn=mp<mf swing=0.62
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{ride: "X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx | X.x.xx", hat: "..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x. | ..x.x.", snare: ".....o | ...o.. | .....o | ...o.. | .....o | ...o.. | .....o | ...o.."} chords="Dm7:0.66666667 vGg/D:0.33333333 G7:0.66666667 vCg/G:0.33333333 Cmaj7:0.66666667 vFg/C:0.33333333 Fmaj7:1 Bm7b5:1 E7:0.66666667 Eg:0.33333333 Am7:2" dyn=mf swing=0.62
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass drums:{kick: "X..............."} chords="Am7:1" dyn=mf>mp swing=0.62
+mix lead 21.03 hall=0.2 | comp 0 hall=0.14 | bass 6.67 hall=0.03 | arp 12.39 hall=0.22 | drums 2.44 hall=.05
+master standard lufs=-18 glue=none

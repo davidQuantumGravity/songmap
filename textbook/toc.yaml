@@ -593,6 +593,22 @@ parts:
           - {id: night-orchard, title: "Night Orchard: a melody through darker modes"}
           - {id: reading-video, title: "Reading the instrument windows"}
 
+      - id: ch52
+        title: "Forty-eight progressions, gilded"
+        summary: "Famous chord progressions from pop, rock, electronic music, soul, jazz, classical, folk and film, each as a short passage that can be switched between its original harmony and one with golden passing chords."
+        mirror: [ch11, ch29]
+        sections:
+          - {id: listening, title: "How to listen"}
+          - {id: pop, title: "Pop"}
+          - {id: rock, title: "Rock"}
+          - {id: electronic, title: "Electronic music and hip hop"}
+          - {id: soul, title: "Soul, gospel and blues"}
+          - {id: jazz, title: "Jazz"}
+          - {id: classical, title: "Classical"}
+          - {id: folk, title: "Folk and dance"}
+          - {id: film, title: "Film and games"}
+          - {id: where-gold-fits, title: "Where the gold fits"}
+
   - id: appendices
     title: "Appendices"
     chapters:

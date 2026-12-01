@@ -1,0 +1,42 @@
+# The lament bass (i–V6–v6–IV6–♭VI–V): a passage on one progression, plain and then with golden passing chords.
+# The bass sinks by half steps from home to the dominant: grief since Purcell.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  1.88  colour    vGg
+#   bar  2.75  colour    Dg
+#   bar  3.50  colour    vDg
+#   bar  4.75  strict    ^Ebg/C
+#   bar  5.88  colour    Ebg7
+#   bar  6.50  colour    Dg
+#   bar  8.75  colour    Dg
+song "The lament bass" 66 4/4 Gm fps=30 seed=39 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/solo_violin_soft comp=sampler/violins(attack=.05, release_mul=.14) bass=sampler/double_bass_vibrato arp=sampler/violas_pizzicato
+plain_first_lead = {notes: "r4 d@68 bb4.@76 a8@75 | a2@82 f#4@72 r | r d@68 a4.@75 g8@73 | g2@79 e4@70 r"}
+plain_first_comp = {notes: "[bb-,d,g,bb]2@94 [bb-,d,g,bb]@72 | [a-,d,f#,a]@94 [a-,d,f#,a]@72 | [a-,d,f,a]@94 [a-,d,f,a]@72 | [g-,c,e,g]@94 [g-,c,e,g]@72"}
+plain_first_arp = {notes: "g4@81 d+@71 bb@75 bb+@71 | f#@81 d+@71 a@75 a+@71 | f@81 d+@71 a@75 a+@71 | e@81 c+@71 g@75 g+@71"}
+plain_first_bass = {notes: "g--16*15@81 r16 | f#--16*15@81 r16 | f--16*15@81 r16 | e--16*15@81 r16"}
+plain_second_lead = {notes: "r4 bb-@64 g4.@73 d8@68 | f#2@78 d4@68 r | g4.@79 a8@75 bb4@76 g@73 | a2@82 f#4@72 r"}
+plain_second_comp = {notes: "[g-,d,eb,bb]4@94 [g-,d,eb,bb]@69 [g-,d,eb,bb]@72 [g-,d,eb,bb]@69 | [a-,d,f#,a]@94 [a-,d,f#,a]@69 [a-,d,f#,a]@72 [a-,d,f#,a]@69 | [bb-,d,g,bb]@94 [bb-,d,g,bb]@69 [bb-,d,g,bb]@72 [bb-,d,g,bb]@69 | [a-,d,f#,a]@94 [a-,d,f#,a]@69 [a-,d,f#,a]@72 [a-,d,f#,a]@69"}
+plain_second_arp = {notes: "g4@81 d+@71 d+@75 d+@71 | f#@81 d+@71 d+@75 d+@71 | g@81 d+@71 d+@75 d+@71 | f#@81 d+@71 d+@75 d+@71 & r8 bb4@71 eb+@67 bb@71 bb8@67 | r a4@71 f#+@67 a@71 a8@67 | r bb4@71 g+@67 bb@71 bb8@67 | r a4@71 f#+@67 a@71 a8@67"}
+plain_second_bass = {notes: "eb--2@81 eb-@74 | d--@81 d-@74 | g--@81 g-@74 | d--@81 d-@74"}
+plain_end_lead = {notes: "g1@79"}
+plain_end_comp = {notes: "[bb-,d,g,bb]16*15@94 r16"}
+plain_end_bass = {notes: "g--16*15@81 r16"}
+golden_first_lead = {notes: "r4 d@68 bb4.@76 a8@75 | a2@82 f#4@72 r | r d@68 a4.@75 g8@73 | g2@79 e4@70 r"}
+golden_first_comp = {notes: "[bb-,d,g,bb]2@94 [bb-,d,g,bb]4.@72 [^bb-,d,vg,^bb]8@65 | [a-,d,f#,a]2@94 [a-,d,f#,a]4@72 [^a-,d,vf#,^a]@69 | [a-,d,f,a]2@94 [a-,vd,^f,a]@72 | [g-,c,e,g]@94 [g-,c,e,g]4@72 [g-,vb-,^eb,g]@69"}
+golden_first_arp = {notes: "g4@81 d+@71 bb@75 bb+8@71 [vg,^bb,d+,vg+]@65 | f#4@81 d+@71 a@75 vf#+@71 | f@81 d+@71 a@75 ^f+@71 | e@81 c+@71 g@75 g+@71"}
+golden_first_bass = {notes: "g--16*13@81 r16 vg--8@69 | f#--16*11@81 r16 d--4@69 | f--2@81 vd--@74 | e--16*11@81 r16 c--4@69"}
+golden_second_lead = {notes: "r4 bb-@64 g4.@73 d8@68 | f#2@78 d4@68 r | g4.@79 a8@75 bb4@76 g@73 | a2@82 f#4@72 r"}
+golden_second_comp = {notes: "[g-,d,eb,bb]4@94 [g-,d,eb,bb]@69 [g-,d,eb,bb]@72 [g-,d,eb,bb]8@69 [^bb-,d,eb,vg]@65 | [a-,d,f#,a]4@94 [a-,d,f#,a]@69 [^a-,d,vf#,^a]@72 [^a-,d,vf#,^a]@69 | [bb-,d,g,bb]@94 [bb-,d,g,bb]@69 [bb-,d,g,bb]@72 [bb-,d,g,bb]@69 | [a-,d,f#,a]@94 [a-,d,f#,a]@69 [a-,d,f#,a]@72 [^a-,d,vf#,^a]@69"}
+golden_second_arp = {notes: "g4@81 d+@71 d+@75 d+8@71 ^bb@67 | f#4@81 d+@71 d+@75 d+@71 | g@81 d+@71 d+@75 d+@71 | f#@81 d+@71 d+@75 d+@71 & r8 bb4@71 eb+@67 bb@71 r8 | r a4@71 f#+8@67 r ^a4@71 ^a8@67 | r bb4@71 g+@67 bb@71 bb8@67 | r a4@71 f#+@67 a8@71 r ^a@67"}
+golden_second_bass = {notes: "eb--2@81 eb-4.@74 eb--8@69 | d--2@81 d--@74 | g--@81 g-@74 | d--@81 d-4@74 d--@69"}
+golden_end_lead = {notes: "g1@79"}
+golden_end_comp = {notes: "[bb-,d,g,bb]16*15@94 r16"}
+golden_end_bass = {notes: "g--16*15@81 r16"}
+plain_first 4 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass chords="Gm:1 D/Gb:1 Dm/F:1 C/E:1" dyn=mp<mf
+plain_second 4 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass chords="Ebmaj7:1 D:1 Gm:1 D:1" dyn=mf
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="Gm:1" dyn=mf>mp
+golden_first 4 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="Gm:0.875 vGg:0.125 D/Gb:0.75 Dg:0.25 Dm/F:0.5 vDg:0.5 C/E:0.75 ^Ebg/C:0.25" dyn=mp<mf
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass chords="Ebmaj7:0.875 Ebg7:0.125 D:0.5 Dg:0.5 Gm:1 D:0.75 Dg:0.25" dyn=mf
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="Gm:1" dyn=mf>mp
+mix lead 24.01 hall=0.2 | comp 1.72 hall=0.14 | bass 7.46 hall=0.03 | arp 11.71 hall=0.22
+master standard lufs=-18 glue=none

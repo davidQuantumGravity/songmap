@@ -1,0 +1,42 @@
+# The Dorian reel (i–♭VII): a passage on one progression, plain and then with golden passing chords.
+# Two chords a whole step apart and a tune that never stops for breath: sea shanties and session reels.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  2.75  pair      vF#g - F#g
+#   bar  3.50  colour    vGg
+#   bar  4.25  strict    F#g
+#   bar  5.50  pair      F#g - vF#g
+#   bar  6.75  pair      vF#g - F#g
+#   bar  8.25  strict    vF#g
+song "The Dorian reel" 72 12/8 Gm fps=30 seed=43 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/flute(attack=.03, release_mul=.15) comp=sampler/steel_guitar bass=sampler/upright_bass arp=sampler/folk_harp
+kit kick=sampler/busk_cajon_bass(gain_db=0,pan=0) snare=sampler/busk_cajon_left(gain_db=-4,pan=.1) conga=sampler/busk_conga_low_left(gain_db=-2,pan=-.2) high=sampler/busk_conga_high_right(gain_db=-3,pan=.2) shaker=sampler/busk_shaker(gain_db=-6,pan=.25) tamb=sampler/busk_tambourine(gain_db=-8,pan=-.25)
+plain_first_lead = {notes: "d+4.@83 bb8@73 a@72 g@70 d+4@76 c+8@74 bb4.@73 | c+@81 a8@72 g@70 f@68 a4.@72 r | g8@76 a@72 bb@73 d+4@76 bb8@73 g4.@70 d@65 | f8@74 g@70 a@72 c+4@74 a8@72 g4.@70 r"}
+plain_first_comp = {notes: "[g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [f-,a-,c,a]4@65 [f-,a-,c,a]8@69 [f-,a-,c,a]4@84 [f-,a-,c,a]8@72 [f-,a-,c,a]4@69 [f-,a-,c,a]8@65 | [g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [f-,a-,c,a]4@65 [f-,a-,c,a]8@69 [g-,bb-,d,bb]2.@69 & r1. | r | r | r2. [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65"}
+plain_first_arp = {notes: "g-4@81 d@71 r8 bb4@71 r8 d4@75 r8 bb@67 | a-4@81 c@71 r8 a4@71 r8 c4@75 r8 a@67 | bb-4@81 d@71 r8 bb4@71 r8 d4@75 r8 bb@67 | a-4@81 c@71 r8 a@71 bb-4@71 d@75 r8 bb@67 & r4. g4@67 r8 g-4@71 r8 g4@71 r8 | r4. f4@67 r8 a-4@71 r8 f4@71 r8 | r4. g4@67 r8 bb-4@71 r8 g4@71 r8 | r4. f4@67 r2 g4@71 r8"}
+plain_first_bass = {notes: "g--16*11@81 r16 g--16*11@69 r16 | f--16*11@81 r16 f--16*11@69 r16 | g--16*11@81 r16 g--16*11@69 r16 | f--16*11@81 r16 g--16*11@69 r16"}
+plain_second_lead = {notes: "g4@76 a8@72 bb4@73 c+8@74 d+4.@76 bb@73 | a4@78 g8@70 f4@68 c8@64 f4.@68 r | d8@72 g@70 a@72 bb4@73 g8@70 d+4.@76 bb@73 | c+4@81 a8@72 f4@68 a8@72 g4.@70 r"}
+plain_second_comp = {notes: "[g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [f-,a-,c,a]4@65 [f-,a-,c,a]8@69 [f-,a-,c,a]4@84 [f-,a-,c,a]8@72 [f-,a-,c,a]4@69 [f-,a-,c,a]8@65 | [g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [f-,a-,c,a]4@65 [f-,a-,c,a]8@69 [g-,bb-,d,bb]2.@69 & r1. | r | r | r2. [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65"}
+plain_second_arp = {notes: "bb-4@81 g@71 g@75 bb-@71 g@75 g@71 | a-@81 f@71 f@75 a-@71 f@75 f@71 | bb-@81 g@71 g@75 bb-@71 g@75 g@71 | a-@81 f@71 f@75 bb-@71 g@75 g@71 & r8 d4@71 bb@67 d@71 d@67 bb@71 d8@67 | r c4@71 a@67 c@71 c@67 a@71 c8@67 | r d4@71 bb@67 d@71 d@67 bb@71 d8@67 | r c4@71 a@67 c8@71 r d4@67 bb@71 d8@67"}
+plain_second_bass = {notes: "g--4.@81 d-@69 g--@69 d-@69 | f--@81 c-@69 f--@69 c-@69 | g--@81 d-@69 g--@69 d-@69 | f--@81 c-@69 g--16*11@69 r16 & r1. | r | r | r2. g--4.@69 d-@69"}
+plain_end_lead = {notes: "g1.@76"}
+plain_end_comp = {notes: "[g-,bb-,d,bb]16*23@94 r16"}
+plain_end_bass = {notes: "g--16*23@81 r16"}
+golden_first_lead = {notes: "d+4.@83 bb8@73 a@72 g@70 d+4@76 c+8@74 bb4.@73 | c+@81 a8@72 g@70 f@68 a4.@72 r | g8@76 a@72 bb@73 d+4@76 bb8@73 vg4.@70 d@65 | f8@74 g@70 a@72 c+4@74 vbb8@72 g4.@70 r"}
+golden_first_comp = {notes: "[g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [f-,a-,c,a]4@65 [f-,a-,c,a]8@69 [f-,a-,c,a]4@84 [f-,a-,c,a]8@72 [vf#-,^a-,c#,^a]8.@69 [f#-,vbb-,^c#,vbb]16@69 [f#-,vbb-,^c#,vbb]8@65 | [g-,bb-,d,bb]4@94 [g-,bb-,d,bb]8@69 [g-,bb-,d,bb]4@65 [g-,bb-,d,bb]8@69 [vg-,^bb-,d,vg]4@84 [vg-,^bb-,d,vg]8@72 [vg-,^bb-,d,vg]4@69 [vg-,^bb-,d,vg]8@65 | [f-,a-,c,f]4@94 [f-,a-,c,f]8@69 [f#-,vbb-,^c#,f#]4@65 [f#-,vbb-,^c#,f#]8@69 [g-,bb-,d,g]2.@69 & r1. | r | r | r2. [g-,bb-,d,g]4@84 [g-,bb-,d,g]8@72 [g-,bb-,d,g]4@69 [g-,bb-,d,g]8@65"}
+golden_first_arp = {notes: "g-4@81 d@71 r8 bb4@71 r8 d4@75 r8 bb@67 | a-4@81 c@71 r8 a4@71 r8 c@75 vf#8.@71 r16 vbb8@67 | bb-4@81 d@71 r8 bb@71 ^bb-4@71 d@75 r8 ^bb@67 | a-4@81 c8@71 f#4@67 vbb8@71 [bb-,d,g,bb]2.@69 & r4. g4@67 r8 g-4@71 r8 g4@71 r8 | r4. f4@67 r8 a-4@71 r2 | r4. g4@67 r2 vg4@71 r8 | r2. bb-4@71 d@75 r8 bb@67 & r1. | r | r | r8*9 g4@71 r8"}
+golden_first_bass = {notes: "g--16*11@81 r16 g--16*11@69 r16 | f--16*11@81 r16 f--4.@69 vf#--4t@69 r32t f#--4t@69 r32t | g--16*11@81 r16 vg--16*11@69 r16 | f--4.@81 f#--@69 g--16*11@69 r16"}
+golden_second_lead = {notes: "g4@76 a8@72 bb4@73 c+8@74 ^c#+4.@76 ^a@72 | a4@78 g8@70 f4@68 c8@64 f4.@68 r | d8@72 g@70 a@72 bb4@73 g8@70 d+4.@76 bb@73 | c+4@81 a8@72 vf#4@69 ^a8@72 g4.@70 r"}
+golden_second_comp = {notes: "[g-,bb-,d,g]4@94 [g-,bb-,d,g]8@69 [g-,bb-,d,g]4@65 [g-,bb-,d,g]8@69 [f#-,vbb-,^c#,f#]4@84 [f#-,vbb-,^c#,f#]8@72 [vf#-,^a-,c#,vf#]4@69 [vf#-,^a-,c#,vf#]8@65 | [f-,a-,c,f]4@94 [f-,a-,c,f]8@69 [f-,a-,c,f]4@65 [f-,a-,c,f]8@69 [f-,a-,c,f]4@84 [f-,a-,c,f]8@72 [vf#-,^a-,c#,vf#]8.@69 [f#-,vbb-,^c#,f#]16@69 [f#-,vbb-,^c#,f#]8@65 | [g-,bb-,d,g]4@94 [g-,bb-,d,g]8@69 [g-,bb-,d,g]4@65 [g-,bb-,d,g]8@69 [g-,bb-,d,g]4@84 [g-,bb-,d,g]8@72 [g-,bb-,d,g]4@69 [g-,bb-,d,g]8@65 | [f-,a-,c,a]4@94 [f-,a-,c,a]8@69 [vf#-,^a-,c#,^a]4@65 [vf#-,^a-,c#,^a]8@69 [g-,bb-,d,bb]2.@69 & r1. | r | r | r2. [g-,bb-,d,bb]4@84 [g-,bb-,d,bb]8@72 [g-,bb-,d,bb]4@69 [g-,bb-,d,bb]8@65"}
+golden_second_arp = {notes: "bb-4@81 g@71 g@75 vbb-@71 f#8@75 ^a4@71 c#8@67 | a-4@81 f@71 f@75 a-@71 f8@75 ^a8.@71 r16 ^c#8@67 | bb-4@81 g@71 g@75 bb-@71 g@75 g@71 | a-@81 f8@71 ^a4@67 c#8@71 bb-4@71 g@75 g@71 & r8 d4@71 bb@67 d8@71 r ^c#4@67 r8 vf#4@71 | r8 c4@71 a@67 c@71 c@67 r8 vf#16@71 r8. | r8 d4@71 bb@67 d@71 d@67 bb@71 d8@67 | r c4@71 r8 vf#4@75 r8 d4@67 bb@71 d8@67"}
+golden_second_bass = {notes: "g--4.@81 d-@69 f#--@69 vf#--@69 | f--@81 c-@69 f--@69 vf#--4t@69 r32t f#--4t@69 r32t | g--4.@81 d-@69 g--@69 d-@69 | f--@81 vf#--@69 g--16*11@69 r16 & r1. | r | r | r2. g--4.@69 d-@69"}
+golden_end_lead = {notes: "g1.@76"}
+golden_end_comp = {notes: "[g-,bb-,d,bb]16*23@94 r16"}
+golden_end_bass = {notes: "g--16*23@81 r16"}
+plain_first 4 | lead:plain_first_lead comp:plain_first_comp arp:plain_first_arp bass:plain_first_bass chords="Gm:1 F:1 Gm:1 F:0.5 Gm:0.5" dyn=mp<mf
+plain_second 4 | lead:plain_second_lead comp:plain_second_comp arp:plain_second_arp bass:plain_second_bass drums:{kick: "X.....x..... | X.....x..... | X.....x..... | X.....x.....", snare: "...o.o...o.o | ...o.o...o.o | ...o.o...o.o | ...o.o...o.o", shaker: "ooxooxooxoox | ooxooxooxoox | ooxooxooxoox | ooxooxooxoox"} chords="Gm:1 F:1 Gm:1 F:0.5 Gm:0.5" dyn=mf
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="Gm:1" dyn=mf>mp
+golden_first 4 | lead:golden_first_lead comp:golden_first_comp arp:golden_first_arp bass:golden_first_bass chords="Gm:1 F:0.75 vF#g:0.125 F#g:0.125 Gm:0.5 vGg:0.5 F:0.25 F#g:0.25 Gm:0.5" dyn=mp<mf
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp arp:golden_second_arp bass:golden_second_bass drums:{kick: "X.....x..... | X.....x..... | X.....x..... | X.....x.....", snare: "...o.o...o.o | ...o.o...o.o | ...o.o...o.o | ...o.o...o.o", shaker: "ooxooxooxoox | ooxooxooxoox | ooxooxooxoox | ooxooxooxoox"} chords="Gm:0.5 F#g:0.25 vF#g:0.25 F:0.75 vF#g:0.125 F#g:0.125 Gm:1 F:0.25 vF#g:0.25 Gm:0.5" dyn=mf
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="Gm:1" dyn=mf>mp
+mix lead 27.01 hall=0.2 | comp 0.65 hall=0.14 | bass 10.58 hall=0.03 | arp 15.4 hall=0.22 | drums -5.43 hall=.05
+master standard lufs=-18 glue=none

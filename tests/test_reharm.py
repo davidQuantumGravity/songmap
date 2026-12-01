@@ -85,6 +85,13 @@ def test_clip_and_transpose():
         TWINKLE.clip(3, 9)
 
 
+def test_transposed_chords_are_spelled_in_the_new_key():
+    minor = LeadSheet("x", (4, 4), "Am", 1, [Tone(0, 4, 60)], [(0, "Am"), (1, "F"), (2, "E")])
+    assert minor.transpose(-2).chords == [(0, "Gm"), (1, "Eb"), (2, "D")] and minor.transpose(-2).key == "Gm"
+    major = LeadSheet("x", (4, 4), "C", 1, [Tone(0, 4, 60)], [(0, "Ab"), (1, "Em"), (2, "C")])
+    assert major.transpose(4).chords == [(0, "C"), (1, "G#m"), (2, "E")] and major.transpose(2).chords[0] == (0, "Bb")
+
+
 def test_cut_plays_ranges_one_after_another_and_can_settle_the_ending():
     s = TWINKLE.cut("1-2, 4-4")
     assert s.bars == 3 and s.spans()[-2:] == [(8, 10, "G7"), (10, 12, "C")] and s.melody[-1] == Tone(10, 2, 60)

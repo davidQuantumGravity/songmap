@@ -1,0 +1,44 @@
+# The Phrygian shadow (i–♭II): a passage on one progression, plain and then with golden passing chords.
+# A half step above home that leans straight back down: dark hip hop and film menace.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  2.50  colour    vEg
+#   bar  4.50  colour    Fg
+#   bar  6.50  colour    vEg
+#   bar  8.75  colour    Fg
+#   bar 10.50  colour    vEg
+#   bar 12.50  colour    Fg
+#   bar 14.50  colour    vEg
+#   bar 16.50  colour    Fg
+song "The Phrygian shadow" 140 4/4 Em fps=30 seed=17 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/cello_soft comp=sampler/fm_piano bass=bass/round_sub pad=pad/dark
+kit kick=kick/deep_808 snare=snare/fat_808(gain_db=-3) clap=clap/v0(gain_db=-6) hat=hat/fine_closed(gain_db=-9)
+plain_first_lead = {notes: "e2@80 b-4@68 r | g-2@71 r4 f#-8@64 g-@65 | a-2@73 c4@69 r | c4.@76 b-8@68 a-4@66 r | e2@80 g4@76 r | b-2@75 r4 b-8@68 g-@65 | a-4.@73 c8@69 f4@74 e@73 | c2.@76 r4"}
+plain_first_comp = {notes: "g-4@81 e@71 e@75 g-@71 | g-@81 e@71 e@75 g-@71 | f-@81 f@71 f@75 f-@71 | f-@81 f@71 f@75 f-@71 | e-@81 e@71 e@75 e-@71 | e-@81 e@71 e@75 e-@71 | f-@81 f@71 f@75 f-@71 | f-@81 f@71 f@75 f-@71 & r8 b-4@71 g@67 b-@71 b-@67 b-@71 g@67 b-@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a@67 c@71 c8@67 r b-4@71 g@67 b-@71 b-@67 b-@71 g@67 b-@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a@67 c@71 c8@67"}
+plain_first_bass = {notes: "e--2..t@81 r16t e--4.@69 | e--2..t@81 r16t e--4.@69 | f--2..t@81 r16t f--4.@69 | f--2..t@81 r16t f--4.@69 | e--2..t@81 r16t e--4.@69 | e--2..t@81 r16t e--4.@69 | f--2..t@81 r16t f--4.@69 | f--2..t@81 r16t f--4.@69"}
+plain_second_lead = {notes: "e2@80 b-4@68 r | g-2@71 r4 f#-8@64 g-@65 | a-2@73 c4@69 r | c4.@76 b-8@68 a-4@66 r | b-2@75 e4@73 r | g2@83 e4@73 b-@68 | c4.@76 a-8@66 c4@69 f@74 | e2@80 c4@69 r"}
+plain_second_comp = {notes: "e-4@81 e@71 e@75 e-@71 | e-@81 e@71 e@75 e-@71 | f-@81 f@71 f@75 f-@71 | f-@81 f@71 f@75 f-@71 | e-@81 e@71 e@75 e-@71 | e-@81 e@71 e@75 e-@71 | f-@81 f@71 f@75 f-@71 | f-@81 f@71 f@75 f-@71 & r8 b-4@71 g@67 b-@71 b-@67 b-@71 g@67 b-@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a@67 c@71 c8@67 r b-4@71 g@67 b-@71 b-@67 b-@71 g@67 b-@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a@67 c@71 c8@67"}
+plain_second_pad = {notes: "[e,g,b,e+]16*15@94 r16 | [e,g,b,e+]16*15@94 r16 | [f,a,c+,f+]16*15@94 r16 | [f,a,c+,f+]16*15@94 r16 | [e,g,b,e+]16*15@94 r16 | [e,g,b,e+]16*15@94 r16 | [f,a,c+,f+]16*15@94 r16 | [f,a,c+,f+]16*15@94 r16"}
+plain_second_bass = {notes: "e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t | e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t"}
+plain_end_lead = {notes: "e1@80"}
+plain_end_comp = {notes: "[e-,b-,e,g]16*15@94 r16"}
+plain_end_pad = {notes: "[e,g,b,e+]16*15@94 r16"}
+plain_end_bass = {notes: "e--16*15@81 r16"}
+golden_first_lead = {notes: "e2@80 b-4@68 r | g-2@71 r4 f#-8@64 ^g-@65 | a-2@73 c4@69 r | c4.@76 b-8@68 va-4@66 r | e2@80 g4@76 r | b-2@75 r4 b-8@68 ^g-@65 | a-4.@73 c8@69 f4@74 e@73 | c2.@76 r4"}
+golden_first_comp = {notes: "g-4@81 e@71 e@75 g-@71 | g-@81 e@71 ve@75 ^g-@71 | a-@81 f@71 f@75 a-@71 | a-@81 f@71 f@75 va-@71 | g-@81 e@71 e@75 g-@71 | g-@81 e@71 ve@75 ^g-@71 | a-@81 f@71 f@75 a-@71 | a-@81 f@71 f@75 va-@71 & r8 b-4@71 g@67 b-@71 b-@67 b-@71 g8@67 r b-4@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a8@67 r ^c4@71 ^c8@67 r b-4@71 g@67 b-@71 b-@67 b-@71 g8@67 r b-4@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a@67 c8@71 r ^c@67"}
+golden_first_bass = {notes: "e--2..t@81 r16t e--4.@69 | e--2@81 ve--8@74 ve--4.@69 | f--2..t@81 r16t f--4.@69 | f--2@81 f--8@74 f--4.@69 | e--2..t@81 r16t e--4.@69 | e--2@81 ve--8@74 ve--4.@69 | f--2..t@81 r16t f--4.@69 | f--2..t@81 r16t f--8@69 f--4@69"}
+golden_second_lead = {notes: "e2@80 b-4@68 r | g-2@71 r4 f#-8@64 ^g-@65 | a-2@73 c4@69 r | c4.@76 b-8@68 va-4@66 r | b-2@75 e4@73 r | g2@83 ve4@73 b-@68 | c4.@76 a-8@66 c4@69 f@74 | e2@80 ^c4@70 r"}
+golden_second_comp = {notes: "g-4@81 e@71 e@75 g-@71 | g-@81 e@71 ve@75 ^g-@71 | a-@81 f@71 f@75 a-@71 | a-@81 f@71 f@75 va-@71 | g-@81 e@71 e@75 g-@71 | g-@81 e@71 ve@75 ^g-@71 | a-@81 f@71 f@75 a-@71 | a-@81 f@71 f@75 va-@71 & r8 b-4@71 g@67 b-@71 b-@67 b-@71 g8@67 r b-4@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a8@67 r ^c4@71 ^c8@67 r b-4@71 g@67 b-@71 b-@67 b-@71 g8@67 r b-4@71 b-8@67 r c4@71 a@67 c@71 c@67 c@71 a8@67 r ^c4@71 ^c8@67"}
+golden_second_pad = {notes: "[e,g,b,e+]16*15@94 r16 | [e,g,b,e+]2@94 [ve,^g,b,ve+]@72 | [f,a,c+,f+]16*15@94 r16 | [f,a,c+,f+]2@94 [f,va,^c+,f+]@72 | [e,g,b,e+]16*15@94 r16 | [e,g,b,e+]2@94 [ve,^g,b,ve+]@72 | [f,a,c+,f+]16*15@94 r16 | [f,a,c+,f+]2@94 [f,va,^c+,f+]@72"}
+golden_second_bass = {notes: "e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | e--4.@81 e--8@69 ve--@74 ve--4t@69 r32t ve-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t | f--4.@81 f--8@69 f--@74 f--4t@69 r32t f-4t@69 r32t | e--4.@81 e--4@69 e--4t@69 r32t e-4t@69 r32t | e--4.@81 e--8@69 ve--@74 ve--4t@69 r32t ve-4t@69 r32t | f--4.@81 f--4@69 f--4t@69 r32t f-4t@69 r32t | f--4.@81 f--8@69 f--@74 f--4t@69 r32t f-4t@69 r32t"}
+golden_end_lead = {notes: "e1@80"}
+golden_end_comp = {notes: "[g-,b-,e,g]16*15@94 r16"}
+golden_end_pad = {notes: "[e,g,b,e+]16*15@94 r16"}
+golden_end_bass = {notes: "e--16*15@81 r16"}
+plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{hat: "x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x.x.x.x.x.xxxxxx", snare: "........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........X...x.xx", kick: "................ | ................ | ................ | ................ | ................ | ................ | ................ | X.....x........."} chords="Em:2 F:2 Em:2 F:2" dyn=mp<mf
+plain_second 8 | lead:plain_second_lead comp:plain_second_comp pad:plain_second_pad bass:plain_second_bass drums:{kick: "X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x.........", snare: "........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X...x.xx", hat: "x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.x.x.x.xxxxxx"} chords="Em:2 F:2 Em:2 F:2" dyn=mf
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass drums:{kick: "X..............."} chords="Em:1" dyn=mf>mp
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{hat: "x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x...x...x...x... | x.x.x.x.x.xxxxxx", snare: "........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........x....... | ........X...x.xx", kick: "................ | ................ | ................ | ................ | ................ | ................ | ................ | X.....x........."} chords="Em:1.5 vEg:0.5 F:1.5 Fg:0.5 Em:1.5 vEg:0.5 F:1.75 Fg:0.25" dyn=mp<mf
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{kick: "X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x...x..... | X.....x.........", snare: "........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X....... | ........X...x.xx", hat: "x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.xxx.x.x.x.xf | x.x.x.x.x.xxxxxx"} chords="Em:1.5 vEg:0.5 F:1.5 Fg:0.5 Em:1.5 vEg:0.5 F:1.5 Fg:0.5" dyn=mf
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass drums:{kick: "X..............."} chords="Em:1" dyn=mf>mp
+mix lead 25.89 hall=0.2 | comp -1.83 hall=0.14 | bass -2.89 hall=0.03 | pad -7 hall=0.26 | drums -13.17 hall=.05
+master standard lufs=-18 glue=none

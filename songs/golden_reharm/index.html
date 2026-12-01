@@ -170,7 +170,7 @@ async function play() {
   }
   playing = { t0, from: at, src, gain }; $("play").textContent = "Pause"; requestAnimationFrame(frame);
 }
-function stop() { if (playing) { for (const lv of LEVELS) { try { playing.src[lv].stop() } catch { } } playing = null } loading++; $("play").textContent = "Play" }
+function stop() { if (playing) { for (const lv of LEVELS) { try { playing.src[lv].stop() } catch { } } playing = null } loading++; $("status").textContent = ""; $("play").textContent = "Play" }
 function pick(lv) {
   level = lv;
   if (playing) for (const x of LEVELS) playing.gain[x].gain.setTargetAtTime(x === lv ? 1 : 0, ctx.currentTime, .012);
@@ -195,7 +195,7 @@ $("copy").onclick = async () => {
 document.onkeydown = e => {
   if (e.target.tagName === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === " " && e.target.tagName !== "BUTTON" && e.target.tagName !== "INPUT") { e.preventDefault(); play() }
-  else if ("123".includes(e.key)) pick(order[+e.key - 1]);
+  else if (order[+e.key - 1]) pick(order[+e.key - 1]);
   else if (e.key === "ArrowLeft") { e.preventDefault(); seek(position() - tune.bar) }
   else if (e.key === "ArrowRight") { e.preventDefault(); seek(position() + tune.bar) }
 };

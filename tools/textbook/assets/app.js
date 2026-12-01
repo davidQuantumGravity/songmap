@@ -28,8 +28,8 @@
 
     // Auto-play: when an example ends, the next one on the page that is shown (its depth layer on) scrolls into
     // view and plays. Starting any example pauses the others either way.
-    var media = Array.prototype.slice.call(document.querySelectorAll("main video, main audio"));
-    var auto = false;
+    var media = Array.prototype.slice.call(document.querySelectorAll("main video, main figure:not(.ab) audio"));
+    var abs = [], auto = false;
     try { auto = localStorage.getItem(AUTO) === "1"; } catch (e) { /* private mode */ }
     function showAuto() {
       document.querySelectorAll(".layers .autoplay").forEach(function (b) { b.setAttribute("aria-pressed", auto ? "true" : "false"); });
@@ -41,6 +41,7 @@
     media.forEach(function (el, i) {
       el.addEventListener("play", function () {
         media.forEach(function (o) { if (o !== el && !o.paused) o.pause(); });
+        abs.forEach(function (stop) { stop(); });
       });
       el.addEventListener("ended", function () {
         if (!auto) return;
@@ -53,6 +54,78 @@
           return;
         }
       });
+    });
+
+    // A/B passages: both versions run together, one audible, so switching keeps the beat.
+    document.querySelectorAll("figure.ab").forEach(function (fig) {
+      var data = JSON.parse(fig.getAttribute("data-ab")), els = {}, names = ["plain", "golden"], cur = "plain", drag = false, shown = "";
+      fig.querySelectorAll("audio").forEach(function (a) { els[a.getAttribute("data-version")] = a; a.removeAttribute("controls"); });
+      var ui = document.createElement("div"); ui.className = "ab-ui";
+      ui.innerHTML = '<button type="button" class="ab-play">Play</button><span class="ab-pick" role="group" aria-label="Version">' +
+        '<button type="button" data-v="plain" aria-pressed="true">Original</button><button type="button" data-v="golden" aria-pressed="false">Golden</button></span>' +
+        '<input type="range" min="0" max="1000" value="0" step="1" aria-label="Position"><div class="ab-chords"></div>';
+      fig.insertBefore(ui, fig.firstChild);
+      var play = ui.querySelector(".ab-play"), range = ui.querySelector("input"), strip = ui.querySelector(".ab-chords");
+      function other() { return els[cur === "plain" ? "golden" : "plain"]; }
+      function draw() {
+        var t = els[cur].currentTime, beat = t / data.beat, four = 4 * data.bar / data.beat, v = data.versions[cur], at = 0, list = [];
+        v.chords.forEach(function (c) { var a = at; at += c[1]; list.push({ s: c[0], a: a, b: at }); });
+        var page = Math.floor(Math.min(beat, at - .01) / four), key = cur + page + "/" + Math.floor(beat * 4);
+        if (els[cur].duration && !drag) range.value = Math.round(1000 * t / els[cur].duration);
+        if (key === shown) return;
+        shown = key; strip.textContent = "";
+        list.forEach(function (c) {
+          if (c.b <= page * four + 1e-6 || c.a >= (page + 1) * four - 1e-6) return;
+          var s = document.createElement("span"); s.textContent = c.s;
+          if (v.golden.some(function (g) { return c.a >= g[0] - 1e-6 && c.b <= g[1] + 1e-6; })) s.className = "g";
+          if (beat >= c.a && beat < c.b) s.className += " now";
+          strip.appendChild(s);
+        });
+      }
+      function pause() { els.plain.pause(); els.golden.pause(); play.textContent = "Play"; }
+      function frame() {
+        if (els[cur].paused) { draw(); return; }
+        if (Math.abs(other().currentTime - els[cur].currentTime) > .08) other().currentTime = els[cur].currentTime;
+        draw(); requestAnimationFrame(frame);
+      }
+      function start() {
+        abs.forEach(function (stop) { if (stop !== pause) stop(); });
+        media.forEach(function (o) { if (!o.paused) o.pause(); });
+        play.textContent = "Pause";
+        other().muted = true; els[cur].muted = false; other().currentTime = els[cur].currentTime;
+        [els[cur], other()].forEach(function (e, i) {
+          var p = e.play();
+          if (p && p.catch) p.catch(function () { if (!i) play.textContent = "Play"; });
+        });
+        requestAnimationFrame(frame);
+      }
+      play.addEventListener("click", function () { if (els[cur].paused) start(); else pause(); });
+      ui.querySelectorAll("[data-v]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          var was = els[cur];
+          cur = b.getAttribute("data-v");
+          if (was !== els[cur]) {
+            if (Math.abs(els[cur].currentTime - was.currentTime) > .03) els[cur].currentTime = was.currentTime;
+            els[cur].muted = false; was.muted = true;
+          }
+          ui.querySelectorAll("[data-v]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          draw();
+        });
+      });
+      range.addEventListener("input", function () {
+        drag = true;
+        if (els[cur].duration) names.forEach(function (n) { els[n].currentTime = range.value / 1000 * els[cur].duration; });
+        draw();
+      });
+      range.addEventListener("change", function () { drag = false; });
+      names.forEach(function (n) {
+        els[n].addEventListener("ended", function () {
+          if (els[n] !== els[cur]) return;
+          pause(); names.forEach(function (k) { els[k].currentTime = 0; }); draw();
+        });
+      });
+      fig.querySelector(".ab-fallback").hidden = true;
+      abs.push(pause); draw();
     });
 
     var root = document.documentElement, tb = document.querySelector("header .theme");

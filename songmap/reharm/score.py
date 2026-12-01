@@ -170,7 +170,8 @@ def write(sheet: LeadSheet, style: str = "ballad", *, tempo: float | None = None
     return "\n".join(out) + "\n", plans
 
 
-def balance(text: str, path: str = "reharm.sm", *, workers: int | str = 0, rounds: int = 2) -> str:
+def balance(text: str, path: str = "reharm.sm", *, workers: int | str = 0, rounds: int = 2,
+            target: dict | None = None) -> str:
     """Set the faders from the rendered stems, so every tune's melody sits the same way over its accompaniment."""
     from ..export.qa import lufs
     from ..gui.mixer import effective_mix, set_mix
@@ -181,7 +182,7 @@ def balance(text: str, path: str = "reharm.sm", *, workers: int | str = 0, round
         song = parse_text(text, path)
         r = render(song, note_cache=cache, workers=workers)
         mix = effective_mix(song)
-        for part, want in TARGET.items():
+        for part, want in (target or TARGET).items():
             if part in r.stems:
                 off = want - lufs(r.stems[part])
                 if abs(off) > .4:

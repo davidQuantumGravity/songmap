@@ -1,0 +1,45 @@
+# The Romanesca (III–VII–i–V): a passage on one progression, plain and then with golden passing chords.
+# The ground under Tudor love songs: it starts on the bright side and falls to a minor home.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  1.50  strict    vBg
+#   bar  4.50  strict    Ebg
+#   bar  5.50  strict    vBg
+#   bar  6.50  strict    Gg
+#   bar  9.50  strict    vBg
+#   bar 10.75  colour    F#g
+#   bar 12.75  strict    Ebg
+#   bar 13.50  strict    vBg
+#   bar 14.50  colour    F#g
+song "The Romanesca" 66 6/8 G#m fps=30 seed=40 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/flute(attack=.03, release_mul=.15) comp=sampler/lute_harpsichord bass=sampler/cello_soft pad=sampler/violas_soft
+kit kick=sampler/busk_cajon_bass(gain_db=0,pan=0) snare=sampler/busk_cajon_left(gain_db=-4,pan=.1) conga=sampler/busk_conga_low_left(gain_db=-2,pan=-.2) high=sampler/busk_conga_high_right(gain_db=-3,pan=.2) shaker=sampler/busk_shaker(gain_db=-6,pan=.25) tamb=sampler/busk_tambourine(gain_db=-8,pan=-.25)
+plain_first_lead = {notes: "f#4.@73 eb4@64 f#8@67 | bb4.@77 f#8@67 ab@69 bb@71 | b4.@78 ab4@69 eb8@64 | g4.@74 eb8@64 r4 | eb+4.@83 b4@72 f#8@67 | c#+4.@80 bb8@71 b@72 c#+@74 | b4@78 ab8@69 g4@68 bb8@71 | ab4.@75 r"}
+plain_first_comp = {notes: "[f#-,b-,eb,f#]4@94 eb@71 b-@75 | [f#-,bb-,c#,f#]@90 c#@75 bb-@71 | [ab-,b-,eb,ab]@94 eb@71 b-@75 | [g-,bb-,eb,g]@90 eb@75 bb-@71 | [f#-,b-,eb,f#]@94 eb@71 b-@75 | [f#-,bb-,c#,f#]@90 c#@75 bb-@71 | [ab-,b-,eb,ab]@94 eb8@71 [g-,bb-,eb,g]@65 bb-4@75 | [ab-,b-,eb,ab]@90 eb@75 b-@71"}
+plain_first_bass = {notes: "b--4.@81 b--@69 | f#--@81 f#--@69 | ab--@81 ab--@69 | eb--@81 eb--@69 | b--@81 b--@69 | f#--@81 f#--@69 | ab--@81 eb--@69 | ab--@81 ab--@69"}
+plain_second_lead = {notes: "b4.@78 f#4@67 b8@72 | c#+4.@80 bb8@71 f#@67 bb@71 | ab4@75 bb8@71 b4@72 ab8@69 | bb4.@77 g8@68 r4 | f#4.@73 eb+4@76 b8@72 | bb4.@77 c#+8@74 bb@71 f#@67 | ab4@75 b8@72 bb4@71 g8@68 | ab4.@75 r"}
+plain_second_comp = {notes: "[f#-,b-,eb,f#]8@94 b-@71 eb@71 f#@67 eb@75 b-@71 | [f#-,bb-,c#,f#]@90 bb-@67 c#@75 f#@71 c#@71 bb-@67 | [ab-,b-,eb,ab]@94 b-@71 eb@71 ab@67 eb@75 b-@71 | [g-,bb-,eb,g]@90 bb-@67 eb@75 g@71 eb@71 bb-@67 | [f#-,b-,eb,f#]@94 b-@71 eb@71 f#@67 eb@75 b-@71 | [f#-,bb-,c#,f#]@90 bb-@67 c#@75 f#@71 c#@71 bb-@67 | [ab-,b-,eb,ab]@94 b-@71 eb@71 g@67 eb@75 bb-@71 | [ab-,b-,eb,ab]2.@75 & r2. | r | r | r | r | r | r | [ab-,b-,eb,ab]8@90 b-@67 eb@75 ab@71 eb@71 b-@67"}
+plain_second_pad = {notes: "[f#-,b-,eb,f#]2.@94 | [f#-,bb-,c#,f#]@90 | [ab-,b-,eb,ab]@94 | [g-,bb-,eb,g]@90 | [f#-,b-,eb,f#]@94 | [f#-,bb-,c#,f#]@90 | [ab-,b-,eb,ab]4.@94 [g-,bb-,eb,g]@65 | [ab-,b-,eb,ab]2.@90 & r2. | r | r | r | r | r | r | [ab-,b-,eb,ab]@75"}
+plain_second_bass = {notes: "b--4.@81 f#-@69 | f#--@81 c#-@69 | ab--@81 eb-@69 | eb--@81 bb--@69 | b--@81 f#-@69 | f#--@81 c#-@69 | ab--@81 eb--@69 | ab--16*11@81 r16 & r2. | r | r | r | r | r | r | ab--4.@81 eb-@69"}
+plain_end_lead = {notes: "ab2.@75"}
+plain_end_comp = {notes: "[ab-,b-,eb,ab]2.@94"}
+plain_end_pad = {notes: "[ab-,b-,eb,ab]2.@94"}
+plain_end_bass = {notes: "ab--16*11@81 r16"}
+golden_first_lead = {notes: "f#4.@74 ^d4@64 f#8@67 | bb4.@78 f#8@67 ab@69 bb@71 | b4.@78 ab4@69 eb8@64 | g4.@75 eb8@64 r4 | eb+4.@83 vb4@72 f#8@67 | c#+4.@81 vb8@72 vb@72 c#+@74 | b4@78 ab8@69 g4@68 bb8@71 | ab4.@76 r"}
+golden_first_comp = {notes: "[f#-,b-,eb,f#]4@94 eb8@71 [f#-,vb-,^d,f#]@65 vb-4@75 | [f#-,bb-,c#,f#]@90 c#@75 bb-@71 | [ab-,b-,eb,ab]@94 eb@71 b-@75 | [g-,bb-,eb,g]@90 eb8@75 [vg-,^bb-,eb,vg]@69 ^bb-4@71 | [f#-,b-,eb,f#]@94 eb8@71 [f#-,vb-,^d,f#]@65 vb-4@75 | [f#-,bb-,c#,f#]@90 c#8@75 [g-,vb-,^d,g]@69 vb-4@71 | [ab-,b-,eb,ab]@94 eb8@71 [g-,bb-,eb,g]@65 bb-4@75 | [ab-,b-,eb,ab]@90 eb@75 b-@71"}
+golden_first_bass = {notes: "b--4.@81 vb--@69 | f#--@81 f#--@69 | ab--@81 ab--@69 | eb--@81 eb--@69 | b--@81 vb--@69 | f#--@81 g--@69 | ab--@81 eb--@69 | ab--@81 ab--@69"}
+golden_second_lead = {notes: "b4.@78 f#4@67 vb8@72 | c#+4.@81 bb8@71 f#@67 vbb@71 | ab4@76 bb8@71 b4@72 ab8@69 | bb4.@78 g8@68 r4 | f#4.@74 ^d+4@76 vb8@72 | bb4.@78 ^c#+8@75 vbb@71 f#@67 | ab4@76 b8@72 bb4@71 g8@68 | ab4.@76 r"}
+golden_second_comp = {notes: "[f#-,b-,eb,f#]8@94 b-@71 eb@71 f#@67 ^d@75 vb-@71 | [f#-,bb-,c#,f#]@90 bb-@67 c#@75 f#@71 c#16@71 [f#-,vbb-,^c#,f#]@69 vbb-8@67 | [ab-,b-,eb,ab]@94 b-@71 eb@71 ab@67 eb@75 b-@71 | [g-,bb-,eb,g]@90 bb-@67 eb@75 g@71 eb16@71 [vg-,^bb-,eb,vg]@69 ^bb-8@67 | [f#-,b-,eb,f#]@94 b-@71 eb@71 f#@67 ^d@75 vb-@71 | [f#-,bb-,c#,f#]@90 bb-@67 c#@75 f#@71 ^c#@71 vbb-@67 | [ab-,b-,eb,ab]@94 b-@71 eb@71 g@67 eb@75 bb-@71 | [ab-,b-,eb,ab]2.@75 & r2. | r | r | r | r | r | r | [ab-,b-,eb,ab]8@90 b-@67 eb@75 ab@71 eb@71 b-@67"}
+golden_second_pad = {notes: "[f#-,b-,eb,f#]4.@94 [f#-,vb-,^d,f#]@65 | [f#-,bb-,c#,f#]16*9@90 [f#-,vbb-,^c#,f#]8.@69 | [ab-,b-,eb,ab]2.@94 | [g-,bb-,eb,g]16*9@90 [vg-,^bb-,eb,vg]8.@69 | [f#-,b-,eb,f#]4.@94 [f#-,vb-,^d,f#]@65 | [f#-,bb-,c#,f#]@90 [f#-,vbb-,^c#,f#]@69 | [ab-,b-,eb,ab]@94 [g-,bb-,eb,g]@65 | [ab-,b-,eb,ab]2.@90 & r2. | r | r | r | r | r | r | [ab-,b-,eb,ab]@75"}
+golden_second_bass = {notes: "b--4.@81 vb--@69 | f#--@81 c#-4t@69 r32t f#--4t@69 r32t | ab--4.@81 eb-@69 | eb--@81 bb--4t@69 r32t eb--4t@69 r32t | b--4.@81 vb--@69 | f#--@81 f#--@69 | ab--@81 eb--@69 | ab--16*11@81 r16 & r2. | r | r | r | r | r | r | ab--4.@81 eb-@69"}
+golden_end_lead = {notes: "ab2.@76"}
+golden_end_comp = {notes: "[ab-,b-,eb,ab]2.@94"}
+golden_end_pad = {notes: "[ab-,b-,eb,ab]2.@94"}
+golden_end_bass = {notes: "ab--16*11@81 r16"}
+plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass chords="B:1 F#:1 G#m:1 D#:1 B:1 F#:1 G#m:0.5 D#:0.5 G#m:1" dyn=mp<mf
+plain_second 8 | lead:plain_second_lead comp:plain_second_comp pad:plain_second_pad bass:plain_second_bass drums:{tamb: "o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x.....", kick: "x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o....."} chords="B:1 F#:1 G#m:1 D#:1 B:1 F#:1 G#m:0.5 D#:0.5 G#m:1" dyn=mf
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp pad:plain_end_pad bass:plain_end_bass chords="G#m:1" dyn=mf>mp
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass chords="B:0.5 vBg:0.5 F#:1 G#m:1 D#:0.5 Ebg:0.5 B:0.5 vBg:0.5 F#:0.5 Gg:0.5 G#m:0.5 D#:0.5 G#m:1" dyn=mp<mf
+golden_second 8 | lead:golden_second_lead comp:golden_second_comp pad:golden_second_pad bass:golden_second_bass drums:{tamb: "o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x..... | o.....x.....", kick: "x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o..... | x.....o....."} chords="B:0.5 vBg:0.5 F#:0.75 F#g:0.25 G#m:1 D#:0.75 Ebg:0.25 B:0.5 vBg:0.5 F#:0.5 F#g:0.5 G#m:0.5 D#:0.5 G#m:1" dyn=mf
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp pad:golden_end_pad bass:golden_end_bass chords="G#m:1" dyn=mf>mp
+mix lead 25.21 hall=0.2 | comp 2.63 hall=0.14 | bass 4.57 hall=0.03 | pad -0.65 hall=0.26 | drums 0 hall=.05
+master standard lufs=-18 glue=none

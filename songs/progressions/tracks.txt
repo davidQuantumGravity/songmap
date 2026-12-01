@@ -1,0 +1,522 @@
+# Forty-eight progressions: the music behind songs/progressions/*.sm (built by tools/progressions.py).
+# `bend: yes` lets the golden version bend a short melody note onto a golden chord; elsewhere the melody never changes.
+# @id | numerals | name | shelf | feel | tempo meter | transpose (everything is written in C or A minor)
+
+# ------------------------------------------------------------------------------------------------- pop
+@axis | I–V–vi–IV | The axis | Pop | anthem | 104 4/4 | 2
+why: The default loop of modern pop anthems: big piano chords, and a tune that can sit on either side of sad.
+chords: C G Am F
+end: C
+a: e4. e8 d4 c | d2 r2 | c4. c8 d4 e | c2. r4
+b: g4. g8 e4 d | d2 r4 g8 a | c+4 b a e | f2. r4
+c: g4. a8 g4 e | d2 r4 d8 e | e4. d8 c4 e | a2 g4 r4
+tune: a b a c
+last: g1
+
+@sensitive | vi–IV–I–V | The sensitive loop | Pop | ballad | 84 4/4 | 0
+why: The axis started from its sad chord: the confession verse that opens into the chorus.
+chords: Am F C G
+end: C
+a: r4 e8 e e4 d | c2 a-4 r | r e8 e d4 c | d2. r4
+b: r4 e8 e g4 e | f2 c4 r | e4. d8 c4 e | d2. r4
+c: a4. g8 e4 d | c2 f4 r | g4. e8 c4 d | d2 b-4 r
+tune: a b c
+last: c1
+
+@doowop | I–vi–IV–V | Doo-wop changes | Pop | doowop | 72 4/4 | -4
+why: The fifties slow dance: triplet piano, a saxophone that takes its time, and a V that always turns back.
+chords: C Am F G
+end: C
+a: g2 e4. d8 | c2 r4 e | f4. g8 a4 c+ | b2 r2
+b: c+2 g4. e8 | a2 r4 a | a4. g8 f4 d | g2 r2
+tune: a b
+last: c+1
+
+@fourfirst | IV–I–V–vi | The arrival loop | Pop | indie | 116 4/4 | -3
+why: Starting on IV keeps the ground moving: the indie loop that never quite lands.
+chords: F C G Am
+end: F
+a: a8 a r4 c+ a | g2 r4 e8 g | d4 d8 e g4 d | e2. r4
+b: a8 a r4 c+ a | g2 r4 c+8 c+ | b4 g8 a b4 d+ | c+2. r4
+c: c+4. a8 f4 a | g2 e4 r | d4. e8 g4 b | a2. r4
+tune: a b a c
+last: a1
+
+@creep | I–III–IV–iv | The borrowed fall | Pop | indie | 92 4/4 | 2
+why: A major III lifts, then IV darkens to iv: the nineties rock ballad's tug between hope and shame.
+chords: C E F Fm
+end: C
+a: g4. e8 c4 r | g#4. e8 b4 r | a4 a8 g f4 a | ab2. r4
+b: c+4. g8 e4 r | b4. g#8 e4 r | c+4. a8 f4 c+ | c+2. r4
+c: e+4. c+8 g4 r | e+4. b8 g#4 r | c+4 c+8 b a4 f | ab2 f4 r
+tune: a b c
+last: g1
+set: lead = sampler/cello(attack=.04, release_mul=.15)
+set: centre = 64
+
+@descent | I–V/7–vi–I/5–IV–I/3–ii–V | The descending bass | Pop | ballad | 76 4/4 | -2
+why: One bass line walks down the scale while the chords change above it: the piano ballad's oldest trick.
+chords: C:.5 G/B:.5 Am:.5 C/G:.5 F:.5 C/E:.5 Dm:.5 G:.5
+end: C
+a: g4. e8 d4 b- | c4 e g r | a4. f8 g4 e | f4 d d r
+b: c+4. g8 g4 d | e4 c+ c+ r | c+4. a8 g4 c+ | a4 f b r
+c: e+4. c+8 d+4 b | c+4 a g r | a4. c+8 c+4 g | f4. e8 d4 r
+tune: a b a c
+last: c1
+set: arp = none
+
+@staircase | I–ii–iii–IV | The staircase | Pop | soul | 92 4/4 | -5
+why: Soul music climbs the scale one chord at a time; everybody in the room can hear where it is going.
+chords: C:1 Dm7:1 Em7:1 F:1
+end: C
+a: r4 g8 g e4 g | r a8 a f4 a | r b8 b g4 b | c+2 a4 r
+b: e+4. d+8 c+4 g | d+4. c+8 a4 r | b4. a8 g4 e | f4 a c+ r
+c: g4 g8 e g4 r | a4 a8 f a4 r | b4 b8 g d+4 b | c+2. r4
+tune: a b c
+last: e+1
+
+@linecliche | I–I+–I6–I7 | The rising line | Pop | ballad | 88 4/4 | 0
+why: One inner voice climbs by half steps, G to A-flat to A to B-flat, under a melody that barely moves.
+chords: C Caug C6 C7 F Fm C G7
+end: C
+a: e2 d4 c | e2. r4 | e2 d4 c | e2 g4 r | a2 g4 f | ab2. r4 | g4. e8 d4 c | d2. r4
+b: g2 e4 c | g#2. r4 | a2 e4 c | bb2 c+4 r | c+2 a4 f | c+2 ab4 r | g4. e8 c4 e | f2 d4 r
+tune: a b
+last: c1
+set: pad = sampler/violins_soft
+
+# ------------------------------------------------------------------------------------------------- rock
+@wild | I–IV–V–IV | Garage three chords | Rock | rock | 126 4/4 | -3
+why: Three chords, back and forth, since the garage bands: all attitude and a backbeat.
+chords: C:.5 F:.5 G:.5 F:.5
+end: C
+a: g4 e8 g a4 a | b8 a g4 a r | g4 e8 g a4 f | g4 d c r
+b: c+4 g8 c+ c+4 a | b8 b d+4 c+ r | e4 g8 e f4 a | b4 g a r
+c: e+4 c+8 c+ a4 c+ | d+8 b g4 a r | g4 e8 g a4 c+ | b4 d+ c+ r
+tune: a b a c
+last: c+1
+
+@mixolydian | I–♭VII–IV–I | The double plagal | Rock | rock | 116 4/4 | -1
+why: The flat seventh swaps the leading tone for swagger: festival rock, all falling fourths.
+chords: C Bb F C
+end: C
+a: c+4. g8 g4 e | f2 d4 r | f4. f8 a4 f | e2 c4 r
+b: e4 g8 g c+4 g | bb4. f8 d4 r | a4 c+8 c+ a4 f | g2. r4
+c: e+4. c+8 g4 c+ | d+4. bb8 f4 r | c+4. a8 f4 a | c+2 g4 r
+tune: a b a c
+last: c+1
+set: comp = C...s.s.C...s... / C.s.C.s.C.s.C.s.
+
+@watchtower | i–♭VII–♭VI–♭VII | The minor see-saw | Rock | rock | 112 4/4 | 4
+why: Down two steps and back up: the restless minor loop of protest songs and long guitar solos.
+minor: yes
+chords: Am:.5 G:.5 F:.5 G:.5
+end: Am
+a: e4 e8 d d4 b- | c4 a- b- r | e4 e8 g d4 g | f4 c d r
+b: a4 a8 c+ b4 g | a4 f g r | e+4 c+8 a d+4 b | c+4 a b r
+c: a4. e8 g4 d | f4. c8 d4 r | a8 a c+4 b8 b d+4 | c+4 a g r
+tune: a b a c
+last: a1
+set: lead = sampler/archtop_pickup
+
+@beatles2 | I–II–IV–I | The lydian lift | Rock | indie | 128 4/4 | 2
+why: A major II that refuses to act like a dominant, sliding to IV instead: sixties sunshine.
+chords: C D F C
+end: C
+a: g4 e8 g g4 e | f#4 d8 f# a4 r | a4. g8 f4 a | g2 e4 r
+b: c+4 g8 g e4 g | a4 f#8 a d+4 r | c+4. a8 f4 c+ | c+2. r4
+c: e+4 c+8 c+ g4 c+ | d+4 a8 a f#4 r | a4 c+8 a f4 a | g2. r4
+tune: a b a c
+last: e+1
+set: bass = sampler/roundwound_bass / R...R.5. / R.R.5.R.
+
+@minorplagal | I–IV–iv–I | The minor plagal | Rock | ballad | 80 4/4 | 5
+why: IV turns to iv and one voice falls a half step on its way home: the lighter-in-the-air ending.
+chords: C F Fm C
+end: C
+a: g2 e4. c8 | a2. r4 | ab4. g8 f4 c | e2. r4
+b: c+2 g4. e8 | c+2 a4 r | c+4. ab8 f4 ab | g2. r4
+c: e+4. d+8 c+4 g | a2 c+4 r | c+4. ab8 f4 c | e2 c4 r
+tune: a b c
+last: c1
+set: comp = sampler/steel_guitar / C...c.c.C...c.c. / C.c.ccc.C.c.ccc.
+
+# ------------------------------------------------------------------------------------------------- electronic and hip hop
+@house | IV–V–vi–I | The house lift | Electronic | house | 122 4/4 | 1
+why: Never starting at home keeps the floor moving; offbeat stabs, four on the floor.
+chords: F G Am C
+end: Am
+a: r4 a8 c+ r a c+ a | r4 b8 d+ r b d+ b | c+4. a8 e4 r | g4. e8 c4 r
+b: r4 c+8 c+ r a f a | r4 d+8 d+ r b g b | e+4. c+8 a4 r | g2 e4 r
+c: f4. a8 c+4 r | g4. b8 d+4 r | e+4 c+8 a c+4 e+ | g2. r4
+tune: a b a c
+last: a1
+
+@deephouse | IVmaj7–iii7–ii7–Imaj7 | The falling sevenths | Electronic | house | 118 4/4 | -4
+why: Major and minor sevenths step down the scale, every voice moving together: late-night deep house.
+chords: Fmaj7 Em7 Dm7 Cmaj7
+end: Cmaj7
+a: c+4. a8 r2 | b4. g8 r2 | a4. f8 c4 d | e2 g4 r
+b: e+4. c+8 a4 r | d+4. b8 g4 r | c+4. a8 f4 a | g2 e4 r
+c: a8 c+ e+4 r c+ | g8 b d+4 r b | f8 a c+4 r a | b2 g4 r
+tune: a b a c
+last: e1
+set: comp = sampler/rhodes_stereo / --C--c----C--c-- / --C--c--C-C--c--
+set: lead = sampler/vibraphone
+
+@lofi | ii7–V7–Imaj7–vi7 | The lo-fi turnaround | Electronic | lofi | 78 4/4 | 3
+why: Jazz's turnaround slowed down, dusty and looped for studying.
+chords: Dm9 G9 Cmaj9 Am7
+end: Cmaj9
+a: r4 a8 f e4 f | d2 r4 b-8 d | e4. g8 d4 r | c2 e4 r
+b: a4. c+8 a4 f | b4 a8 f d4 r | g4. e8 d4 e | c2. r4
+c: r4 f8 a c+4 a | b2 r4 a8 b | g4. e8 b-4 d | e2 c4 r
+tune: a b c
+last: e1
+
+@phrygian | i–♭II | The Phrygian shadow | Electronic | trap | 140 4/4 | -5
+why: A half step above home that leans straight back down: dark hip hop and film menace.
+minor: yes
+bend: yes
+chords: Am:2 Bb:2
+end: Am
+a: a2 e4 r | c2 r4 b-8 c | d2 f4 r | f4. e8 d4 r
+b: a2 c+4 r | e2 r4 e8 c | d4. f8 bb4 a | f2. r4
+c: e2 a4 r | c+2 a4 e | f4. d8 f4 bb | a2 f4 r
+tune: a b a c
+last: a1
+
+@royal | IV–V–iii–vi | The royal road | Electronic | city | 108 4/4 | -1
+why: J-pop's "royal road": it keeps promising home and lands on the relative minor instead.
+chords: Fmaj7 G7 Em7 Am7
+end: Fmaj7
+a: r4 a8 c+ e+4 c+ | b4. d+8 b4 r | g4. b8 d+4 b | c+2 a4 r
+b: e+4. c+8 a4 c+ | d+4 b8 g b4 r | b4. g8 e4 g | a2. r4
+c: c+4 e+8 c+ a4 r | d+4. b8 g4 f | g4. b8 d+4 e+ | e+2 c+4 r
+tune: a b a c
+last: a1
+
+# ------------------------------------------------------------------------------------------------- soul, gospel and blues
+@justtwo | IVmaj7–III7–vi7–v7–I7 | The quiet-storm loop | Soul and blues | city | 94 4/4 | 1
+why: A major III7 pulls to vi, then v–I7 pulls back to IV: smooth soul's perpetual motion.
+chords: Fmaj7:1 E7:1 Am7:1 Gm7:.5 C7:.5
+end: Fmaj7
+a: r4 e+8 c+ a4 c+ | b4. g#8 e4 r | r c+8 a g4 e | f4 d e r
+b: c+4. a8 e+4 c+ | d+4 b8 g# b4 r | c+4. e+8 c+4 a | bb4 g c+ r
+c: a4 c+8 e+ r4 c+ | g#4 b8 d+ r4 b | c+2 a4 g | bb4. f8 g4 r
+tune: a b c
+last: a1
+set: lead = sampler/tenor_sax
+set: centre = 64
+
+@gospel | I–I7–IV–♯iv°–I/5–V7–I | The gospel climb | Soul and blues | gospel | 76 4/4 | 5
+why: The bass climbs F, F-sharp, G while the choir holds on: church harmony at full sail.
+chords: C:1 C7:1 F:.5 F#dim7:.5 C/G:1 C:1 G7:1 C:.5 F:.5 C:.5 G7:.5
+end: C
+a: e2 g4 r | g4. e8 bb4 r | a4. a8 c+4 a | g2 e4 r | e4. d8 c4 e | d2 f4 r | e4 c f a | g2 d4 r
+b: c+2 g4 r | c+4. bb8 g4 e | c+4 a8 f c+4 c+ | e+2 c+4 r | g4. e8 g4 c+ | b2 d+4 r | c+4 g a f | e2 d4 r
+tune: a b
+last: c1
+
+@blues12 | I7–IV7–I7–V7–IV7–I7 | The twelve-bar blues | Soul and blues | blues | 116 4/4 | -5
+why: Twelve bars, three chords, a call and its answer: the form under rock and roll, rhythm and blues and most of jazz.
+chords: C7:4 F7:2 C7:2 G7:1 F7:1 C7:1 G7:1
+end: C7
+a: r8 g bb g c+4 r | bb8 g e c r2 | r8 g bb g c+4 r | bb8 g e4 r2 | r8 c+ c+ a eb4 r | f8 a c+4 r2
+b: r8 g bb g c+4 r | bb8 g e c r2 | d+4. b8 g4 f | c+4. a8 f4 eb | e4 g8 e c4 r | d4 f d r
+tune: a b
+last: c1
+
+@minorblues | i7–iv7–♭VI7–V7 | The minor blues | Soul and blues | jazzballad | 92 4/4 | 0
+why: The blues in minor: the bVI7 leans on V7 for a whole bar before it lets go.
+minor: yes
+chords: Am7:4 Dm7:2 Am7:2 F7:1 E7:1 Am7:2
+end: Am7
+a: a4. c+8 a4 r | g4 e8 g a4 r | r a8 c+ e+4 c+ | a2. r4 | a4. c+8 a4 f | d2 f4 r
+b: a4. c+8 a4 e | g2 e4 r | c+4. a8 f4 eb | b-4 d8 e g#4 r | a4. e8 c4 e | a-2. r4
+tune: a b
+last: a1
+set: lead = sampler/trumpet_harmon_mute
+set: centre = 65
+
+@oyecomo | i7–IV9 | The Dorian vamp | Soul and blues | funk | 108 4/4 | 0
+why: Two chords and a raised sixth between them: Latin rock and jazz-funk can live here all night.
+minor: yes
+chords: Am7:.5 D9:.5 Am7:.5 D9:.5
+end: Am7
+a: e4 g8 e f#4 r | a8 g e d r2 | e4 g8 a c+4 a | f#4. e8 d4 r
+b: a4 c+8 a f#4 r | e8 g a4 f# r | c+4 a8 c+ d+4 c+ | a4. g8 f#4 r
+c: e+4 c+8 a c+4 r | a8 g e4 f# r | a4 g8 e d4 f# | a2. r4
+tune: a b a c
+last: a1
+
+@stirup | I–IV–V | The one-drop | Soul and blues | reggae | 76 4/4 | -3
+why: One drum hit on beat three and the organ skanking off the beat: three chords with all the time in the world.
+chords: C:1 F:.5 G:.5
+end: C
+a: g4 g8 e g4 e | a4 f8 a g4 r | r e8 g g4 e | f4 a8 f d4 r
+b: c+4 c+8 g c+4 g | a4 c+8 a b4 r | g4. e8 c4 e | f4 a g r
+tune: a b a
+last: e1
+
+# ------------------------------------------------------------------------------------------------- jazz
+@twofive | ii7–V7–Imaj7 | The two–five–one | Jazz | swing | 144 4/4 | -2
+why: The sentence jazz speaks in: every standard is full of it.
+chords: Dm7:1 G7:1 Cmaj7:2
+end: Cmaj7
+a: r8 a f a c+4 a | b8 a f d r2 | e4 g8 e b4 g | e2. r4
+b: d+4 c+8 a f4 a | b8 d+ b g f4 r | e4. g8 b4 d+ | b2 g4 r
+c: f8 a c+ a d+4 c+ | b4 g8 f d4 r | g4 e8 g d4 e | g2. r4
+tune: a b a c
+last: g1
+
+@minortwofive | iiø7–V7–i | The minor two–five | Jazz | bossa | 126 4/4 | -3
+why: A half-diminished ii and a V with a raised third: the sigh in every minor-key bossa.
+minor: yes
+chords: Bm7b5:1 E7:1 Am7:2
+end: Am7
+a: d+4. b8 a4 f | g#4. b8 e4 r | a4 c+8 b c+4 e | a2. r4
+b: f4. a8 b4 d+ | d+4. b8 g#4 r | c+4. a8 e4 g | e2. r4
+c: a4. f8 d4 f | e4. g#8 b4 r | c+4 b8 a e4 c | e2 a4 r
+tune: a b a c
+last: a1
+
+@rhythm | I–VI7–ii7–V7 | Rhythm changes | Jazz | swing | 138 4/4 | -2
+why: Two chords a bar, round and round: the swing riff that bebop grew up on.
+chords: Cmaj7:.5 A7:.5 Dm7:.5 G7:.5 Em7:.5 A7:.5 Dm7:.5 G7:.5 Cmaj7:.5 A7:.5 Dm7:.5 G7:.5 C6:1 G7:1
+end: C6
+a: g4 e8 g a4 c#+ | d+4 a8 f g4 r | g8 b g e a4 e | f4 d g r | e4 g8 e c#4 e | f4 a8 f g4 r | c+4 a8 g e4 g | f2 d4 r
+b: c+4 g8 e c#+4 a | a4 c+8 a b4 r | d+8 b g b c#+4 a | c+4 a f r | g8 e g b a4 e | f8 a c+ a b4 r | c+4 g8 a e4 c | d2 g4 r
+tune: a b
+last: c+1
+
+@autumn | ii7–V7–I–IV–vii°–III7–vi | The circle of fifths | Jazz | jazzwaltz | 132 3/4 | 0
+why: Seven roots fall by fifths through the whole key, major melting into minor: the autumn standard, here as a waltz.
+minor: yes
+chords: Dm7 G7 Cmaj7 Fmaj7 Bm7b5 E7 Am7 Am7
+end: Am7
+a: a4 c+ d+ | d+2 r4 | g4 b c+ | c+2 r4 | f4 a b | b2 r4 | e4 a b | c+2 r4
+b: c+4 a f | f2 r4 | b4 g e | e2 r4 | a4 f d | d4 e r | a-4 c e | a2 r4
+tune: a b a
+last: a2.
+
+@tritone | ii7–♭II7–Imaj7 | The tritone substitute | Jazz | jazzballad | 80 4/4 | -4
+why: The dominant is swapped for the chord a tritone away, so the bass slides home by half steps.
+chords: Dm9:1 Db7:1 Cmaj7:2
+end: Cmaj9
+a: a4. f8 c4 e | f4. db8 b-4 r | e4. g8 d4 e | b-2. r4
+b: c+4. a8 f4 a | ab4. f8 b4 r | g4. b8 d+4 b | g2 e4 r
+c: f4 a8 c+ e+4 c+ | b4. ab8 f4 r | e4. d8 b-4 g- | c2. r4
+tune: a b c
+last: e1
+
+@ipanema | Imaj7–II7–ii7–♭II7 | The bossa slide | Jazz | bossa | 132 4/4 | 5
+why: A bright II7 dims to ii, then slips home from a half step above: the beach at dusk.
+chords: Cmaj7:2 D9:2 Dm7:1 Db7:1 Cmaj7:2
+end: Cmaj7
+a: g4. e8 e4 d | g4. e8 e4 r | f#4. e8 d4 e | a2. r4 | a4. f8 f4 e | f4. db8 b-4 r | e4. d8 b-4 d | e2. r4
+b: b4. g8 g4 e | b4. g8 e4 r | a4. f#8 e4 f# | c+2. r4 | c+4. a8 f4 a | ab4. f8 b4 r | g4. e8 d4 e | g2. r4
+tune: a b
+last: g1
+
+@backdoor | iv7–♭VII7–Imaj7 | The back door | Jazz | soul | 88 4/4 | 0
+why: Home reached from the flat side: warmer and lazier than V–I, the soul-jazz way in.
+chords: Cmaj7:2 Fm7:1 Bb7:1
+end: Cmaj7
+a: e4. g8 b4 g | e2. r4 | c+4. ab8 f4 ab | f4 d8 f ab4 r
+b: g4. b8 d+4 b | g2. r4 | eb+4. c+8 ab4 c+ | d+4. bb8 f4 r
+c: d+4. b8 g4 e | b2 g4 r | ab4. c+8 eb+4 c+ | ab4. f8 d4 r
+tune: a b c
+last: g1
+
+@coltrane | Imaj7 up and down by major thirds | Giant strides | Jazz | swing | 126 4/4 | -1
+why: Three keys a major third apart, each reached by its own V7: a puzzle that bop players practise for years.
+chords: Cmaj7:.5 Eb7:.5 Abmaj7:.5 B7:.5 Emaj7:1 Am7:.5 D7:.5 Gmaj7:.5 Bb7:.5 Ebmaj7:.5 G7:.5 Cmaj7:1 Dm7:.5 G7:.5
+end: Cmaj7
+a: e4 g bb g | c+4 ab a f# | g#2. r4 | c+4 a f# r | b4 d+ d+ bb | bb4 g f d | e2. r4 | a4 f d r
+b: g4 b bb eb+ | eb+4 c+ d#+ b | b2 g#4 r | e+4 c+ a r | d+4 b ab f | g4 bb b d+ | c+2 g4 r | f4 a b r
+tune: a b
+last: e+1
+set: lead = sampler/tenor_sax
+set: centre = 64
+
+@sowhat | i7 (Dorian), up a half step | The modal plateau | Jazz | swing | 126 4/4 | 2
+why: No cadence at all: a mode for four bars, the same mode a half step higher, and back.
+minor: yes
+bend: yes
+chords: Am7:4 Bbm7:4 Am7:4
+end: Am7
+a: r4 e8 g a4 r | c+8 b g4 a r | r4 e8 g a4 c+ | b4 a8 g e4 r | r4 f8 ab bb4 r | db+8 c+ ab4 bb r
+b: r4 f8 ab bb4 db+ | c+4 bb8 ab f4 r | e4 g8 a c+4 e+ | d+4. b8 g4 r | a8 g e4 g a | e2. r4
+tune: a b
+last: a1
+set: lead = sampler/trumpet_harmon_mute
+set: centre = 66
+
+@ragtime | III7–VI7–II7–V7 | The ragtime wheel | Jazz | stride | 132 4/4 | 0
+why: A chain of dominants rolling downhill: parlor rags, barbershop quartets and the last eight bars of everything.
+bend: yes
+chords: C:2 E7:2 A7:2 D7:2 G7:2 C:1 G7:1
+end: C
+a: e4 g8 e c4 e | g4 c+ g r | g#8 b e+4 d+ b | g#4 e b r | c#+4 a8 g e4 g | a4 c#+ e+ r
+b: d+4 c+8 a f#4 a | c+4 a f# r | f4 a8 b d+4 b | g4 f d r | e4 g8 a c+4 g | f4 d b- r
+tune: a b
+last: c1
+
+# ------------------------------------------------------------------------------------------------- classical
+@pachelbel | I–V–vi–iii–IV–I–IV–V | The canon | Classical | strings | 72 4/4 | 2
+why: Eight chords that fell down a staircase into every wedding: a canon bass with a singing line above.
+chords: C:.5 G:.5 Am:.5 Em:.5 F:.5 C:.5 F:.5 G:.5
+end: C
+a: e+2 d+ | c+ b | a g | a b4 r
+b: g4 c+ b g | a c+ b r | a f g e | f a b r
+c: c+8 d+ e+4 d+8 b g4 | c+8 b a4 b8 g e4 | a8 g f4 g8 e c4 | f8 g a4 b4 r
+tune: a b c
+last: c+1
+
+@hymn | I–IV–V–I | The full cadence | Classical | hymn | 80 4/4 | -5
+why: Home, away, the question, the answer: four-part harmony as congregations sing it.
+chords: C:1 F:1 G:1 C:1 C:.5 F:.5 C:1 G7:1 C:1
+end: C
+a: g2 e4 c | a2 f4 r | b2 a4 g | g2. r4 | c+2 a4 f | g2 e4 r | f4 e d f | e2. r4
+b: c+2 g4 e | c+2 a4 r | d+2 b4 g | c+2. r4 | e+2 c+4 a | g2 c+4 r | b4 a g d | c2. r4
+tune: a b
+last: c1
+
+@vivaldi | i–iv–VII–III–VI–ii°–V–i | The baroque sequence | Classical | harpsi | 92 4/4 | -2
+why: A little figure repeated one step lower over falling fifths: concerto grosso motor.
+minor: yes
+chords: Am:.5 Dm:.5 G:.5 C:.5 F:.5 Bdim:.5 E:.5 Am:.5
+end: Am
+a: c+8 b a e f4 r | b8 a g d e4 r | a8 g f c d4 r | g#8 f# e b- c4 r
+b: e+8 c+ a c+ d+4 r | d+8 b g b c+4 r | c+8 a f a b4 r | b8 g# e g# a4 r
+c: a8 c+ e+ c+ a4 f | g8 b d+ b g4 e | f8 a c+ a f4 d | e8 g# b d+ c+4 r
+tune: a b c
+last: a1
+
+@folia | i–V–i–VII–III–VII–i–V | La Folia | Classical | consort | 80 3/4 | 5
+why: The Renaissance dance that composers varied for three hundred years, stately and a little mad.
+minor: yes
+chords: Am E Am G C G Am E Am E Am G C G E Am
+end: Am
+a: a2 a4 | g#4. a8 b4 | c+2 c+4 | b4. a8 g4 | e+2 e+4 | d+4. c+8 b4 | c+4. b8 a4 | g#2 r4
+b: a4 c+ e+ | e+4. d+8 b4 | c+4 b a | g4. a8 b4 | c+4 g e | d+4. b8 g4 | e+4. d+8 b4 | a2 r4
+tune: a b
+last: a2.
+set: comp = C..1.23..1.2 / C.12.341.234
+set: lead = sampler/oboe
+set: centre = 69
+
+@lament | i–V6–v6–IV6–♭VI–V | The lament bass | Classical | strings | 66 4/4 | -2
+why: The bass sinks by half steps from home to the dominant: grief since Purcell.
+minor: yes
+chords: Am:1 E/G#:1 Em/G:1 D/F#:1 Fmaj7:1 E:1 Am:1 E:1
+end: Am
+a: r4 e c+4. b8 | b2 g#4 r | r e b4. a8 | a2 f#4 r
+b: r4 c a4. e8 | g#2 e4 r | a4. b8 c+4 a | b2 g#4 r
+tune: a b
+last: a1
+set: centre = 70
+set: arp = sampler/violas_pizzicato / 1...3...2...4... / 1.2.3.4.3.2.3.2.
+
+@romanesca | III–VII–i–V | The Romanesca | Classical | consort | 66 6/8 | -1
+why: The ground under Tudor love songs: it starts on the bright side and falls to a minor home.
+minor: yes
+bend: yes
+chords: C G Am E C G Am:.5 E:.5 Am
+end: Am
+a: g4. e4 g8 | b4. g8 a b | c+4. a4 e8 | g#4. e8 r4 | e+4. c+4 g8 | d+4. b8 c+ d+ | c+4 a8 g#4 b8 | a4. r4.
+b: c+4. g4 c+8 | d+4. b8 g b | a4 b8 c+4 a8 | b4. g#8 r4 | g4. e+4 c+8 | b4. d+8 b g | a4 c+8 b4 g#8 | a4. r4.
+tune: a b
+last: a2.
+set: comp = C.3.2. / C23432
+set: lead = sampler/flute(attack=.03, release_mul=.15)
+set: centre = 70
+
+# ------------------------------------------------------------------------------------------------- folk and dance
+@andalusian | i–♭VII–♭VI–V | The Andalusian cadence | Folk and dance | flamenco | 104 4/4 | -2
+why: Four steps down a Phrygian stair to a dominant that feels like home: flamenco, surf rock and a hundred film duels.
+minor: yes
+chords: Am G F E
+end: Am
+a: e+4. d+8 c+4 b | d+4. c+8 b4 r | c+4. b8 a4 f | g#2 e4 r
+b: a8 b c+ e+ c+4 a | g8 a b d+ b4 r | f8 a c+4 a f | e2 b4 r
+c: e+4 c+8 a c+4 e+ | d+4 b8 g b4 r | c+8 b a f a4 c+ | b4 g# e r
+tune: a b a c
+last: a1
+
+@tango | i–VI–iv–V | The tango | Folk and dance | tango | 116 4/4 | 5
+why: Minor home, a warm VI, iv and a hard V, marched in four by violins and piano.
+minor: yes
+chords: Am F Dm E
+end: Am
+a: e+4. e+8 d#+8 e+ c+4 | a4 c+ f r | d+4. d+8 c#+ d+ a4 | g#4 b e r
+b: a8 b c+ d+ e+4 c+ | c+4 a f r | f8 a d+4 a f | e4 g# b r
+c: c+4. e+8 a4 e | f8 a c+4 a r | a4. f8 d4 f | e2 g#4 r
+tune: a b a c
+last: a1
+
+@celtic | i–♭VII | The Dorian reel | Folk and dance | celtic | 72 12/8 | -2
+why: Two chords a whole step apart and a tune that never stops for breath: sea shanties and session reels.
+minor: yes
+bend: yes
+chords: Am:1 G:1 Am:1 G:.5 Am:.5
+end: Am
+a: e+4. c+8 b a e+4 d+8 c+4. | d+4. b8 a g b4. r | a8 b c+ e+4 c+8 a4. e | g8 a b d+4 b8 a4. r
+b: a4 b8 c+4 d+8 e+4. c+ | b4 a8 g4 d8 g4. r | e8 a b c+4 a8 e+4. c+ | d+4 b8 g4 b8 a4. r
+tune: a b
+last: a1.
+
+@country | I–IV–I–V | Country road | Folk and dance | country | 104 4/4 | -5
+why: Boom-chick guitar and a fiddle: the honest three chords of country and bluegrass.
+chords: C F C G C F C:.5 G:.5 C
+end: C
+a: e4. g8 g4 e | a4. c+8 a4 r | g4. e8 c4 e | d2 g4 r | e4 g8 a c+4 g | a4 f8 a c+4 r | g4 e d b- | c2. r4
+b: c+4. g8 e4 g | f4 a8 c+ a4 r | e+4. c+8 g4 c+ | b2 d+4 r | c+4 c+8 g e4 g | a4. f8 c+4 r | c+4 g b d+ | c+2. r4
+tune: a b
+last: c+1
+
+@highlife | I–IV–V–I | Highlife circle | Folk and dance | country | 112 4/4 | 0
+why: West African guitar bands interlock small riffs over a bright, unhurried I–IV–V.
+chords: C:1 F:1 G:1 C:1
+end: C
+a: r8 g e g c+4 e | r8 a f a c+4 r | r8 b g b d+4 g | r8 c+ g e c4 r
+b: e+8 c+ g4 e+8 c+ g4 | c+8 a f4 c+ r | d+8 b g4 b8 d+ b4 | c+2. r4
+c: r8 e g c+ e+4 c+ | a8 c+ a f c+4 r | b8 g b d+ b4 g | e8 g c+4 g r
+tune: a b a c
+last: c+1
+set: comp = sampler/emily_clean / 1.34.2.43.12.34. / 1.34.2.43.12.34.
+set: arp = sampler/archtop_pickup / 4-3-.2-4-.3-2-4- / 4-3-.2-4-.3-2-4-
+set: bass = sampler/flatwound_bass / R.-R5.-8 / R.8R5.38
+set: lead = sampler/marimba
+set: centre = 67
+
+# ------------------------------------------------------------------------------------------------- film and game
+@time | i–v–♭VII–IV | The slow ascent | Film and game | time | 66 4/4 | 0
+why: Four chords repeated while everything else grows: the modern film finale.
+minor: yes
+chords: Am Em G D
+end: Am
+a: e2 c4 r | b-2 e4 r | d2 b-4 r | d2 f#4 r
+b: a2 e4 c+ | b2 g4 r | d+2 b4 g | a2 f#4 r
+tune: a b
+last: a1
+
+@mediant | I–♭VI–I–III | Chromatic mediants | Film and game | wonder | 108 3/4 | 2
+why: Chords a third apart that share one note and no key: spaceships, magic and wide shots.
+chords: C:2 Ab:2 C:2 E:2
+end: C
+a: g2. | e4 g c+ | c+2 ab4 | eb2 r4 | g2. | e4 c g | g#2 b4 | e+2 r4
+b: e+2. | c+4 g e | eb+2 c+4 | ab2 r4 | c+2 e+4 | g2 c+4 | b2 g#4 | e2 r4
+tune: a b
+last: g2.
+
+@hero | ♭VI–♭VII–I | The hero's cadence | Film and game | game | 132 4/4 | 0
+why: Two borrowed chords march up to a major home: level complete, arena rock and end credits.
+chords: Ab:1 Bb:1 C:2
+end: C
+a: eb+4 c+8 ab c+4 eb+ | f+4 d+8 bb d+4 r | e+4. c+8 g4 c+ | e+2. r4
+b: c+4 ab8 c+ eb+4 c+ | d+4 bb8 d+ f+4 r | g4 c+8 g e+4 c+ | g2. r4
+c: ab4 c+8 eb+ c+4 ab | bb4 d+8 f+ d+4 r | c+4 e+8 c+ g4 e | c+2. r4
+tune: a b a c
+last: c+1

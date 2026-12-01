@@ -1,0 +1,41 @@
+# The tritone substitute (ii7–♭II7–Imaj7): a passage on one progression, plain and then with golden passing chords.
+# The dominant is swapped for the chord a tritone away, so the bass slides home by half steps.
+# Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
+#   bar  1.75  colour    vBbg
+#   bar  2.75  colour    Ag
+#   bar  4.75  pair      vAg - Ag
+#   bar  5.75  colour    vBbg
+#   bar  6.75  colour    Ag
+#   bar  8.75  pair      vAg - Ag
+#   bar  9.75  colour    vBbg
+#   bar 10.75  colour    Ag
+#   bar 12.50  colour    Abg7
+song "The tritone substitute" 80 4/4 Ab fps=30 seed=29 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/tenor_sax_vibrato comp=sampler/grand_piano(release_mul=.15) bass=sampler/upright_bass
+kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
+plain_first_lead = {notes: "f4.@78 c#8@70 ab-4@67 c@69 | c#4.@76 a-8@67 g-4@66 r | c4.@75 eb8@71 bb-4@68 c@69 | g-2.@72 r4 | ab4.@80 f8@72 c#4@70 f@72 | e4.@78 c#8@70 g4@73 r | eb4.@77 g8@73 bb4@75 g@73 | eb2@77 c4@69 r"}
+plain_first_comp = {notes: "[ab-,c,c#,ab]16*15@94 r16 | [g-,c#,e,a]2@79 [g-,c#,e,a]@72 | [g-,c,eb,ab]16*15@94 r16 | [g-,c,eb,ab]2@79 [g-,c,eb,ab]@72 | [ab-,c,c#,ab]16*15@94 r16 | [g-,c#,e,a]2@79 [g-,c#,e,a]@72 | [g-,c,eb,ab]16*15@94 r16 | [g-,c,eb,ab]2@79 [g-,c,eb,ab]@72"}
+plain_first_bass = {notes: "bb---2@81 f--@74 | a---@81 e--@74 | ab---@81 eb--@74 | ab---@81 eb--@74 | bb---@81 f--@74 | a---@81 e--@74 | ab---@81 eb--@74 | ab---@81 eb--@74"}
+plain_second_lead = {notes: "c#4@76 f8@72 ab@74 c+4@76 ab@74 | g4.@80 e8@71 c#4@70 r | c4.@75 bb-8@68 g-4@66 eb-@64 | ab-2.@73 r4"}
+plain_second_comp = {notes: "[ab-,c,c#,ab]2@94 [ab-,c,c#,ab]4.@72 [ab-,c,c#,ab]8@65 | [g-,c#,e,a]2@94 [g-,c#,e,a]4.@72 [g-,c#,e,a]8@65 | [g-,c,eb,ab]2@94 [g-,c,eb,ab]4.@72 [g-,c,eb,ab]8@65 | [g-,c,eb,ab]2@94 [g-,c,eb,ab]4.@72 [g-,c,eb,ab]8@65"}
+plain_second_bass = {notes: "bb---4@81 c#--@69 f--@74 bb--@69 | a---@81 c#--@69 e--@74 a--@69 | ab---@81 c--@69 eb--@74 ab--@69 | ab---@81 c--@69 eb--@74 ab--@69"}
+plain_end_lead = {notes: "c1@75"}
+plain_end_comp = {notes: "[g-,bb-,c,g]16*15@94 r16"}
+plain_end_bass = {notes: "ab---16*15@81 r16"}
+golden_first_lead = {notes: "f4.@78 c#8@70 ab-4@67 c@69 | c#4.@76 a-8@67 g-4@66 r | c4.@75 eb8@71 bb-4@68 c@69 | g-2.@72 r4 | ab4.@80 f8@72 c#4@70 f@72 | e4.@78 c#8@70 g4@73 r | eb4.@77 g8@73 bb4@75 g@73 | eb2@77 c4@69 r"}
+golden_first_comp = {notes: "[ab-,c,c#,ab]2.@94 [f-,vbb-,^c#,f]4@69 | [e-,a-,c#,g]2@79 [e-,a-,c#,g]4@72 [^e-,a-,vc#,^e]@69 | [g-,ab-,c,eb]16*15@94 r16 | [g-,ab-,c,eb]2@79 [g-,ab-,c,eb]4@72 [e-,va-,^c,e]8@69 [^e-,a-,vc#,^e]@65 | [ab-,c,c#,ab]2.@94 [f-,vbb-,^c#,f]4@69 | [e-,a-,c#,g]2@79 [e-,a-,c#,g]4@72 [^e-,a-,vc#,^e]@69 | [g-,ab-,c,eb]16*15@94 r16 | [g-,ab-,c,eb]2@79 [g-,ab-,c,eb]4@72 [e-,va-,^c,e]8@69 [^e-,a-,vc#,^e]@65"}
+golden_first_bass = {notes: "bb---2@81 f--4@74 vbb---@69 | a---2@81 e--4@74 a---@69 | ab---2@81 eb--@74 | ab---@81 eb--4@74 va---8@69 a---@69 | bb---2@81 f--4@74 vbb---@69 | a---2@81 e--4@74 a---@69 | ab---2@81 eb--@74 | ab---@81 eb--4@74 va---8@69 a---@69"}
+golden_second_lead = {notes: "c#4@76 f8@72 ab@74 c+4@76 ab@74 | g4.@80 e8@71 c#4@70 r | c4.@75 bb-8@68 g-4@66 eb-@64 | ab-2.@73 r4"}
+golden_second_comp = {notes: "[ab-,c,c#,ab]2@94 [ab-,c,c#,ab]4@72 [f-,vbb-,^c#,f]8@69 [f-,vbb-,^c#,f]@65 | [e-,a-,c#,g]2@94 [e-,a-,c#,g]4@72 [^e-,a-,vc#,^e]8@69 [^e-,a-,vc#,^e]@65 | [g-,ab-,c,eb]2@94 [g-,ab-,c,eb]4.@72 [g-,ab-,c,eb]8@65 | [g-,ab-,c,eb]2@94 [g-,ab-,vc,^eb]4.@72 [g-,ab-,vc,^eb]8@65"}
+golden_second_bass = {notes: "bb---4@81 c#--@69 f--@74 vbb---@69 | a---@81 c#--@69 e--@74 a---@69 | ab---@81 c--@69 eb--@74 ab--@69 | ab---@81 c--@69 ab---@74 ab--@69"}
+golden_end_lead = {notes: "c1@75"}
+golden_end_comp = {notes: "[g-,bb-,c,g]16*15@94 r16"}
+golden_end_bass = {notes: "ab---16*15@81 r16"}
+plain_first 8 | lead:plain_first_lead comp:plain_first_comp bass:plain_first_bass drums:{ride: "x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x."} chords="Bbm9:1 A7:1 Abmaj7:2 Bbm9:1 A7:1 Abmaj7:2" dyn=mp<mf swing=0.6
+plain_second 4 | lead:plain_second_lead comp:plain_second_comp bass:plain_second_bass drums:{ride: "x.xox.xo | x.xox.xo | x.xox.xo | x.xox.xo", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x.", snare: "o...o... | o...o... | o...o... | o...o..."} chords="Bbm9:1 A7:1 Abmaj7:2" dyn=mf swing=0.6
+plain_end 1 | lead:plain_end_lead comp:plain_end_comp bass:plain_end_bass chords="Abmaj9:1" dyn=mf>mp swing=0.6
+golden_first 8 | lead:golden_first_lead comp:golden_first_comp bass:golden_first_bass drums:{ride: "x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x. | x.x.x.x."} chords="Bbm9:0.75 vBbg:0.25 A7:0.75 Ag:0.25 Abmaj7:1.75 vAg:0.125 Ag:0.125 Bbm9:0.75 vBbg:0.25 A7:0.75 Ag:0.25 Abmaj7:1.75 vAg:0.125 Ag:0.125" dyn=mp<mf swing=0.6
+golden_second 4 | lead:golden_second_lead comp:golden_second_comp bass:golden_second_bass drums:{ride: "x.xox.xo | x.xox.xo | x.xox.xo | x.xox.xo", hat: "..x...x. | ..x...x. | ..x...x. | ..x...x.", snare: "o...o... | o...o... | o...o... | o...o..."} chords="Bbm9:0.75 vBbg:0.25 A7:0.75 Ag:0.25 Abmaj7:1.5 Abg7:0.5" dyn=mf swing=0.6
+golden_end 1 | lead:golden_end_lead comp:golden_end_comp bass:golden_end_bass chords="Abmaj9:1" dyn=mf>mp swing=0.6
+mix lead 17.98 hall=0.2 | comp 2.94 hall=0.14 | bass 9.52 hall=0.03 | drums 0.82 hall=.05
+master standard lufs=-18 glue=none

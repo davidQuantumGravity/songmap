@@ -239,13 +239,14 @@ def _neighbour(sheet, p, a, b, x, bend) -> list[Move]:
 
 # ------------------------------------------------------------------------------------------------- choosing
 def reharmonize(sheet: LeadSheet, level: str = "touched", *, tempo: float | None = None, phrase_bars: int = 4,
-                per_phrase: int = 2) -> Plan:
+                per_phrase: int = 2,
+                bend: bool | None = None) -> Plan:
     if level not in LEVELS:
         raise ValueError(f"level must be one of {', '.join(LEVELS)}")
     spb = 60 / (tempo or sheet.tempo or 100)
     chosen: list[Move] = []
     if level != "plain":
-        bend = level == "steeped"
+        bend = level == "steeped" if bend is None else bend        # bend=False: every good moment, the melody unaltered
         best: list[Move] = []
         last = None
         for moves in proposals(sheet, spb, bend):
@@ -254,7 +255,7 @@ def reharmonize(sheet: LeadSheet, level: str = "touched", *, tempo: float | None
             # the same golden chord again and again loses its colour: prefer another if it is nearly as good
             pick = max(moves, key=lambda m: m.score - (.45 if last and m.chords == last.chords else 0)
                        - (.15 if last and m.kind == last.kind else 0) + (0 if bend else -.1 * len(m.bends)))
-            if pick.score > (.9 if bend else 1.4):
+            if pick.score > (.9 if level == "steeped" else 1.4):
                 best.append(pick)
                 last = pick
         if level == "touched":
