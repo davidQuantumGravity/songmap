@@ -295,8 +295,8 @@ why: Seven roots fall by fifths through the whole key, major melting into minor:
 minor: yes
 chords: Dm7 G7 Cmaj7 Fmaj7 Bm7b5 E7 Am7 Am7
 end: Am7
-a: a4 c+ d+ | d+2 r4 | g4 b c+ | c+2 r4 | f4 a b | b2 r4 | e4 a b | c+2 r4
-b: c+4 a f | f2 r4 | b4 g e | e2 r4 | a4 f d | d4 e r | a-4 c e | a2 r4
+a: c+2 a4 | f4 a r | b4. g8 e4 | g2 r4 | a4. g8 f4 | a2 r4 | a4 c+ b | a2 r4
+b: f4 a e+ | d+2 r4 | g4. b8 g4 | e2 r4 | d+4 b f | g#2 b4 | c+4 a e | a2 r4
 tune: a b a
 last: a2.
 
@@ -314,8 +314,8 @@ last: e1
 why: A bright II7 dims to ii, then slips home from a half step above: the beach at dusk.
 chords: Cmaj7:2 D9:2 Dm7:1 Db7:1 Cmaj7:2
 end: Cmaj7
-a: g4. e8 e4 d | g4. e8 e4 r | f#4. e8 d4 e | a2. r4 | a4. f8 f4 e | f4. db8 b-4 r | e4. d8 b-4 d | e2. r4
-b: b4. g8 g4 e | b4. g8 e4 r | a4. f#8 e4 f# | c+2. r4 | c+4. a8 f4 a | ab4. f8 b4 r | g4. e8 d4 e | g2. r4
+a: e2 g4 b | a4 g e r | f#2 a4 d+ | c+2 r4 a | a4. c+8 f4 a | ab2 f4 r | g4 b8 d+ b4 g | e2. r4
+b: b2 d+4 g | e4 g b r | a4. d+8 c+4 a | f#2 e4 r | f4 a8 c+ e+4 c+ | b4. ab8 f4 r | e4 d8 e g4 b | c+2 b4 r
 tune: a b
 last: g1
 
@@ -365,7 +365,7 @@ last: c1
 
 # ------------------------------------------------------------------------------------------------- classical
 @pachelbel | I–V–vi–iii–IV–I–IV–V | The canon | Classical | strings | 72 4/4 | 2
-why: Eight chords that fell down a staircase into every wedding: a canon bass with a singing line above.
+why: Eight chords that fell down a staircase into every wedding. The first phrases are Pachelbel's own; the last is a new variation.
 chords: C:.5 G:.5 Am:.5 Em:.5 F:.5 C:.5 F:.5 G:.5
 end: C
 a: e+2 d+ | c+ b | a g | a b4 r
@@ -395,7 +395,7 @@ tune: a b c
 last: a1
 
 @folia | i–V–i–VII–III–VII–i–V | La Folia | Classical | consort | 80 3/4 | 5
-why: The Renaissance dance that composers varied for three hundred years, stately and a little mad.
+why: The Renaissance dance that composers varied for three hundred years, stately and a little mad. The first strain is the traditional tune.
 minor: yes
 chords: Am E Am G C G Am E Am E Am G C G E Am
 end: Am

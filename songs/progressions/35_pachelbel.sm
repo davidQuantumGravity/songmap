@@ -1,5 +1,5 @@
 # The canon (I–V–vi–iii–IV–I–IV–V): a passage on one progression, plain and then with golden passing chords.
-# Eight chords that fell down a staircase into every wedding: a canon bass with a singing line above.
+# Eight chords that fell down a staircase into every wedding. The first phrases are Pachelbel's own; the last is a new variation.
 # Made by tools/progressions.py from songs/progressions/tracks.txt; edit it there or here.
 #   bar  1.75  strict    Bbg
 #   bar  2.75  colour    vF#g

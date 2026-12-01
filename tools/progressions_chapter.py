@@ -63,7 +63,7 @@ def main() -> int:
 <p>Start with the original until you can hum the harmony. Then switch, and listen to the end of each chord: the golden chord sounds for a beat or so, just before the change. The chord names under the player show where you are, with the golden ones in color.</p>
 </div>
 <div class="layer understand">
-<p>The melodies are new, written for these passages. The progressions are common property. All of them are written below in C major or A minor, and most are played in another key.</p>
+<p>The melodies are new, written for these passages, except that the canon and La Folia begin with their own old themes. The progressions are common property. All of them are written below in C major or A minor, and most are played in another key.</p>
 <p>A golden chord is used only where the melody allows it. If a melody note would lie one or two sixth-steps from a tone of the golden chord, that chord is not used there. {melody} The rule is the one from <a href="ch:ch28#dictionary">Chapter 28</a>: diatonic chords are home, and golden chords pass.</p>
 </div>
 </section>"""]
