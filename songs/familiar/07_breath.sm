@@ -1,0 +1,68 @@
+# Every Breath You Take (The Police, 1983): its chords, under a new melody; plain, then with golden chords.
+# A muted guitar picks one chord for two bars at a time over a bass that never stops. The bridge opens to F and G before it comes home.
+# Gold: the last picked notes of a bar, out of the chord and back into it; stronger only before a real change
+# Made by tools/familiar.py from songs/familiar/tracks.txt; edit it there.
+#   bar  1.88  neighbour Ag
+#   bar  2.38  neighbour Ag
+#   bar  2.88  colour    Ag
+#   bar  3.88  neighbour vF#g
+#   bar  4.38  neighbour vF#g
+#   bar  4.88  colour    vF#g
+#   bar  5.88  pair      vEbg - ^Ebg
+#   bar  6.88  approach  vF#g
+#   bar  7.88  neighbour vF#g
+#   bar  8.38  neighbour vF#g
+#   bar  8.88  approach  Fg
+#   bar  9.38  neighbour Fg
+#   bar  9.88  neighbour Fg
+#   bar 10.38  neighbour Fg
+#   bar 10.88  strict    ^F#g
+#   bar 11.88  approach  Eg
+#   bar 13.38  neighbour Ag
+#   bar 13.88  neighbour Ag
+#   bar 14.88  cadence   vFz/A - vDg/A
+#   bar 15.88  strict    ^Ebg
+#   bar 16.88  cadence   vCz/E - vAg/E
+song "Every Breath You Take" 117 4/4 A fps=30 seed=67 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/clarinet pick=sampler/emily_clean keys=sampler/rhodes_vibrato pad=pad/warm bass=sampler/bass_vi_pick
+kit kick=sampler/blonde_bop_rods_kick(gain_db=-2,pan=0) snare=sampler/blonde_bop_rods_snare(gain_db=0,pan=0) rim=sampler/blonde_bop_rods_sidestick(gain_db=0,pan=0) hat=sampler/blonde_bop_rods_hat(gain_db=0,pan=.15) ride=sampler/blonde_bop_rods_ride(gain_db=0,pan=-.15)
+plain_watch_lead = {notes: "r1 | r2 e4@63 a@67 | a2.@74 c#+4@71 | a4.@74 r8*5 | f#4.@71 a8@67 d+4@72 a@67 | b2.@75 ab4@66 | a2..@74 r8 | r1"}
+plain_watch_pick = {notes: "e-4@81 a-@71 c#@75 e@71 | e-@81 a-@71 c#@75 e@71 | f#-@81 a-@71 c#@75 f#@71 | f#-@81 a-@71 c#@75 f#@71 | f#-@81 a-@71 d@75 f#@71 | e-@81 b-@71 e@75 ab@71 | f#-@81 c#@71 f#@75 a@71 | f#-@81 c#@71 f#@75 a@71 & r8 c#4@71 e@67 a-@71 c#@67 c#@71 e@67 a-@71 c#8@67 r c#4@71 f#@67 a-@71 c#@67 c#@71 f#@67 a-@71 c#8@67 r d4@71 f#@67 a-@71 d8@67 r e4@71 ab@67 b-@71 e8@67 r f#4@71 a@67 c#@71 f#@67 f#@71 a@67 c#@71 f#8@67"}
+plain_watch_bass = {notes: "a---8@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | a---@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 f#--@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 f#--@69 | d--@81 d--@69 d--@69 d--@69 d--@74 d--@69 d--@69 d--@69 | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 e--@69 e--@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 f#--@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 f#--@69"}
+plain_open_lead = {notes: "c+4.@76 r8 a4@67 f@64 | a4.@74 r c+4@70 | d+2@78 b4@69 d+@72 | e+2.@80 r4"}
+plain_open_pick = {notes: "f-4@81 f@71 f@75 f@71 | f-@81 f@71 f@75 f@71 | g-@81 d@71 d@75 d@71 | ab-@81 e@71 e@75 e@71 & r8 c4@71 a@67 c@71 a@67 c@71 a@67 c@71 a8@67 r b-4@71 g@67 b-@71 g8@67 r b-4@71 ab@67 b-@71 ab8@67"}
+plain_open_keys = {notes: "[a-,f,a,c+]4..@94 [a-,f,a,c+]16@75 [a-,f,a,c+]4..@88 [a-,f,a,c+]16@75 | [a-,f,a,c+]4..@94 [a-,f,a,c+]16@75 [a-,f,a,c+]4..@88 [a-,f,a,c+]16@75 | [b-,d,g,b]4..@94 [b-,d,g,b]16@75 [b-,d,g,b]4..@88 [b-,d,g,b]16@75 | [b-,e,ab,b]4..@94 [b-,e,ab,b]16@75 [b-,e,ab,b]4..@88 [b-,e,ab,b]16@75"}
+plain_open_pad = {notes: "[a-,c,f,a]16*15@94 r16 | [a-,c,f,a]16*15@94 r16 | [g-,b-,d,g]16*15@94 r16 | [ab-,b-,e,ab]16*15@94 r16"}
+plain_open_bass = {notes: "f--8@81 f--@69 f--@69 f--@69 f--@74 f--@69 c-@69 f--@69 | f--@81 f--@69 f--@69 f--@69 f--@74 f--@69 c-@69 f--@69 | g--@81 g--@69 g--@69 g--@69 g--@74 g--@69 d-@69 g--@69 | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 b--@69 e--@69"}
+plain_home_lead = {notes: "c#+4.@77 r a4@67 | e2@69 r4 a@67 | f#2@71 d4@61 f#@65 | e2.@69 r4"}
+plain_home_pick = {notes: "a-4@81 c#@71 e@75 a@71 | a-@81 c#@71 e@75 a@71 | a-@81 d@71 f#@75 a@71 | ab-@81 b-@71 e@75 ab@71 & r8 e4@71 a@67 c#@71 e@67 e@71 a@67 c#@71 e8@67 r f#4@71 a@67 d@71 f#8@67 r e4@71 ab@67 b-@71 e8@67"}
+plain_home_keys = {notes: "[a-,e,a,c#+]4.@79 [a-,e,a,c#+]16@67 r4.. [a-,e,a,c#+]16@67 r | r4. [a-,e,a,c#+]16@67 r4.. [a-,e,a,c#+]16@67 r | [a-,d,f#,a]4.@79 [a-,d,f#,a]16@67 r4.. [a-,d,f#,a]16@67 r | [ab-,e,ab,b]4.@79 [ab-,e,ab,b]16@67 r4.. [ab-,e,ab,b]16@67 r"}
+plain_home_bass = {notes: "a---8@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | a---@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | d--@81 d--@69 d--@69 d--@69 d--@74 d--@69 d--@69 d--@69 | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 e--@69 e--@69"}
+plain_end_lead = {notes: "a1@74"}
+plain_end_pick = {notes: "a-4@81 e@71 r2 & r8 c#4@71 a8*5@67"}
+plain_end_bass = {notes: "a---16*15@81 r16"}
+golden_watch_lead = {notes: "r1 | r2 e4@63 a@67 | a2.@74 c#+4@71 | a4.@74 r8*5 | f#4.@71 a8@67 d+4@72 a@67 | b2.@75 ab4@66 | a2..@74 r8 | r1"}
+golden_watch_pick = {notes: "e-4@81 a-@71 c#@75 e8@71 vc#@54 | e-4@81 a-8@71 ^e@54 c#4@75 e8@71 vc#@54 | f#-4@81 a-@71 c#@75 f#8@71 c#@54 | f#-4@81 a-8@71 vf#@54 c#4@75 f#8@71 c#@54 | f#-4@81 a-@71 d@75 f#8@71 veb16@54 [g-,vb-,^eb,g]@58 | ab-4@81 b-@71 e@75 ab8@71 vf#@54 | a-4@81 c#@71 f#@75 a8@71 vf#@54 | a-4@81 c#8@71 ^a@54 f#4@75 a8@71 f@54 & r8 c#4@71 e@67 a-@71 r8 | r c#4@71 r a-@71 r8 | r c#4@71 f#@67 a-@71 r8 | r c#4@71 r a-@71 r8 | r d4@71 f#@67 a-@71 r8 | r e4@71 ab@67 b-@71 r8 | r f#4@71 a@67 c#@71 r8 | r f#4@71 r c#@71 r8"}
+golden_watch_bass = {notes: "a---8@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | a---@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 r | f#--@81 f#--@69 f#--@69 r f#--@74 f#--@69 f#--@69 r | d--@81 d--@69 d--@69 d--@69 d--@74 d--@69 d--@69 r | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 e--@69 e--@69 | f#--@81 f#--@69 f#--@69 f#--@69 f#--@74 f#--@69 f#--@69 r | f#--@81 f#--@69 f#--@69 r f#--@74 f#--@69 f#--@69 f#--@69"}
+golden_open_lead = {notes: "c+4.@76 r8 a4@67 f@64 | a4.@74 r c+4@70 | d+2@78 b4@69 d+@72 | e+2.@80 r4"}
+golden_open_pick = {notes: "a-4@81 f8@71 va@54 f4@75 f8@71 va@54 | a-4@81 f8@71 va@54 f4@75 f8@71 bb@54 | g-4@81 d@71 d@75 d8@71 vab@54 | ab-4@81 e@71 e@75 e@71 & r8 c4@71 r c@71 r8 | r c4@71 r c@71 r8 | r b-4@71 g@67 b-@71 r8 | r b-4@71 ab@67 b-@71 ab8@67"}
+golden_open_keys = {notes: "[a-,f,a,c+]4.@94 [va-,f,va,^c+]16@52 [va-,f,va,^c+]@60 [a-,f,a,c+]4.@88 [va-,f,va,^c+]16@52 [va-,f,va,^c+]@60 | [a-,f,a,c+]4.@94 [va-,f,va,^c+]16@52 [va-,f,va,^c+]@60 [a-,f,a,c+]4.@88 [bb-,vd,^f#,bb]16@52 [bb-,vd,^f#,bb]@60 | [b-,d,g,b]4..@94 [b-,d,g,b]16@75 [b-,d,g,b]4.@88 [^b-,e,vab,^b]16@52 [^b-,e,vab,^b]@60 | [b-,e,ab,b]4..@94 [b-,e,ab,b]16@75 [b-,e,ab,b]4..@88 [b-,e,ab,b]16@75"}
+golden_open_pad = {notes: "[a-,c,f,a]4.@94 r8 [a-,c,f,a]4.@72 r8 | [a-,c,f,a]4.@94 r8 [a-,c,f,a]4.@72 r8 | [g-,b-,d,g]16*13@94 r8. | [ab-,b-,e,ab]16*15@94 r16"}
+golden_open_bass = {notes: "f--8@81 f--@69 f--@69 f--@69 f--@74 f--@69 c-@69 f--@69 | f--@81 f--@69 f--@69 f--@69 f--@74 f--@69 c-@69 f--@69 | g--@81 g--@69 g--@69 g--@69 g--@74 g--@69 d-@69 r | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 b--@69 e--@69"}
+golden_home_lead = {notes: "c#+4.@77 r a4@67 | e2@69 r4 a@67 | f#2@71 d4@61 f#@65 | e2.@69 r4"}
+golden_home_pick = {notes: "a-4@81 c#8@71 a@54 e4@75 a8@71 ^e@54 | a-4@81 c#@71 e@75 a8@71 vf16@54 [a-,vd,^f,a]@58 | a-4@81 d@71 f#@75 a8@71 ^eb@54 | ab-4@81 b-@71 e@75 ab8@71 e16@54 [va-,^c,e,va]@58 & r8 e4@71 r c#@71 r8 | r e4@71 a@67 c#@71 r8 | r f#4@71 a@67 d@71 r8 | r e4@71 ab@67 b-@71 r8"}
+golden_home_keys = {notes: "[a-,e,a,c#+]4.@79 [a-,^e,a,vc#+]16@54 r [a-,e,a,c#+]4.@72 [a-,^e,a,vc#+]16@54 r | [a-,e,a,c#+]4.@79 [a-,e,a,c#+]16@67 r4.. [a-,^c#,vf,a]16@54 [a-,vd,^f,a]@58 | [a-,d,f#,a]4.@79 [a-,d,f#,a]16@67 r4.. [vb-,^eb,g,vb]16@54 r | [b-,e,ab,b]4.@79 [b-,e,ab,b]16@67 r4.. [vc,e,^ab,vc+]16@54 [^c,e,va,^c+]@58"}
+golden_home_bass = {notes: "a---8@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | a---@81 a---@69 a---@69 a---@69 a---@74 a---@69 a---@69 a---@69 | d--@81 d--@69 d--@69 d--@69 d--@74 d--@69 d--@69 d--@69 | e--@81 e--@69 e--@69 e--@69 e--@74 e--@69 e--@69 e--@69"}
+golden_end_lead = {notes: "a1@74"}
+golden_end_pick = {notes: "a-4@81 e@71 r2 & r8 c#4@71 a8*5@67"}
+golden_end_bass = {notes: "a---16*15@81 r16"}
+plain_watch 8 | lead:plain_watch_lead pick:plain_watch_pick bass:plain_watch_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="A:2 F#m:2 D:1 E:1 F#m:2" dyn=mp
+plain_open 4 | lead:plain_open_lead pick:plain_open_pick keys:plain_open_keys pad:plain_open_pad bass:plain_open_bass drums:{kick: "X.....x.X....... | X.....x.X....... | X.....x.X....... | X.....x.X.......", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x."} chords="F:2 G:1 E:1" dyn=mf
+plain_home 4 | lead:plain_home_lead pick:plain_home_pick keys:plain_home_keys bass:plain_home_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="A:2 D:1 E:1" dyn=mf>mp
+plain_end 1 | lead:plain_end_lead pick:plain_end_pick bass:plain_end_bass chords="A:1" dyn=mp
+golden_watch 8 | lead:golden_watch_lead pick:golden_watch_pick bass:golden_watch_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="A:0.875 Ag:0.125 A:0.375 Ag:0.125 A:0.375 Ag:0.125 F#m:0.875 vF#g:0.125 F#m:0.375 vF#g:0.125 F#m:0.375 vF#g:0.125 D:0.875 vEbg:0.0625 ^Ebg:0.0625 E:0.875 vF#g:0.125 F#m:0.875 vF#g:0.125 F#m:0.375 vF#g:0.125 F#m:0.375 Fg:0.125" dyn=mp
+golden_open 4 | lead:golden_open_lead pick:golden_open_pick keys:golden_open_keys pad:golden_open_pad bass:golden_open_bass drums:{kick: "X.....x.X....... | X.....x.X....... | X.....x.X....... | X.....x.X.......", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x."} chords="F:0.375 Fg:0.125 F:0.375 Fg:0.125 F:0.375 Fg:0.125 F:0.375 ^F#g:0.125 G:0.875 Eg:0.125 E:1" dyn=mf
+golden_home 4 | lead:golden_home_lead pick:golden_home_pick keys:golden_home_keys bass:golden_home_bass drums:{kick: "x.......x....... | x.......x....... | x.......x....... | x.......x.......", rim: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="A:0.375 Ag:0.125 A:0.375 Ag:0.125 A:0.875 vFz/A:0.0625 vDg/A:0.0625 D:0.875 ^Ebg:0.125 E:0.875 vCz/E:0.0625 vAg/E:0.0625" dyn=mf>mp
+golden_end 1 | lead:golden_end_lead pick:golden_end_pick bass:golden_end_bass chords="A:1" dyn=mp
+mix lead 0 hall=0.2 | pick 0 hall=0.14 | keys 0 hall=0.14 | pad 0 hall=0.26 | bass 0 hall=0.03 | drums 0 hall=.05
+master standard lufs=-18 glue=none

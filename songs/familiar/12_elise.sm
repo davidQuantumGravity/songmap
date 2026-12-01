@@ -1,0 +1,25 @@
+# Für Elise (Beethoven, 1810), as written, then with golden chords.
+# The first two phrases and the middle strain, as written.
+# Gold: the rising arpeggios bend into gold on the way to the next bar; the theme is untouched
+# Notes read from the Mutopia Project edition named in tools/familiar_classical.py, which made this score.
+#   bar  3.50  colour         vAg
+#   bar  4.67  colour         Eg
+#   bar  7.67  colour         vAg
+#   bar  9.83  colour/pulse   vAg
+#   bar 10.83  approach/pulse Gg
+#   bar 11.83  strict/pulse   Abg
+#   bar 12.83  near/pulse     ^Abg
+#   bar 17.50  approach       Eg
+#   bar 18.67  colour         Eg
+#   bar 19.83  neighbour/pulse vAg
+#   bar 21.50  colour         vAg
+song "Für Elise" 68 3/8 Am fps=30 seed=72 tail=4 mood=balanced tuning=36edo
+inst up=sampler/grand_piano(release_mul=.2) low=sampler/grand_piano(release_mul=.2)
+plain_up = {notes: "r4 e+16@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 c@71 e@73 a@75 | b8@81 r16 e@73 ab@75 b@76 | c+8@82 r16 e@73 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 c@71 e@73 a@75 | b8@81 r16 e@73 c+@77 b@76 | a8@80 r16 b@76 c+@77 d+@77 | e+8.@83 g16@74 f+@79 e+@78 | d+8.@83 f16@73 e+@78 d+@77 | c+8.@82 e16@73 d+@77 c+@77 | b8@81 r16 e@73 e+@78 r | r e+@78 e++@84 r8 eb+16@78 | e+8@83 r16 eb+@78 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 c@71 e@73 a@75 | b8@81 r16 e@73 ab@75 b@76 | c+8@82 r16 e@73 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 c@71 e@73 a@75 | b8@81 r16 e@73 c+@77 b@76 | a4@80 r8"}
+plain_low = {notes: "r2. a--4@58 r8 e--4@58 r8 a--4@58 r2 a--4@58 r8 e--4@58 r8 a--4@58 r8 c-4@58 r8 g--4@58 r8 a--4@58 r8 e--4@58 r16 e4@53 eb+@53 eb+@53 r4.. a--4@58 r8 e--4@58 r8 a--4@58 r2 a--4@58 r8 e--4@58 r8 a--4@58 r8 & r16*13 e-4@53 r8 e-4@53 r8 e-4@53 r2 e-4@53 r8 e-4@53 r8 e-4@53 r8 g-4@53 r8 g-4@53 r8 e-4@53 r8 e-4@53 r16 e+4@58 e+@53 e+@53 r4.. e-4@53 r8 e-4@53 r8 e-4@53 r2 e-4@53 r8 e-4@53 r8 e-4@53 r16 & r4. | r | r8 a-4@53 | r8 ab-4@53 | r8 a-4@53 | r4. | r8 a-4@53 | r8 ab-4@53 | r8 a-4@53 | r8 c4@53 | r8 b-4@53 | r8 a-4@53 | r8 e4@53 | r4. | r | r | r8 a-4@53 | r8 ab-4@53 | r8 a-4@53 | r4. | r8 a-4@53 | r8 ab-4@53 | r8 a-4@53"}
+golden_up = {notes: "r4 e+16@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 ^c@60 e@62 va@64 | b8@81 r16 e@73 vab@64 ^b@65 | c+8@82 r16 e@73 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 c@71 e@62 va@64 | b8@81 r16 e@73 c+@77 b@76 | a8@80 r16 b@76 c+@77 d+@77 | e+8.@83 g16@74 f+@79 e+@78 | d+8.@83 f16@73 e+@78 d+@77 | c+8.@82 e16@73 d+@77 c+@77 | b8@81 r16 e@73 e+@78 r | r e+@78 e++@84 r8 eb+16@78 | e+8@83 r16 eb+@78 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 ^b-@60 e@62 vab@64 | b8@81 r16 e@73 vab@64 ^b@65 | c+8@82 r16 e@73 e+@78 eb+@78 | e+@83 eb+@78 e+@78 b@76 d+@77 c+@77 | a8@80 r16 ^c@60 e@62 va@64 | b8@81 r16 e@73 c+@77 b@76 | a4@80 r8"}
+golden_low = {notes: "r2. a--8.@58 r e--4@58 r8 a--4@58 r2 a--4@58 r8 e--4@58 r8 a--4@58 r16 [^c-,e-,va-]@34 c-4@58 r16 [^d-,g-,vb-]@34 g--4@58 r16 [vc-,^eb-,ab-]@34 a--4@58 r16 [c-,ve-,^ab-]@34 e--4@58 r16 e4@53 eb+@53 eb+@53 r4.. a--4@58 r8 e--4@58 r8 a--4@58 r16 [^c-,e-,va-]@34 r4. a--8.@58 r e--4@58 r8 a--4@58 r8 & r16*13 e-4@53 r8 e-4@53 r8 e-4@53 r2 e-4@53 r8 e-4@53 r8 e-4@53 r8 g-4@53 r8 g-4@53 r8 e-4@53 r8 e-4@53 r16 e+4@58 e+@53 e+@53 r4.. e-4@53 r8 e-4@53 r8 e-4@53 r2 e-4@53 r8 e-4@53 r8 e-4@53 r16 & r4. | r | r8 a-16@53 r8. | r8 ab-@53 r | r a-4@53 | r4. | r8 a-@53 r | r ab-4@53 | r8 a-8.@53 r16 | r8 c4@53 | r8 b-8.@53 r16 | r8 a-8.@53 r16 | r8 e4@53 | r4. | r | r | r8 a-4@53 | r8 ab-@53 r | r a-8.@53 r16 | r4. | r8 a-16@53 r8. | r8 ab-4@53 | r8 a-4@53"}
+plain 23 | up:plain_up low:plain_low chords="N.C.:2 Am:1 E:1 Am:3 E:1 Am:1 C:1 G:1 Am:1 E:4 Am:1 E:1 Am:3 E:1 Am:1" dyn=mp
+golden 23 | up:golden_up low:golden_low chords="N.C.:2 Am:0.5 vAg:0.5 E:0.66666667 Eg:0.33333333 Am:2.66666667 vAg:0.33333333 E:1 Am:0.83333333 vAg:0.16666667 C:0.83333333 Gg:0.16666667 G:0.83333333 Abg:0.16666667 Am:0.83333333 ^Abg:0.16666667 E:4 Am:0.5 Eg:0.5 E:0.66666667 Eg:0.33333333 Am:0.83333333 vAg:0.16666667 Am:1.5 vAg:0.5 E:1 Am:1" dyn=mp
+mix up 0 hall=.2 | low 0 hall=.2
+master standard lufs=-18 glue=none

@@ -324,6 +324,7 @@ def figcap(attrs) -> str:
 AB_SETS = {                       # set -> (its tool, [(version, button, what it is)])
     "progressions": ("tools/progressions.py", [("plain", "Original", "the progression as it is"),
                                                ("golden", "Golden", "with golden passing chords")]),
+    "familiar": ("tools/familiar.py", [("plain", "Original", "without golden chords"), ("golden", "Golden", "with a little gold")]),
     "golden_reharm": ("tools/golden_reharm.py", [("plain", "Original", "the chords of the lead sheet"),
                                                  ("touched", "Touched", "one or two golden moments a phrase"),
                                                  ("steeped", "Steeped", "every good golden moment")]),

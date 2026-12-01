@@ -1,0 +1,52 @@
+# Fast Car (Tracy Chapman, 1988): its chords, under a new melody; plain, then with golden chords.
+# One guitar, two chords a bar. Then a cello, and a box to keep time.
+# Gold: the last plucked sixteenth before each chord
+# Made by tools/familiar.py from songs/familiar/tracks.txt; edit it there.
+#   bar  1.44  strict    vDg
+#   bar  1.94  colour    Ag
+#   bar  2.44  strict    vFg
+#   bar  2.94  strict    vEbg
+#   bar  3.44  strict    vDg
+#   bar  3.94  colour    Ag
+#   bar  4.38  strict    vFg
+#   bar  4.88  strict    vEbg
+#   bar  5.44  approach  Ag
+#   bar  5.94  colour    Ag
+#   bar  6.44  strict    Fg
+#   bar  6.94  strict    vEbg
+#   bar  7.44  colour    Dg7
+#   bar  7.94  approach  vF#g
+#   bar  8.38  colour    vF#g
+#   bar  8.88  strict    vEbg
+#   bar  9.44  strict    vDg
+#   bar  9.94  colour    Ag
+#   bar 10.44  colour    vF#g
+#   bar 10.94  strict    vEbg
+#   bar 11.44  approach  Ag
+#   bar 11.94  approach  vF#g
+#   bar 12.38  approach  Eg
+song "Fast Car" 104 4/4 A fps=30 seed=68 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/cello_soft pick=sampler/nylon_pick bass=sampler/upright_bass
+kit kick=sampler/busk_cajon_bass(gain_db=0,pan=0) snare=sampler/busk_cajon_left(gain_db=-4,pan=.1) conga=sampler/busk_conga_low_left(gain_db=-2,pan=-.2) high=sampler/busk_conga_high_right(gain_db=-3,pan=.2) shaker=sampler/busk_shaker(gain_db=-6,pan=.25) tamb=sampler/busk_tambourine(gain_db=-8,pan=-.25)
+plain_guitar_pick = {notes: "d-4@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 | d-@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 & r8 f#4@71 c#8@67 r e4@71 r16 e@75 | r8 f#4@71 c#8@67 r ab4@71 r16 ab@75 | r8 f#4@71 c#8@67 r e4@71 r16 e@75 | r8 f#4@71 c#8@67 r ab4@71 r16 ab@75 & r16*13 c#8.@71 | r16*13 b-8.@71 | r16*13 c#8.@71 | r16*13 b-8.@71"}
+plain_cello_lead = {notes: "r4 f#-@61 a-2@64 | c#4.@74 b-8@66 ab-2@63 | a-4@70 d@68 e2@70 | c#@74 b-4@66 r | f#4.@78 e8@70 c#4@67 a-@64 | c#2@74 e4@70 ab@74 | f#2@78 e4@70 c#@67 | a-2@70 b-@66"}
+plain_cello_pick = {notes: "d-4@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 | d-@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 | d-@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 | d-@81 a-@71 e-@75 a-@71 | f#-@81 a-@71 e-@75 ab-@71 & r8 f#4@71 r16 f#@75 r8 e4@71 e8@67 | r f#4@71 r16 f#@75 r8 ab4@71 ab8@67 | r f#4@71 r16 f#@75 r8 e4@71 e8@67 | r f#4@71 r16 f#@75 r8 ab4@71 ab8@67 | r f#4@71 r16 f#@75 r8 e4@71 e8@67 | r f#4@71 r16 f#@75 r8 ab4@71 ab8@67 | r f#4@71 r16 f#@75 r8 e4@71 e8@67 | r f#4@71 r16 f#@75 r8 ab4@71 ab8@67 & r16*5 c#8.@71 r16*5 c#8.@71 | r16*5 c#8.@71 r16*5 b-8.@71 | r16*5 c#8.@71 r16*5 c#8.@71 | r16*5 c#8.@71 r16*5 b-8.@71 | r16*5 c#8.@71 r16*5 c#8.@71 | r16*5 c#8.@71 r16*5 b-8.@71 | r16*5 c#8.@71 r16*5 c#8.@71 | r16*5 c#8.@71 r16*5 b-8.@71 & r16*15 c#16@75 | r16*15 b-16@75 | r16*15 c#16@75 | r16*15 b-16@75 | r16*15 c#16@75 | r16*15 b-16@75 | r16*15 c#16@75 | r16*15 b-16@75"}
+plain_cello_bass = {notes: "d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 f#---8@69 e---4.@74 b---8@69 | d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 f#---8@69 e---4.@74 b---8@69 | d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 f#---8@69 e---4.@74 b---8@69 | d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 f#---8@69 e---4.@74 b---8@69"}
+plain_end_lead = {notes: "a-1@70"}
+plain_end_pick = {notes: "d-4@81 c#@71 f#2@75 & r8 a-4@71 f#@67 r4."}
+plain_end_bass = {notes: "d--16*15@81 r16"}
+golden_guitar_pick = {notes: "d-4@81 a-8.@71 [^f-,a-,vd,^f]16@61 e-4@75 a-8.@71 ^e16@64 | f#-4@81 a-8.@71 [vf-,^ab-,c,vf]16@61 e-4@75 ab-8.@71 veb16@64 | d-4@81 f#-8.@71 [^f-,a-,vd,^f]16@61 e-4@75 a-8.@71 ^e16@64 | f#-4@81 a-8@71 c@57 e-4@75 ab-8@71 [veb-,^f#-,bb-,veb]@55 & r8 f#4@71 c#16@67 r8. e4@71 r8 | r f#4@71 c#16@67 r8. e4@71 r8 | r c#4@71 a-16@67 r8. e4@71 r8 | r f#4@71 r e@71 r16 veb@64 & r16*13 c#8@71 r16 | r16*13 b-8@71 r16 | r16*13 c#8@71 r16 | r16*13 b-16@71 r8"}
+golden_cello_lead = {notes: "r4 f#-@61 a-2@64 | c#4.@74 b-8@66 ab-2@63 | a-4@70 d@68 e2@70 | c#@74 b-4@66 r | f#4.@78 e8@70 c#4@67 a-@64 | c#2@74 e4@70 ab@74 | f#2@78 e4@70 c#@67 | a-2@70 b-@66"}
+golden_cello_pick = {notes: "d-4@81 f#-8.@71 ^e16@64 e-4@75 a-8.@71 vc#16@64 | f#-4@81 a-8.@71 f16@64 e-4@75 ab-8.@71 bb-16@64 | d-4@81 f#-8.@71 c#16@64 e-4@75 a-8.@71 c#16@64 | f#-4@81 a-8@71 [vf#-,^a-,c#,vf#]@55 e-4@75 ab-8@71 veb@57 | d-4@81 f#-8.@71 ^f16@64 e-4@75 a-8.@71 vc#16@64 | f#-4@81 a-8.@71 vf#16@64 e-4@75 ab-8.@71 bb-16@64 | d-4@81 f#-8.@71 ^e16@64 e-4@75 a-8.@71 c#16@64 | f#-4@81 a-8@71 [e-,vab-,^b-,vab]@55 e-4@75 ab-@71 & r8 c#4@71 r e@71 e16@67 r | r8 f#4@71 r e@71 e16@67 r | r8 c#4@71 r e@71 e16@67 r | r8 f#4@71 r16 vf#@64 r8 e4@71 r16 bb-@64 | r8 c#4@71 r e@71 e16@67 r | r8 f#4@71 r e@71 e16@67 r | r8 c#4@71 r e@71 e16@67 r | r8 f#4@71 r16 vab@64 r8 ab4@71 ab8@67 & r16*5 a-8@71 r4. c#8@71 r16 | r16*5 c#8@71 r4. b-8@71 r16 | r16*5 a-8@71 r4. c#8@71 r16 | r16*5 c#16@71 r4.. b-16@71 r8 | r16*5 a-8@71 r4. c#8@71 r16 | r16*5 c#8@71 r4. b-8@71 r16 | r16*5 a-8@71 r4. c#8@71 r16 | r16*5 c#16@71 r4.. b-8.@71 & r1 | r | r | r | r | r | r | r16*15 b-16@75"}
+golden_cello_bass = {notes: "d--4.@81 d--8@69 a---4.@74 e--16@69 r | f#---4.@81 f#---8@69 e---4.@74 b---8@69 | d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 r8 e---4.@74 b---8@69 | d--4.@81 d--16@69 r a---4.@74 e--16@69 r | f#---4.@81 f#---16@69 r e---4.@74 b---8@69 | d--4.@81 d--8@69 a---4.@74 e--8@69 | f#---4.@81 f#---8@69 e---4.@74 b---8@69"}
+golden_end_lead = {notes: "a-1@70"}
+golden_end_pick = {notes: "d-4@81 c#@71 f#2@75 & r8 a-4@71 f#@67 r4."}
+golden_end_bass = {notes: "d--16*15@81 r16"}
+plain_guitar 4 | pick:plain_guitar_pick chords="Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5 Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5" dyn=mp
+plain_cello 8 | lead:plain_cello_lead pick:plain_cello_pick bass:plain_cello_bass drums:{kick: "x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x.....", snare: "....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x...", shaker: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5 Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5 Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5 Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5" dyn=mp<mf
+plain_end 1 | lead:plain_end_lead pick:plain_end_pick bass:plain_end_bass chords="Dmaj7:1" dyn=mp
+golden_guitar 4 | pick:golden_guitar_pick chords="Dmaj7:0.4375 vDg:0.0625 A:0.4375 Ag:0.0625 F#m:0.4375 vFg:0.0625 E:0.4375 vEbg:0.0625 Dmaj7:0.4375 vDg:0.0625 A:0.4375 Ag:0.0625 F#m:0.375 vFg:0.125 E:0.375 vEbg:0.125" dyn=mp
+golden_cello 8 | lead:golden_cello_lead pick:golden_cello_pick bass:golden_cello_bass drums:{kick: "x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x..... | x.....x...x.....", snare: "....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x... | ....x..o....x...", shaker: "o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x. | o.x.o.x.o.x.o.x."} chords="Dmaj7:0.4375 Ag:0.0625 A:0.4375 Ag:0.0625 F#m:0.4375 Fg:0.0625 E:0.4375 vEbg:0.0625 Dmaj7:0.4375 Dg7:0.0625 A:0.4375 vF#g:0.0625 F#m:0.375 vF#g:0.125 E:0.375 vEbg:0.125 Dmaj7:0.4375 vDg:0.0625 A:0.4375 Ag:0.0625 F#m:0.4375 vF#g:0.0625 E:0.4375 vEbg:0.0625 Dmaj7:0.4375 Ag:0.0625 A:0.4375 vF#g:0.0625 F#m:0.375 Eg:0.125 E:0.5" dyn=mp<mf
+golden_end 1 | lead:golden_end_lead pick:golden_end_pick bass:golden_end_bass chords="Dmaj7:1" dyn=mp
+mix lead 0 hall=0.2 | pick 0 hall=0.14 | bass 0 hall=0.03 | drums 0 hall=.05
+master standard lufs=-18 glue=none

@@ -1,0 +1,75 @@
+# Billie Jean (Michael Jackson, 1982): its chords, under a new melody; plain, then with golden chords.
+# Drums and bass first, and almost nothing on top. Stabs climb from F♯ minor and back; the tune stays short and dry.
+# Gold: ghosted sixteenths between the stabs, two at a time where the chords move by a step
+# Made by tools/familiar.py from songs/familiar/tracks.txt; edit it there.
+#   bar  1.44  strict    ^F#g
+#   bar  1.88  approach  Ag
+#   bar  2.38  colour    Ag
+#   bar  3.44  strict    Gg
+#   bar  3.88  colour    vG#g
+#   bar  4.38  approach  vG#g
+#   bar  5.38  approach  vG#g
+#   bar  5.94  colour    vG#g
+#   bar  6.88  pair      Gg - ^F#g
+#   bar  7.38  pair      ^F#g - Gg
+#   bar  7.94  approach  Ag
+#   bar  8.88  approach  vBg
+#   bar  9.38  neighbour vBg
+#   bar  9.88  neighbour vBg
+#   bar 10.38  neighbour vBg
+#   bar 10.88  strict    F#g/B
+#   bar 11.38  strict    Gg
+#   bar 11.88  colour    vG#g
+#   bar 13.44  neighbour Dg
+#   bar 13.88  colour    Dg
+#   bar 14.44  neighbour vF#g
+#   bar 14.88  colour    vF#g
+#   bar 15.44  neighbour Dg
+#   bar 15.88  approach  C#g
+song "Billie Jean" 117 4/4 F#m fps=30 seed=66 tail=3 mood=balanced tuning=36edo
+inst lead=sampler/clarinet_staccato stab=epiano/dry_funk pad=pad/dark bass=bass/disco_pluck
+kit kick=kick/club_909 snare=snare/bright_909(gain_db=-4) clap=clap/v0(gain_db=-4) hat=hat/fine_closed(gain_db=-8) ohat=hat/soft_open(gain_db=-10)
+plain_floor_stab = {notes: "[f#-,c#,f#,a]16@94 r16*5 [f#-,c#,f#,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,f#,a]@94 r16*5 [a-,c#,f#,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r"}
+plain_floor_bass = {notes: "f#--16@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r"}
+plain_line_lead = {notes: "r8 c#+16@69 c#+@69 a8@66 f#@63 r2 | r4 e8@61 a@66 r4 b8@67 ab@65 | r a16@66 a@66 c#+8@69 a@66 r2 | r4 e+8@72 c#+@69 r b@67 ab4@65"}
+plain_line_stab = {notes: "[a-,c#,f#,a]16@94 r16*5 [a-,c#,f#,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,f#,a]@94 r16*5 [a-,c#,f#,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r"}
+plain_line_bass = {notes: "f#--16@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r"}
+plain_lift_lead = {notes: "r8 d+16@70 d+@70 b8@67 f#@63 r4 a@66 | b8@74 r d+@70 r f#+4@74 r | r8 c#+16@69 c#+@69 a8@66 f#@63 r2 | r8*5 e+8@72 eb+@71 b@67"}
+plain_lift_stab = {notes: "[f#-,b-,d,a]16@94 r8 [f#-,b-,d,a]16@71 r8 [f#-,b-,d,a]16@67 r [f#-,b-,d,a]@88 r8 [f#-,b-,d,a]16@71 r8 [f#-,b-,d,a]16@67 r | [f#-,b-,d,a]@94 r8 [f#-,b-,d,a]16@71 r8 [f#-,b-,d,a]16@67 r [f#-,b-,d,a]@88 r8 [f#-,b-,d,a]16@71 r8 [f#-,b-,d,a]16@67 r | [f#-,a-,c#,a]@94 r8 [f#-,a-,c#,a]16@71 r8 [f#-,a-,c#,a]16@67 r [ab-,b-,eb,ab]@88 r8 [ab-,b-,eb,ab]16@71 r8 [ab-,b-,eb,ab]16@67 r | [a-,c#,e,a]@94 r8 [a-,c#,e,a]16@71 r8 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r8 [ab-,b-,eb,ab]16@71 r8 [ab-,b-,eb,ab]16@67 r"}
+plain_lift_pad = {notes: "[d-,a-,b-,f#]16*15@94 r16 | [d-,a-,b-,f#]16*15@94 r16 | [f#-,a-,c#,f#]2@94 [eb-,ab-,b-,eb]@72 | [e-,a-,c#,e]@94 [eb-,ab-,b-,eb]@72"}
+plain_lift_bass = {notes: "b---16@81 r8 b---16@69 r8 b--16@69 r b---@74 r8 f#--16@69 r8 a--16@69 r | b---@81 r8 b---16@69 r8 b--16@69 r b---@74 r8 f#--16@69 r8 a--16@69 r | f#---@81 r8 f#---16@69 r8 f#--16@69 r f#---@74 r8 eb--16@69 r8 eb--16@69 r | f#---@81 r8 f#---16@69 r8 f#--16@69 r f#---@74 r8 eb--16@69 r8 eb--16@69 r"}
+plain_turn_lead = {notes: "f#+8@80 r d+@70 r a4@66 r | c#+8@75 r a@66 r f#4@63 r | f#+8@80 r d+@70 r a@66 d+@70 f#+4@74 | f+2@79 r"}
+plain_turn_stab = {notes: "[f#-,a-,d,a]16@94 r8 [f#-,a-,d,a]16@71 r8 [f#-,a-,d,a]16@67 r [f#-,a-,d,a]@88 r8 [f#-,a-,d,a]16@71 r [f#-,a-,d,a]@71 [f#-,a-,d,a]@67 r | [f#-,a-,c#,a]@94 r8 [f#-,a-,c#,a]16@71 r8 [f#-,a-,c#,a]16@67 r [f#-,a-,c#,a]@88 r8 [f#-,a-,c#,a]16@71 r [f#-,a-,c#,a]@71 [f#-,a-,c#,a]@67 r | [f#-,a-,d,a]@94 r8 [f#-,a-,d,a]16@71 r8 [f#-,a-,d,a]16@67 r [f#-,a-,d,a]@88 r8 [f#-,a-,d,a]16@71 r [f#-,a-,d,a]@71 [f#-,a-,d,a]@67 r | [ab-,b-,c#,f]@94 r8 [ab-,b-,c#,f]16@71 r8 [ab-,b-,c#,f]16@67 r [ab-,b-,c#,f]@88 r8 [ab-,b-,c#,f]16@71 r [ab-,b-,c#,f]@71 [ab-,b-,c#,f]@67 r"}
+plain_turn_pad = {notes: "[d-,f#-,a-,d]16*15@94 r16 | [c#-,f#-,a-,c#]16*15@94 r16 | [d-,f#-,a-,d]16*15@94 r16 | [c#-,f-,ab-,b-]16*15@94 r16"}
+plain_turn_bass = {notes: "d--8@81 d--16@69 d--@69 r8 d--@69 d--@74 a--16@69 d--@69 r8 d-@69 | f#--@81 f#--16@69 f#--@69 r8 f#--@69 f#--@74 c#-16@69 f#--@69 r8 f#-@69 | d--@81 d--16@69 d--@69 r8 d--@69 d--@74 a--16@69 d--@69 r8 d-@69 | c#--@81 c#--16@69 c#--@69 r8 c#--@69 c#--@74 ab--16@69 c#--@69 r8 c#-@69"}
+plain_end_lead = {notes: "f#8@69 r2.."}
+plain_end_stab = {notes: "[f#-,a-,c#,f#]16@81 r16*15"}
+plain_end_bass = {notes: "f#--16*15@81 r16"}
+golden_floor_stab = {notes: "[f#-,c#,f#,a]16@94 r16*5 [f#-,c#,f#,a]16@67 [^f#-,vd,^f#,bb]@47 [ab-,eb,ab,b]@88 r16*5 [a-,vc#,^e,a]16@44 r | [a-,c#,e,a]@94 r16*5 [a-,vc#,^e,a]16@44 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r | [a-,c#,f#,a]@94 r16*5 [a-,c#,f#,a]16@67 [vb-,^d,g,vb]@47 [b-,eb,ab,b]@88 r16*5 [vab-,^b-,eb,vab]16@44 r | [a-,c#,e,a]@94 r16*5 [vab-,^b-,eb,vab]16@44 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 r"}
+golden_floor_bass = {notes: "f#--16@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r"}
+golden_line_lead = {notes: "r8 c#+16@69 c#+@69 a8@66 f#@63 r2 | r4 e8@61 a@66 r4 b8@67 ab@65 | r a16@66 a@66 c#+8@69 a@66 r2 | r4 e+8@72 c#+@69 r b@67 ab4@65"}
+golden_line_stab = {notes: "[a-,c#,f#,a]16@94 r16*5 [vab-,^b-,eb,vab]16@44 r [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 [vab-,^b-,eb,vab]@47 | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [g-,vb-,^d,g]16@44 [^f#-,bb-,vd,^f#]@47 | [f#-,a-,c#,f#]@94 r16*5 [^f#-,bb-,vd,^f#]16@44 [g-,vb-,^d,g]@47 [ab-,b-,eb,ab]@88 r16*5 [ab-,b-,eb,ab]16@67 [a-,vc#,^e,a]@47 | [a-,c#,e,a]@94 r16*5 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r16*5 [f#-,vb-,^d,f#]16@44 r"}
+golden_line_bass = {notes: "f#--16@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r4 f#--16@74 r8 eb-16@69 r8 f#-16@69 r | f#--@81 r8 f#--16@69 r8 f#--16@69 r f#--@74 r8 eb-16@69 r8 f#-16@69 r"}
+golden_lift_lead = {notes: "r8 d+16@70 d+@70 b8@67 f#@63 r4 a@66 | b8@74 r d+@70 r f#+4@74 r | r8 c#+16@69 c#+@69 a8@66 f#@63 r2 | r8*5 e+8@72 eb+@71 b@67"}
+golden_lift_stab = {notes: "[f#-,b-,d,a]16@94 r8 [f#-,b-,d,a]16@71 r8 [f#-,vb-,^d,f#]16@44 r [f#-,b-,d,a]@88 r8 [f#-,b-,d,a]16@71 r8 [f#-,vb-,^d,f#]16@44 r | [f#-,b-,d,a]@94 r8 [f#-,b-,d,a]16@71 r8 [f#-,vb-,^d,f#]16@44 r [f#-,b-,d,a]@88 r8 [f#-,b-,d,a]16@71 r8 [f#-,vbb-,^c#,vbb]16@44 r | [f#-,a-,c#,a]@94 r8 [f#-,a-,c#,a]16@71 r8 [g-,vb-,^d,vb]16@44 r [ab-,b-,eb,b]@88 r8 [ab-,b-,eb,b]16@71 r8 [vab-,^b-,eb,vab]16@44 r | [a-,c#,e,a]@94 r8 [a-,c#,e,a]16@71 r8 [a-,c#,e,a]16@67 r [ab-,b-,eb,ab]@88 r8 [ab-,b-,eb,ab]16@71 r8 [ab-,b-,eb,ab]16@67 r"}
+golden_lift_pad = {notes: "[d-,f#-,a-,b-]4.@94 r8 [d-,f#-,a-,b-]4.@72 r8 | [d-,f#-,a-,b-]4.@94 r8 [d-,f#-,a-,b-]4.@72 r8 | [c#-,f#-,a-,c#]4.@94 r8 [eb-,ab-,b-,eb]4.@72 r8 | [e-,a-,c#,e]2@94 [eb-,ab-,b-,eb]@72"}
+golden_lift_bass = {notes: "b---16@81 r8 b---16@69 r4 b---16@74 r8 f#--16@69 r8 a--16@69 r | b---@81 r8 b---16@69 r4 b---16@74 r8 f#--16@69 r4 | f#---16@81 r8 f#---16@69 r8 f#--16@69 r f#---@74 r8 eb--16@69 r8 eb--16@69 r | f#---@81 r8 f#---16@69 r8 f#--16@69 r f#---@74 r8 eb--16@69 r8 eb--16@69 r"}
+golden_turn_lead = {notes: "f#+8@80 r d+@70 r a4@66 r | c#+8@75 r a@66 r f#4@63 r | f#+8@80 r d+@70 r a@66 d+@70 f#+4@74 | f+2@79 r"}
+golden_turn_stab = {notes: "[f#-,a-,d,a]16@94 r8 [f#-,a-,d,a]16@71 r8 [f#-,a-,d,a]16@67 [^a-,d,vf#,^a]@47 [a-,d,f#,a]@88 r8 [a-,d,f#,a]16@71 r [a-,d,f#,a]@71 [^a-,d,vf#,^a]@44 r | [a-,c#,f#,a]@94 r8 [a-,c#,f#,a]16@71 r8 [a-,c#,f#,a]16@67 [^a-,c#,vf#,^a]@47 [a-,c#,f#,a]@88 r8 [a-,c#,f#,a]16@71 r [a-,c#,f#,a]@71 [^a-,c#,vf#,^a]@44 r | [a-,d,f#,a]@94 r8 [a-,d,f#,a]16@71 r8 [a-,d,f#,a]16@67 [^a-,d,vf#,^a]@47 [a-,d,f#,a]@88 r8 [a-,d,f#,a]16@71 r [a-,d,f#,a]@71 [^ab-,c#,vf,^ab]@44 r | [b-,c#,f,ab]@94 r8 [b-,c#,f,ab]16@71 r8 [b-,c#,f,ab]16@67 r [b-,c#,f,ab]@88 r8 [b-,c#,f,ab]16@71 r [b-,c#,f,ab]@71 [b-,c#,f,ab]@67 r"}
+golden_turn_pad = {notes: "[d-,f#-,a-,d]4..@94 r16 [d-,f#-,a-,d]4.@72 r8 | [c#-,f#-,a-,c#]4..@94 r16 [c#-,f#-,a-,c#]4.@72 r8 | [d-,f#-,a-,d]4..@94 r16 [d-,f#-,a-,d]4.@72 r8 | [c#-,f-,ab-,b-]16*15@94 r16"}
+golden_turn_bass = {notes: "d--8@81 d--16@69 d--@69 r8 d--@69 d--@74 a--16@69 d--@69 r8 d-@69 | f#--@81 f#--16@69 f#--@69 r8 f#--16@69 r f#--8@74 c#-16@69 f#--@69 r4 | d--8@81 d--16@69 d--@69 r8 d--@69 d--@74 a--16@69 d--@69 r8 d-@69 | c#--@81 c#--16@69 c#--@69 r8 c#--@69 c#--@74 ab--16@69 c#--@69 r8 c#-@69"}
+golden_end_lead = {notes: "f#8@69 r2.."}
+golden_end_stab = {notes: "[a-,c#,f#,a]16@81 r16*15"}
+golden_end_bass = {notes: "f#--16*15@81 r16"}
+plain_floor 4 | stab:plain_floor_stab bass:plain_floor_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x."} chords="F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5 F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5" dyn=mp
+plain_line 4 | lead:plain_line_lead stab:plain_line_stab bass:plain_line_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x.", ohat: "..............x. | ..............x. | ..............x. | ..............x."} chords="F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5 F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5" dyn=mp
+plain_lift 4 | lead:plain_lift_lead stab:plain_lift_stab pad:plain_lift_pad bass:plain_lift_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "xox.xox.xox.xox. | xox.xox.xox.xox. | xox.xox.xox.xox. | xox.xox.xox.xox."} chords="Bm7:2 F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5" dyn=mf
+plain_turn 4 | lead:plain_turn_lead stab:plain_turn_stab pad:plain_turn_pad bass:plain_turn_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.....x.x.xX", clap: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo"} chords="D:1 F#m:1 D:1 C#7:1" dyn=mf
+plain_end 1 | lead:plain_end_lead stab:plain_end_stab bass:plain_end_bass drums:{kick: "X..............."} chords="F#m:1" dyn=mf
+golden_floor 4 | stab:golden_floor_stab bass:golden_floor_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x."} chords="F#m:0.4375 ^F#g:0.0625 G#m/F#:0.375 Ag:0.125 A/F#:0.375 Ag:0.125 G#m/F#:0.5 F#m:0.4375 Gg:0.0625 G#m/F#:0.375 vG#g:0.125 A/F#:0.375 vG#g:0.125 G#m/F#:0.5" dyn=mp
+golden_line 4 | lead:golden_line_lead stab:golden_line_stab bass:golden_line_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x. | x.x.x.x.x.x.x.x.", ohat: "..............x. | ..............x. | ..............x. | ..............x."} chords="F#m:0.375 vG#g:0.125 G#m/F#:0.4375 vG#g:0.0625 A/F#:0.5 G#m/F#:0.375 Gg:0.0625 ^F#g:0.0625 F#m:0.375 ^F#g:0.0625 Gg:0.0625 G#m/F#:0.4375 Ag:0.0625 A/F#:0.5 G#m/F#:0.375 vBg:0.125" dyn=mp
+golden_lift 4 | lead:golden_lift_lead stab:golden_lift_stab pad:golden_lift_pad bass:golden_lift_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.......X...", hat: "xox.xox.xox.xox. | xox.xox.xox.xox. | xox.xox.xox.xox. | xox.xox.xox.xox."} chords="Bm7:0.375 vBg:0.125 Bm7:0.375 vBg:0.125 Bm7:0.375 vBg:0.125 Bm7:0.375 F#g/B:0.125 F#m:0.375 Gg:0.125 G#m/F#:0.375 vG#g:0.125 A/F#:0.5 G#m/F#:0.5" dyn=mf
+golden_turn 4 | lead:golden_turn_lead stab:golden_turn_stab pad:golden_turn_pad bass:golden_turn_bass drums:{kick: "X...X...X...X... | X...X...X...X... | X...X...X...X... | X...X...X...X...", snare: "....X.......X... | ....X.......X... | ....X.......X... | ....X.....x.x.xX", clap: "....x.......x... | ....x.......x... | ....x.......x... | ....x.......x...", hat: "xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo | xoxoxoxoxoxoxoxo"} chords="D:0.4375 Dg:0.0625 D:0.375 Dg:0.125 F#m:0.4375 vF#g:0.0625 F#m:0.375 vF#g:0.125 D:0.4375 Dg:0.0625 D:0.375 C#g:0.125 C#7:1" dyn=mf
+golden_end 1 | lead:golden_end_lead stab:golden_end_stab bass:golden_end_bass drums:{kick: "X..............."} chords="F#m:1" dyn=mf
+mix lead 0 hall=0.2 | stab 0 hall=0.14 | pad 0 hall=0.26 | bass 0 hall=0.03 | drums 0 hall=.05
+master standard lufs=-18 glue=none

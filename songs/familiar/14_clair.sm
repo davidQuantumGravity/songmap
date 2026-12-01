@@ -1,0 +1,29 @@
+# Clair de Lune (Debussy, 1905), as written, then with golden chords.
+# The opening, up to the return of the first chord, as written.
+# Gold: an inner chord touched softly on the last eighth, under the held melody
+# Notes read from the Mutopia Project edition named in tools/familiar_classical.py, which made this score.
+#   bar  1.56  near/pulse     vBbg
+#   bar  2.89  approach/pulse Dbg
+#   bar  3.89  colour/pulse   Dbg
+#   bar  4.22  neighbour/pulse Abg
+#   bar  4.89  strict/pulse   Ebg/Ab
+#   bar  5.89  colour/pulse   vEbg
+#   bar  6.22  neighbour/pulse vEbg
+#   bar  6.89  approach/pulse vBbg
+#   bar  7.89  approach/pulse Dbg
+#   bar  8.56  colour/pulse   Dbg
+#   bar  8.89  near/pulse     vFg
+song "Clair de Lune" 66 9/8 Db fps=30 seed=74 tail=4 mood=balanced tuning=36edo
+inst top=sampler/steinway_piano inner=sampler/steinway_piano tenor=sampler/steinway_piano low=sampler/steinway_piano
+plain_top = {notes: "r8 f@67 f+2@72 c#+@70 c+8@70 c#+@70 c+2..@70 bb8@69 c+@70 c#+8.@70 f+4.@72 c#+16*5@70 ab8@68 bb@69 c+2..@70 bb8@69 c+@70 bb@69 eb+@71 bb@69 ab@68 bb@69 ab4@68 f#8@67 ab@68 f#4.@67 f2@67 f8@67 f#@67 f@67 bb@69 f@67 eb@66 f@67 eb4@66 c#8@65 eb@66 c#4.@65 c@64 r8 f-4@61 f+2.@72 & r8 ab@68 ab+2@74 f+@72 eb+8@71 f+@72 eb+2..@71 c#+8@70 eb+@71 r2.. c+8@70 c#+@70 ab2.@68 r8*37 ab-4@62 ab+2.@74"}
+plain_inner = {notes: "r8*21 bb2..@51 r1 f#2.@56 f#4.@51 eb2.@56 eb4.@51 c#8*9@56 bb-2.@56 ab-4.@51 r8*9"}
+plain_tenor = {notes: "r8 [f,ab]1@51 | [f#,a]8*9@56 | [f,ab]@56 | [eb,f#]@56 | eb2.@56 eb4.@51 | c#2.@56 c4.@51 | bb-8*9@56 | ab-2.@56 f#-4.@51 | r8*9"}
+plain_low = {notes: "r8*9 | r | r | r | c#2.@56 c4.@51 | bb-2.@56 a-4.@51 | ab-2.@56 f#-4.@51 | f-2.@56 eb-8.@51 ab--@51 | [c#--,ab--]8@56 [f-,ab-]@51 [f,ab]2..@51"}
+golden_top = {notes: "r8 f@67 f+2@72 c#+@70 c+8@70 c#+@70 c+2..@70 bb8@69 c+@70 c#+8.@70 f+4.@72 c#+16*5@70 ab8@68 bb@69 c+2..@70 bb8@69 c+@70 bb@69 eb+@71 bb@69 ab@68 bb@69 ab4@68 f#8@67 ab@68 f#4.@67 f2@67 f8@67 f#@67 f@67 bb@69 f@67 eb@66 f@67 eb4@66 c#8@65 eb@66 c#4.@65 c@64 r8 f-4@61 f+2.@72 & r8 ab@68 ab+2@74 f+@72 eb+8@71 f+@72 eb+2..@71 c#+8@70 eb+@71 r2.. c+8@70 c#+@70 ab2.@68 r8*37 ab-4@62 ab+2.@74"}
+golden_inner = {notes: "r8*9 | r | r4. bb8*5@51 r8 | r8*9 | f#2.@56 f#4@51 r8 | eb4@56 r2 eb4@51 r8 | c#1@56 r8 | bb-8*5@56 r8 ab-4@51 r8 | r8*9"}
+golden_tenor = {notes: "r8 [f,ab]2@51 [^c#,f,vbb]8@34 r4. | [f#,a]1@56 [c#,vf,^ab]8@34 | [f,ab]1@56 [c#,vf,^ab]8@34 | [eb,f#]4@56 [vc,^eb,ab]8@34 r8*5 [^bb-,eb,vg]8@34 | eb2.@56 eb4@51 [bb-,veb,^f#]8@34 | c#4@56 [bb-,veb,^f#]8@34 r4. c4@51 [vbb-,^c#,f]8@34 | bb-1@56 [vf-,^ab-,c#]8@34 | ab-8*5@56 [vf-,^ab-,c#]8@34 f#-4@51 [vf-,^ab-,c]8@34 | r8*9"}
+golden_low = {notes: "r8*9 | r | r | r | c#2.@56 c4.@51 | bb-2.@56 a-4@51 r8 | ab-2.@56 f#-4.@51 | f-8*5@56 r8 eb-8.@51 ab--16@51 r8 | [c#--,ab--]@56 [f-,ab-]@51 [f,ab]2..@51"}
+plain 9 | top:plain_top inner:plain_inner tenor:plain_tenor low:plain_low chords="Db:1 Cdim7/Gb:1 Db/F:1 Ab9/Eb:1 Ebm7/Db:1 Ebm/Bb:1 Bbm7/Ab:1 Db/F:0.6666667 Ab:0.3333333 Db:1" dyn=mp
+golden 9 | top:golden_top inner:golden_inner tenor:golden_tenor low:golden_low chords="Db:0.55555556 vBbg:0.11111111 Db:0.33333333 Cdim7/Gb:0.88888889 Dbg:0.11111111 Db/F:0.88888889 Dbg:0.11111111 Ab9/Eb:0.22222222 Abg:0.11111111 Ab9/Eb:0.55555556 Ebg/Ab:0.11111111 Ebm7/Db:0.88888889 vEbg:0.11111111 Ebm/Bb:0.22222222 vEbg:0.11111111 Ebm/Bb:0.55555556 vBbg:0.11111111 Bbm7/Ab:0.88888889 Dbg:0.11111111 Db/F:0.55555556 Dbg:0.11111111 Ab:0.22222219 vFg:0.11111111 Db:1" dyn=mp
+mix top 0 hall=.2 | inner 0 hall=.2 | tenor 0 hall=.2 | low 0 hall=.2
+master standard lufs=-18 glue=none

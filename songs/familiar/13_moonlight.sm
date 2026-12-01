@@ -1,0 +1,28 @@
+# Moonlight Sonata (Beethoven, 1801), as written, then with golden chords.
+# The opening nine bars of the first movement, as written.
+# Gold: the last two notes of a triplet, before the harmony moves
+# Notes read from the Mutopia Project edition named in tools/familiar_classical.py, which made this score.
+#   bar  1.83  colour         vC#g
+#   bar  2.83  approach       Ag
+#   bar  3.42  strict         vDg/A
+#   bar  3.83  colour         Dg
+#   bar  4.83  colour         G#g
+#   bar  5.33  neighbour      vC#g
+#   bar  5.83  colour         vC#g
+#   bar  6.83  colour         G#g
+#   bar  7.42  colour         vC#g
+#   bar  7.92  approach       Eg
+#   bar  8.42  approach       Bg
+#   bar  8.83  strict         vEg/B
+song "Moonlight Sonata" 54 4/4 C#m fps=30 seed=73 tail=4 mood=balanced tuning=36edo
+inst top=sampler/yamaha_piano mid=sampler/yamaha_piano low=sampler/yamaha_piano
+plain_top = {notes: "r1 | r | r | r | r2. ab8.@71 ab16@71 | ab2.@76 ab8.@71 ab16@71 | ab2@76 a@73 | ab@76 f#4@67 b@76 | e1@69"}
+plain_mid = {notes: "ab-4@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 ab-@51 ab-@51 | a-@56 a-@51 a-@51 a-@51 | ab-@56 ab-@51 ab-@51 f#-@51 | e-@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 a-@51 a-@51 | ab-@56 ab-@51 a-@51 a-@51 | ab-@56 ab-@51 ab-@51 ab-@51 & r8t c#4@51 c#@51 c#@51 c#@51 c#@51 c#@51 c#@51 c#@51 c#@51 c#@51 d@51 d@51 c@51 c#@51 c#@51 c@51 ab-@51 c#@51 c#@51 c#@51 eb@51 eb@51 eb@51 eb@51 c#@51 c#@51 c#@51 c#@51 b-@51 b-@51 b-@51 b-@51 b-@51 b-@51 b-@51 b-@51 & r4t e4@51 e@51 e@51 e@51 e@51 e@51 e@51 e@51 e@51 e@51 f#@51 f#@51 f#@51 e@51 eb@51 eb@51 c#@51 e@51 e@51 e@51 f#@51 f#@51 f#@51 f#@51 e@51 e@51 f#@51 f#@51 e@51 e@51 eb@51 eb@51 e@51 e@51 e@51 e@51"}
+plain_low = {notes: "[c#--,c#-]1@56 | [b---,b--]@56 | [a---,a--]2@56 [f#---,f#--]@51 | [ab---,ab--]@56 [ab---,ab--]@51 | [c#--,ab--,c#-]1@56 | [c--,ab--,c-]@56 | [c#--,c#-]2@56 [f#---,f#--]@51 | [b---,b--]@56 [b---,b--]@51 | [e--,e-]1@56"}
+golden_top = {notes: "r1 | r | r | r | r2. ab8.@71 ab16@71 | ab2.@76 ab8.@71 ab16@71 | ab2@76 a@73 | ab@76 f#4@67 b@76 | e1@69"}
+golden_mid = {notes: "ab-4@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 ab-@51 ab-@51 | a-@56 a-@51 a-@51 a-8t@51 d4t@43 | ab-4@56 ab-@51 ab-@51 f#-@51 | e-@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 ab-@51 ab-@51 | ab-@56 ab-@51 a-@51 a-@51 | ab-@56 ab-@51 a-@51 a-@51 | ab-@56 ab-@51 ab-@51 ab-@51 & r8t c#4@51 c#@51 c#@51 vc#4t@43 r8t c#4@51 c#@51 c#@51 vc#4t@43 r8t c#4@51 c#8t@51 e4@51 f#4t@51 r8t vf#@43 r c4@51 c#@51 c#@51 vc4t@43 r8t ab-4@51 vc#4t@43 r8t c#4@51 vc#4t@43 r8t eb4@51 eb@51 eb@51 ^eb4t@43 r8t c#4@51 c#8t@51 r4t c#4@51 c#@51 b-@51 b-@51 b-@51 b-4t@43 r8t b-4@51 b-@51 b-@51 b-@51 & r4t e4@51 e@51 e4t@51 r8t ^e@43 r4t e4@51 e@51 e4t@51 r8t ^e@43 r4t e4@51 r4t d4@51 r2t f#4@51 e@51 eb4t@51 r8t ^eb@43 r4t c#@51 r8t ^e@43 r4t e@51 r8t ^e@43 r4t f#4@51 f#@51 f#@51 ab8t@43 r4t e4@51 r f#@51 f#@51 e@51 e@51 eb4t@51 r8t ve@43 r4t e4@51 e@51 e@51 e@51"}
+golden_low = {notes: "[c#--,c#-]16*13@56 r8. | [b---,b--]1@56 | [a---,a--]2@56 [f#---,f#--]2t@51 r4t | [ab---,ab--]2@56 [ab---,ab--]@51 | ab--1@56 | ab--@56 | [c#--,c#-]4..@56 r16 [f#---,f#--]2@51 | [b---,b--]@56 [b---,b--]@51 | [e--,e-]1@56 & r1 | r | r | r | [c#--,c#-]2t@56 r1t | [c--,c-]16*13@56 r8. | r1 | r | r"}
+plain 9 | top:plain_top mid:plain_mid low:plain_low chords="C#m:1 C#m/B:1 A:0.5 D/F#:0.5 G#7:0.25 C#m/G#:0.25 G#sus4:0.25 G#7:0.25 C#m:1 G#7/C:1 C#m:0.5 F#m:0.5 E/B:0.5 B7:0.5 E:1" dyn=mp
+golden 9 | top:golden_top mid:golden_mid low:golden_low chords="C#m:0.833325 vC#g:0.166675 C#m/B:0.833325 Ag:0.166675 A:0.416675 vDg/A:0.083325 D/F#:0.333325 Dg:0.166675 G#7:0.25 C#m/G#:0.25 G#sus4:0.25 G#7:0.083325 G#g:0.166675 C#m:0.333325 vC#g:0.166675 C#m:0.333325 vC#g:0.166675 G#7/C:0.833325 G#g:0.166675 C#m:0.416675 vC#g:0.083325 F#m:0.416675 Eg:0.083325 E/B:0.416675 Bg:0.083325 B7:0.333325 vEg/B:0.166675 E:1" dyn=mp
+mix top 0 hall=.2 | mid 0 hall=.2 | low 0 hall=.2
+master standard lufs=-18 glue=none

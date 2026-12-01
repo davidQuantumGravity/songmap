@@ -1,0 +1,524 @@
+# Eleven modern songs' chords under new melodies (built by tools/familiar.py). No melody, riff or lyric of the songs is used.
+# A part that starts with "=" is notes (c = middle C); every other part is a figure (tools/progressions.py).
+
+- id: hotel
+  title: Hotel California
+  by: Eagles, 1976
+  shelf: Seventies and eighties
+  why: Eight chords that never repeat inside the loop. Nylon arpeggios alone at first, then a half-time groove with off-beat guitar and two voices in thirds.
+  where: the last two sixteenths of the arpeggio, then the off-beat chop before each change
+  tempo: 74
+  meter: 4/4
+  key: Bm
+  kit: rock
+  inst: {lead: sampler/archtop_pickup, answer: sampler/emily_clean, pick: sampler/nylon_finger, chop: sampler/steel_guitar, bass: sampler/flatwound_bass}
+  range: {pick: [50, 69], chop: [55, 73]}
+  level: {pick: -20.5, chop: -25}
+  sections:
+    - name: alone
+      bars: 8
+      chords: "Bm F# A E G D Em F#"
+      gold: "4-.25x2: 1 2 4 6 7; 4-.5: 3 5"
+      dyn: mp
+      parts:
+        lead: "= r4 d8 e f#4 b | a#2 r8 f# g# a# | e4. c#8 a4 e | g#2 r4 b8 e+ | d+4. b8 g4 b | a4 f#8 d f#2 | r8 e g b e+4 d+ | c#+2. r4"
+        pick: "1.3.2.3.4.3.2.3."
+        bass: "R.......--5.R..."
+    - name: band
+      bars: 8
+      chords: "Bm F# A E G D Em F#"
+      gold: "4-.5: 1 2 3 5 6; 4-.25x2: 4 7; 2-.5: 1 3 5 7"
+      dyn: mf
+      parts:
+        lead: "= r8 f#+4 e+8 d+2 | r8 c#+4 b8 a#2 | r8 e+4 d+8 c#+2 | r8 b4 a8 g#2 | b8 d+4. g+4 f#+ | f#+2 r4 a | b8 e+4 f#+8 g+4 e+ | f#+2. r4"
+        answer: "= r8 d+4 c#+8 b2 | r8 a#4 g#8 f#2 | r8 c#+4 b8 a2 | r8 g#4 f#8 e2 | g8 b4. d+4 d+ | d+2 r4 f# | g8 b4 d+8 e+4 b | c#+2. r4"
+        pick: "1.2.3.2.4.2.3.2."
+        chop: "--s---s---s---s-"
+        bass: "R..R--5.8.--R.5."
+      drums: {kick: "x.........x.....", rim: "........X.......", hat: "x.o.x.o.x.o.x.oo"}
+      fill: {tom: "............x.xx"}
+    - name: end
+      bars: 1
+      chords: "Bm"
+      dyn: mp
+      parts: {lead: "= b1", pick: "1.2.3.4.4.......", bass: "R..............."}
+
+- id: survive
+  title: I Will Survive
+  by: Gloria Gaynor, 1978
+  shelf: Seventies and eighties
+  why: A chain of falling fifths all the way round. Slow piano and an alto saxophone first; then the floor opens up into disco.
+  where: the last piano arpeggio notes; then the open-hat off-beat before each change
+  tempo: 116
+  meter: 4/4
+  key: Am
+  kit: club
+  inst: {lead: sampler/mtg_alto_sax, piano: sampler/grand_piano(release_mul=.15), keys: sampler/rhodes_stereo, chop: sampler/emily_clean, pad: sampler/violas_soft, bass: sampler/jazz_bass}
+  range: {piano: [52, 71], keys: [55, 72], chop: [60, 76], pad: [55, 72]}
+  level: {piano: -21, keys: -22.5, chop: -26, drums: -23.5}
+  sections:
+    - name: alone
+      bars: 8
+      chords: "Am Dm G Cmaj7 Fmaj7 Bm7b5 Esus4 E"
+      gold: "4-.5: 1 2 3 5 8; 2-.5: 4"
+      dyn: p<mp
+      parts:
+        lead: "= r2 e4 c | d2. f4 | d4. b-8 g-4 b- | e2. r4 | r4 a c+ a | f2 d4 f | e2 a4 b | g#2. r4"
+        piano: "1...3...2...4.3."
+        bass: "R..............."
+    - name: floor
+      bars: 8
+      chords: "Am Dm G Cmaj7 Fmaj7 Bm7b5 Esus4 E"
+      gold: "4-.5: 1 2 3 4 5 8; 2-.25: 3; 2-.5: 4 8"
+      dyn: mf
+      parts:
+        lead: "= a4. c+8 r e4. | f4. d8 r4 a | b4. g8 r d4. | e2 r4 g | a8 c+ r a f4 c | d4. f8 r4 b | a2 e8 a b4 | g#2 r2"
+        keys: "--s---s---s---s-"
+        chop: "s-ss-ss-s-ss-ss-"
+        pad: "C..............."
+        bass: "R8R8R8R8"
+      drums: {kick: "X...X...X...X...", clap: "....X.......X...", ohat: "..x...x...x...x.", hat: "xo.oxo.oxo.oxo.o"}
+      fill: {snare: "........x.x.xxXX"}
+    - name: end
+      bars: 1
+      chords: "Am"
+      dyn: mf
+      parts: {lead: "= a2. r4", keys: "C...............", pad: "C...............", bass: "R..............."}
+      drums: {kick: "X..............."}
+
+- id: twoofus
+  title: Just the Two of Us
+  by: Grover Washington Jr. and Bill Withers, 1980
+  shelf: Seventies and eighties
+  why: Four and a half chords in two bars, each leaning into the next. Electric piano and bass talk; a vibraphone answers a tenor saxophone.
+  where: late sixteenths in the electric piano, just before the half-bar changes
+  tempo: 96
+  meter: 4/4
+  key: Fm
+  kit: soul
+  swing: .56
+  inst: {lead: sampler/tenor_sax, answer: sampler/vibraphone, keys: sampler/rhodes_stereo, bass: sampler/flatwound_bass}
+  range: {keys: [53, 70]}
+  level: {keys: -19.5, answer: -22.5}
+  sections:
+    - name: talk
+      bars: 4
+      chords: "Dbmaj7:0.5 C7:0.5 Fm7:0.5 Ebm7:0.25 Ab7:0.25"
+      gold: "2-.25: 1 3; 4-.25: 1 2 3; 2-.5: 2; 4-.5: 4"
+      dyn: mp
+      parts:
+        answer: "= r1 | r4 c+8 ab r4 eb | r1 | r8 ab c+ eb+ r4 c+"
+        keys: "C..c...s..c...s."
+        bass: "R..R..5.R...8.5."
+      drums: {rim: "....x.......x...", hat: "x.o.x.o.x.o.x.o.", kick: "x.....x........."}
+    - name: duet
+      bars: 8
+      chords: "Dbmaj7:0.5 C7:0.5 Fm7:0.5 Ebm7:0.25 Ab7:0.25"
+      gold: "2-.25: 1 2 4 6 8; 4-.25: 3 4 5 7 8; 2-.5: 3; 4-.5: 2 6"
+      dyn: mp<mf
+      parts:
+        lead: "= r8 f ab4 g4. e8 | f2 r2 | r8 ab c+ eb+ c+4 bb | ab4 r2. | r8 c f ab g8. f16 e4 | c2 r8 eb gb ab | f4. ab8 g2 | f2. r4"
+        answer: "= r1 | r2 bb8 gb ab c+ | r1 | r4 c+8 ab r8 bb eb+4 | r1 | r1 | r2 e+8 c+ g4 | r4 ab8 c+ eb+2"
+        keys: "C..s..c.C..s.s.c"
+        bass: "R..R.8R.R.5.8.R."
+      drums: {kick: "X..x..x...x..x..", snare: "....X..o.o..X..o", hat: "xoxoxoxoxoxoxoxo"}
+    - name: end
+      bars: 1
+      chords: "Fm7"
+      dyn: mp
+      parts: {lead: "= c1", answer: "= r4 ab8 c+ eb+2", keys: "C...............", bass: "R..............."}
+
+- id: believin
+  title: Don't Stop Believin'
+  by: Journey, 1981
+  shelf: Seventies and eighties
+  why: Steady piano eighths that promise something. The bass moves more than the chords, guitars climb in behind, and a cello takes the tune.
+  where: pulses, with the last eighth or the last two sixteenths of the bar
+  tempo: 119
+  meter: 4/4
+  key: E
+  kit: rock
+  inst: {lead: "sampler/cello(attack=.05, release_mul=.15)", piano: sampler/yamaha_piano, climb: sampler/emily_clean, pad: pad/warm, bass: sampler/roundwound_bass}
+  range: {piano: [52, 69], climb: [59, 78]}
+  level: {piano: -20, climb: -26}
+  sections:
+    - name: promise
+      bars: 8
+      chords: "E B C#m A E B G#m A"
+      gold: "4-.5: 1 2 4 5; 4-.25x2: 3 6 7"
+      dyn: mp
+      parts:
+        piano: "C.c.c.C.c.c.C.c."
+        bass: "R...--5.8...5.3."
+    - name: climb
+      bars: 8
+      chords: "E B C#m A E B G#m A"
+      gold: "4-.5: 1 3 5 7; 4-.25x2: 2 4 6; 2-.5: 4 8"
+      dyn: mf
+      parts:
+        lead: "= r4 b- e g# | f#2. b-4 | c#4. e8 g#4 e | c#2. r4 | e4. g#8 b4 g# | f#2 d#4 f# | g#2. b4 | a2 e2"
+        piano: "C.c.c.C.c.c.C.cc"
+        climb: "1-2-3-4-2-3-4-3-"
+        pad: "C..............."
+        bass: "RRRRR.5.RRRRR.8."
+      drums: {kick: "X.......X.x.....", snare: "........X.......", hat: "x.x.x.x.x.x.x.x."}
+      fill: {snare: "........x.x.xxxx", tom: "....x.x........."}
+    - name: end
+      bars: 1
+      chords: "E"
+      dyn: mf
+      parts: {lead: "= g#1", piano: "C...............", pad: "C...............", bass: "R..............."}
+      drums: {kick: "X...............", cym: "X..............."}
+
+- id: africa
+  title: Africa
+  by: Toto, 1982
+  shelf: Seventies and eighties
+  why: Only hand percussion, marimba and kalimba at the start. A flute has the tune when the bass arrives.
+  where: syncopated marimba hits in the middle and at the end of the bar
+  tempo: 93
+  meter: 4/4
+  key: A
+  kit: hand
+  inst: {lead: "sampler/flute(attack=.03, release_mul=.15)", mar: sampler/marimba, kal: sampler/kalimba, pad: pad/warm, bass: sampler/bass_vi_finger}
+  range: {mar: [52, 72], kal: [64, 83]}
+  level: {mar: -20.5, kal: -24, drums: -23}
+  soft: .78
+  sections:
+    - name: hands
+      bars: 4
+      chords: "F#m D A E"
+      gold: "4-.25: 1 2 3; 1.5-.25: 1 2 3; 2-.5: 4"
+      dyn: mp
+      parts:
+        mar: "C..c..c.1.3.2.4."
+        kal: "--4---3---2--4--"
+      drums: {kick: "x.....x...x.....", conga: "..x...x..x....x.", high: "....x.....x..x..", shaker: "xoxoxoxoxoxoxoxo"}
+    - name: river
+      bars: 8
+      chords: "F#m D A E F#m D A E"
+      gold: "4-.5: 1 3 5 7; 4-.25x2: 2 6; 1.5-.25: 2 4 6 8; 2.5-.25: 2 4 7; 4-.25: 4"
+      dyn: mf
+      parts:
+        lead: "= c#+4. a8 f#4 a | f#2. r4 | e4 a8 c#+ e+4 c#+ | b2 r4 g#8 b | c#+4 a8 c#+ f#+4. e+8 | d+2. r4 | c#+8 e+4 c#+8 a4 e | e+2 b4 g#"
+        mar: "C..c..c.c..c..cc"
+        kal: "4-3-2-3-4-3-2-1-"
+        pad: "C..............."
+        bass: "R..R..5.8..5..R."
+      drums: {kick: "X.....x...x.....", conga: "..x...x..x....x.", high: "....x.....x..x..", shaker: "xoxoxoxoxoxoxoxo", tamb: "....x.......x..."}
+    - name: end
+      bars: 1
+      chords: "A"
+      dyn: mp
+      parts: {lead: "= a1", mar: "C...1.2.3.4.....", pad: "C...............", bass: "R..............."}
+
+- id: billie
+  title: Billie Jean
+  by: Michael Jackson, 1982
+  shelf: Seventies and eighties
+  why: Drums and bass first, and almost nothing on top. Stabs climb from F♯ minor and back; the tune stays short and dry.
+  where: ghosted sixteenths between the stabs, two at a time where the chords move by a step
+  tempo: 117
+  meter: 4/4
+  key: F#m
+  kit: club
+  inst: {lead: sampler/clarinet_staccato, stab: epiano/dry_funk, pad: pad/dark, bass: bass/disco_pluck}
+  range: {stab: [54, 71], pad: [49, 66]}
+  level: {stab: -20.5, bass: -20.5, lead: -20.5, drums: -22.5}
+  soft: .65
+  sections:
+    - name: floor
+      bars: 4
+      chords: "F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5"
+      gold: "2-.25x2: 2 4; 4-.25x2: 1 3; 2-.25: 1 3"
+      dyn: mp
+      parts:
+        stab: "C-----s-C-----s-"
+        bass: "R--R--R-R--5--8-"
+      drums: {kick: "X...X...X...X...", snare: "....X.......X...", hat: "x.x.x.x.x.x.x.x."}
+    - name: line
+      bars: 4
+      chords: "F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5"
+      gold: "2-.25x2: 1 3; 4-.25x2: 2 4; 4-.25: 1 3"
+      dyn: mp
+      parts:
+        lead: "= r8 c#+16 c#+ a8 f# r2 | r4 e8 a r4 b8 g# | r8 a16 a c#+8 a r2 | r4 e+8 c#+ r8 b g#4"
+        stab: "C-----s-C-----s-"
+        bass: "R--R--R-R--5--8-"
+      drums: {kick: "X...X...X...X...", snare: "....X.......X...", hat: "x.x.x.x.x.x.x.x.", ohat: "..............x."}
+    - name: lift
+      bars: 4
+      chords: "Bm7:2 F#m:0.5 G#m/F#:0.5 A/F#:0.5 G#m/F#:0.5"
+      gold: "4-.5: 1 2; 2-.5: 1 2; 2-.25x2: 3; 4-.25x2: 3"
+      dyn: mf
+      parts:
+        lead: "= r8 d+16 d+ b8 f# r4 a | b8 r d+ r f#+4 r | r8 c#+16 c#+ a8 f# r2 | r2 r8 e+ d#+ b"
+        stab: "C--s--s-C--s--s-"
+        pad: "C..............."
+        bass: "R--R--8-R--5--7-"
+      drums: {kick: "X...X...X...X...", snare: "....X.......X...", hat: "xox.xox.xox.xox."}
+    - name: turn
+      bars: 4
+      chords: "D F#m D C#7"
+      gold: "4-.5: 1 2 3; 2-.25: 1 2 3"
+      dyn: mf
+      parts:
+        lead: "= f#+8 r d+ r a4 r | c#+8 r a r f#4 r | f#+8 r d+ r a8 d+ f#+4 | f+2 r2"
+        stab: "C--s--s-C--s-ss-"
+        pad: "C..............."
+        bass: "R.RR-.R.R.5R-.8."
+      drums: {kick: "X...X...X...X...", snare: "....X.......X...", clap: "....x.......x...", hat: "xoxoxoxoxoxoxoxo"}
+      fill: {snare: "....X.....x.x.xX"}
+    - name: end
+      bars: 1
+      chords: "F#m"
+      dyn: mf
+      parts: {lead: "= f#8 r4. r2", stab: "s---------------", bass: "R..............."}
+      drums: {kick: "X..............."}
+
+- id: breath
+  title: Every Breath You Take
+  by: The Police, 1983
+  shelf: Seventies and eighties
+  why: A muted guitar picks one chord for two bars at a time over a bass that never stops. The bridge opens to F and G before it comes home.
+  where: the last picked notes of a bar, out of the chord and back into it; stronger only before a real change
+  tempo: 117
+  meter: 4/4
+  key: A
+  kit: rods
+  inst: {lead: sampler/clarinet, pick: sampler/emily_clean, keys: sampler/rhodes_vibrato, pad: pad/warm, bass: sampler/bass_vi_pick}
+  range: {pick: [50, 70], keys: [56, 73]}
+  level: {pick: -19.5, keys: -25}
+  soft: .8
+  sections:
+    - name: watch
+      bars: 8
+      chords: "A:2 F#m:2 D:1 E:1 F#m:2"
+      gold: "4-.5: 1 3 7; 4-.25x2: 2 4 5 6 8; 2-.5: 2 4 8"
+      dyn: mp
+      parts:
+        lead: "= r1 | r2 e4 a | a2. c#+4 | a2 r2 | f#4. a8 d+4 a | b2. g#4 | a1 | r1"
+        pick: "1.3.2.4.3.2.4.3."
+        bass: "RRRRRRRR"
+      drums: {kick: "x.......x.......", rim: "....x.......x...", hat: "o.x.o.x.o.x.o.x."}
+    - name: open
+      bars: 4
+      chords: "F:2 G:1 E:1"
+      gold: "2-.5: 1 2; 4-.5: 2 3; 4-.25x2: 1"
+      dyn: mf
+      parts:
+        lead: "= c+2 a4 f | a2. c+4 | d+2 b4 d+ | e+2. r4"
+        pick: "1.2.3.4.3.2.3.4."
+        keys: "C......sC......s"
+        pad: "C..............."
+        bass: "RRRRRR5R"
+      drums: {kick: "X.....x.X.......", snare: "....X.......X...", hat: "x.x.x.x.x.x.x.x."}
+    - name: home
+      bars: 4
+      chords: "A:2 D:1 E:1"
+      gold: "4-.5: 1 3; 4-.25x2: 2 4; 2-.5: 1"
+      dyn: mf>mp
+      parts:
+        lead: "= c#+2. a4 | e2 r4 a | f#2 d4 f# | e2. r4"
+        pick: "1.3.2.4.3.2.4.3."
+        keys: "------s-------s-"
+        bass: "RRRRRRRR"
+      drums: {kick: "x.......x.......", rim: "....x.......x...", hat: "o.x.o.x.o.x.o.x."}
+    - name: end
+      bars: 1
+      chords: "A"
+      dyn: mp
+      parts: {lead: "= a1", pick: "1.2.3.4.........", bass: "R..............."}
+
+- id: fastcar
+  title: Fast Car
+  by: Tracy Chapman, 1988
+  shelf: Seventies and eighties
+  why: One guitar, two chords a bar. Then a cello, and a box to keep time.
+  where: the last plucked sixteenth before each chord
+  tempo: 104
+  meter: 4/4
+  key: A
+  kit: hand
+  inst: {lead: sampler/cello_soft, pick: sampler/nylon_pick, bass: sampler/upright_bass}
+  range: {pick: [50, 69]}
+  level: {pick: -19, drums: -26}
+  soft: .85
+  sections:
+    - name: guitar
+      bars: 4
+      chords: "Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5"
+      gold: "2-.25: 1 2 3; 4-.25: 1 2 3; 2-.5: 4; 4-.5: 4"
+      dyn: mp
+      parts: {pick: "1-4-2-3-1-4-23-4"}
+    - name: cello
+      bars: 8
+      chords: "Dmaj7:0.5 A:0.5 F#m:0.5 E:0.5"
+      gold: "2-.25: 1 2 3 5 6 7; 4-.25: 1 2 3 5 6 7; 2-.5: 4 8; 4-.5: 4"
+      dyn: mp<mf
+      parts:
+        lead: "= r4 f#- a-2 | c#4. b-8 g#-2 | a-4 d e2 | c#2 b-4 r | f#4. e8 c#4 a- | c#2 e4 g# | f#2 e4 c# | a-2 b-2"
+        pick: "1-4-23-41-4-2343"
+        bass: "R.....R.R.....5."
+      drums: {kick: "x.....x...x.....", snare: "....x..o....x...", shaker: "o.x.o.x.o.x.o.x."}
+    - name: end
+      bars: 1
+      chords: "Dmaj7"
+      dyn: mp
+      parts: {lead: "= a-1", pick: "1.2.3.4.4.......", bass: "R..............."}
+
+- id: creep
+  title: Creep
+  by: Radiohead, 1992
+  shelf: Nineties to now
+  why: Four chords, two bars each, and the fourth one turns minor. Quiet guitar and a low saxophone, then everything.
+  where: a triplet-like pickup in the guitar; two golden sixteenths lead C minor home to G
+  tempo: 92
+  meter: 4/4
+  key: G
+  kit: rock
+  inst: {lead: sampler/tenor_sax_vibrato, pick: sampler/archtop_pickup, organ: organ/rock_rotary, piano: sampler/grand_piano(release_mul=.15), bass: sampler/roundwound_bass}
+  range: {pick: [50, 68], organ: [52, 69], piano: [55, 74]}
+  level: {pick: -20.5, organ: -24, piano: -22, drums: -22.5}
+  sections:
+    - name: quiet
+      bars: 8
+      chords: "G:2 B:2 C:2 Cm:2"
+      gold: "4-.5: 2 4 6; 2-.5: 1 3 5 7; 4-.25x2: 8"
+      dyn: p<mp
+      parts:
+        lead: "= r1 | r4 d g b | d#2. f#4 | r1 | r4 e g c+ | e2. c4 | eb2 g4 eb | c2. r4"
+        pick: "1.2.3.4.3.2.3.2."
+        bass: "R.......R......."
+      drums: {rim: "....x.......x...", hat: "o...o...o...o..."}
+    - name: loud
+      bars: 8
+      chords: "G:2 B:2 C:2 Cm:2"
+      gold: "4-.5: 1 2 4 5 6 7; 2-.5: 5; 4-.25x2: 3 8; 2-.25: 2 4 6 8"
+      dyn: f
+      parts:
+        lead: "= b4. d+8 b4 g | d2 r4 g | f#4. d#8 f#4 b | f#2. r4 | e4 g c+ e+ | d+4 c+ g2 | eb+4. c+8 g4 eb | g2. r4"
+        pick: "s-s-C.s-s-s-C.s-"
+        organ: "C.......C......."
+        piano: "C.c.C.c.C.c.C.c."
+        bass: "RRRRRRRR"
+      drums: {kick: "X.......X.x.....", snare: "....X.......X...", hat: "X.x.X.x.X.x.X.x.", cym: "X...............|................|................|................"}
+      fill: {snare: "....X...x.x.XxXX", tom: "..........x.x..."}
+    - name: end
+      bars: 1
+      chords: "G"
+      dyn: mp
+      parts: {lead: "= b2 r2", pick: "1.2.3.4.4.......", bass: "R..............."}
+
+- id: viva
+  title: Viva la Vida
+  by: Coldplay, 2008
+  shelf: Nineties to now
+  why: Low strings on every eighth, a drum and a bell. Halfway through they stop for a piano, and then come back.
+  where: pulses in the low strings, played softer than the rest; a gallop of two sixteenths at some changes
+  tempo: 138
+  meter: 4/4
+  key: Ab
+  kit: orch
+  mood: cinematic
+  inst: {lead: "sampler/horn(attack=.05, release_mul=.15)", pulse: sampler/violas_spiccato, low: sampler/cello_spiccato, piano: sampler/steinway_piano, bass: sampler/double_bass_arco}
+  range: {pulse: [52, 71], low: [40, 64], piano: [53, 72]}
+  level: {pulse: -22.5, low: -23, piano: -20.5, drums: -25}
+  soft: .62
+  sections:
+    - name: march
+      bars: 8
+      chords: "Db Eb7 Ab Fm"
+      gold: "4-.5: 1 2 4 5 6 8; 4-.25x2: 3 7"
+      dyn: mp<mf
+      parts:
+        pulse: "CcccCccc"
+        low: "C...c..."
+        bass: "R......."
+      drums: {bd: "X...x...X...x..."}
+    - name: tune
+      bars: 8
+      chords: "Db Eb7 Ab Fm"
+      gold: "4-.5: 1 2 4 5 6; 4-.25x2: 3 7; 2-.5: 4 8"
+      dyn: mf
+      parts:
+        lead: "= r4 ab-4 db f | g2. eb4 | c4. eb8 ab4 c | f2. r4 | f4. eb8 db4 ab- | bb-2 eb4 g | ab2 g4 eb | f2. r4"
+        pulse: "CcccCccc"
+        low: "C.c.C.cc"
+        bass: "R...R.5."
+      drums: {bd: "X.......X.......", snare: "....o.......o.oo", timp: "X..............."}
+    - name: alone
+      bars: 4
+      chords: "Db Eb7 Ab Fm"
+      gold: "4-.5: 1 2 3 4"
+      dyn: p
+      parts: {piano: "1.2.3.4."}
+    - name: again
+      bars: 4
+      chords: "Db Eb7 Ab Fm"
+      gold: "4-.5: 1 2 4; 2-.5: 1 3; 4-.25x2: 3"
+      dyn: mf<f
+      parts:
+        lead: "= db4 f ab2 | g4. f8 eb2 | eb4 ab c+2 | ab2 f"
+        pulse: "CcccCccc"
+        low: "CcccCccc"
+        piano: "C.......C......."
+        bass: "R...R.5."
+      drums: {bd: "X...X...X...X...", snare: "....x.......x.xx", timp: "X...............", cym: "X...............|................|................|................"}
+    - name: end
+      bars: 1
+      chords: "Ab"
+      dyn: mf
+      parts: {lead: "= eb1", pulse: "C...............", low: "C...............", piano: "C...............", bass: "R..............."}
+
+- id: lucky
+  title: Get Lucky
+  by: Daft Punk with Pharrell Williams and Nile Rodgers, 2013
+  shelf: Nineties to now
+  why: A funk guitar that lives on the sixteenths. Bass and clap join, then everyone drops out for an electric piano.
+  where: ghosted sixteenths inside the guitar figure
+  tempo: 116
+  meter: 4/4
+  key: Bm
+  kit: soul
+  inst: {lead: sampler/rhodes_mono, gtr: sampler/emily_clean, keys: sampler/rhodes_stereo, pad: pad/warm, bass: sampler/jazz_bass}
+  range: {gtr: [57, 74], keys: [52, 69]}
+  level: {gtr: -20, keys: -23, lead: -20}
+  soft: .68
+  sections:
+    - name: guitar
+      bars: 4
+      chords: "Bm7 D F#m7 E"
+      gold: "1.75-.25: 1 3 4; 3.5-.25: 1 2 3; 4-.25: 1 2 3 4; 2.75-.25: 2 3"
+      dyn: mp
+      parts:
+        gtr: "s-ss-ss-s-ss-sss"
+      drums: {kick: "X...X...X...X...", hat: "x.o.x.o.x.o.x.o."}
+    - name: groove
+      bars: 8
+      chords: "Bm7 D F#m7 E"
+      gold: "1.75-.25: 1 6; 3.5-.25: 1 2 5 6; 4-.25: 1 2 3 5 6 7; 2.75-.25: 2 4 7; 4-.5: 4 8"
+      dyn: mf
+      parts:
+        lead: "= r4 f#8 a b4 r | a4. f#8 d4 r | r4 e8 a c#+4 a | b4. g#8 e4 r | r4 d+8 b a4 f# | a2 r4 d | r8 c#+ a f# e4 a | g#2 r2"
+        gtr: "s-ss-ss-s-ss-ss-"
+        keys: "C.......--s---s-"
+        pad: "C..............."
+        bass: "R.-R--8.R-5.-.8R"
+      drums: {kick: "X...X...X...X...", snare: "....X.......X...", hat: "xoxoxoxoxoxoxoxo", rim: "......o...o....."}
+    - name: drop
+      bars: 4
+      chords: "Bm7 D F#m7 E"
+      gold: "4-.5: 1 2 3; 2-.25: 2 4; 3-.5: 1 2"
+      dyn: mp
+      parts:
+        lead: "= d+4. b8 f#4 a | f#2. r4 | e4. a8 c#+4 e+ | e+4 b g#2"
+        keys: "C..c..s...c...s."
+        bass: "R.......--5.8..."
+      drums: {rim: "....x.......x...", kick: "X.......x......."}
+    - name: end
+      bars: 1
+      chords: "Bm7"
+      dyn: mp
+      parts: {lead: "= f#1", keys: "C...............", gtr: "s---------------", bass: "R..............."}
+      drums: {kick: "X..............."}
