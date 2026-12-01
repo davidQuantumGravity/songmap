@@ -187,15 +187,15 @@ Golden sevenths appear only when the voices arrive at different times: a natural
 
 ### 2.4 Rules that follow
 1. **A golden chord is defined by its neighbors.** Writing "golden passing chord here" is enough. The engine derives which one from the voice leading (§5.4).
-2. **Placement:** between the two chords, on a weak beat or as a short duration (an eighth to a half note at moderate tempo). At 2/3 position it leans toward the destination, at 1/3 toward the origin.
-3. **Voicing:** keep the smoothest voice leading (the passing chord exists only on that path). Sustain or glide the moving voices so the sub-chromatic motion is audible.
+2. **Placement:** between the two chords, on a syncopated off-beat or weak beat and short (a sixteenth to a quarter note at moderate tempo), right before the second chord, which takes the strong beat. At 2/3 position it leans toward the destination, at 1/3 toward the origin.
+3. **Voicing:** keep the smoothest voice leading (the passing chord exists only on that path). Short comping hits, pulses and arpeggios carry it well; sustain or glide the moving voices when the motion itself is the point.
 4. **Preferred progressions to start with:** I→♭VI→I via Cg; I→IV via vFg; V→I via vCg; G7→Abmaj7 via ^Gg7; Fmaj7→E7 via ^Eg7.
 
 ---
 
 ## 3. Golden colors as destinations (not only passing)
 
-Passing is the main use. The golden major and golden major seventh can also be **held** as colors:
+Passing is the main use, and in Western-led music the author prefers golden chords short (see the composition guide below). When a brief calls for it, the golden major and golden major seventh can also be **held** as colors:
 - **On harmonic timbres:** a held golden chord is suspense, unreality, "the impossible". Use it briefly and resolve (Cg → C, or Cg → Ab).
 - **On golden-spectrum timbres:** a held golden chord is luminous and stable, an "otherworldly consonance". This is the bliss texture's home.
 - **Cmaj7 ↔ Cg7:** bend only the inner voices. A shimmering, breathing seventh (the core sound of the first études).
@@ -306,10 +306,11 @@ b  4 | bell:sustain strings:sustain(dyn=pp) prog=shine -keys | !swell@+2(part=st
 ---
 
 ## 7. Composition guide (first focus: golden major and golden major seventh)
+0. **How much, where, how loud** (author's listening feedback, December 2026): golden chords about 10–25% of the time rather than 30–50%; on syncopated off-beats, as quick pulses, comping or arpeggios; short, seldom on strong beats, right before a Western chord; a bit quieter when in doubt, especially in bright strings. Recipes: [the composing guide](../.claude/skills/songmap-compose/reference/golden.md).
 1. **Start from a Western progression** and insert `~g` / `~g7` passing chords between chords whose voice leading picks one out (§2.2–2.3). Two or three per phrase is plenty.
-2. **Hear the sub-chromatic motion.** Sustain or legato the moving voices (strings, pads, felt piano with pedal). The ear should follow a semitone being divided in three.
+2. **Hear the sub-chromatic motion.** The ear should follow a semitone being divided in three. A quick pulse or an arpeggio shows it; where the glide is the subject, sustain the moving voices softly (pads, felt piano with pedal, low strings).
 3. **Shine moments:** alternate Cmaj7 ↔ Cg7 (inner voices only) over a pedal. Use chain voicing 1 : φ : φ² : φ³ for the luminous, self-similar version.
-4. **Timbre decides rest vs tension.** Golden chords on bells or golden-spectrum pads can be held; on strings or piano they pass.
+4. **Timbre decides rest vs tension.** Golden chords on bells or golden-spectrum pads can be held; on strings or piano they pass, and on bright strings they also need to be quiet.
 5. **Bliss sections:** golden-spectrum pad + chain voicing + exact tuning. Place beats at 4–8 Hz via register, add an optional binaural layer (headphones), slow tempo or no pulse, long reverb.
 6. **Later explorations:** the silver triad, micro-altered fifths and 7ths, golden13 melodies running through the layer seams, and modulation between the three 12-ET layers through golden pivots.
 

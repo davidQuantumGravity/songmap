@@ -107,6 +107,8 @@ Keep generated tones for exact-frequency, beating, roughness, spectrum and synth
 recorded tuning and vibrato are part of the sampled sound. The textbook's complete instrument
 decisions are in `textbook/audio_refresh.json`. Rebalance changed parts from rendered measurements.
 
+**Golden chords in musical examples** (the dry definition stays plain and may hold them): about 10–25% of the time, short, on syncopated off-beats or in pulses, comping and arpeggios, right before a Western chord, and a bit quieter than their neighbours, above all in strings. See `.claude/skills/songmap-compose/reference/golden.md`. Examples about golden homes are exempt.
+
 Always `master: clean`. For dry demonstrations omit sends; for musical examples a hall send of 0.2–0.4 is fine.
 
 **Worked examples:** `examples/golden/etude1_passing_light.songmap.yaml`; generated examples in `examples/golden/suite/*.songmap.yaml`. Validate with `--test-audio`.

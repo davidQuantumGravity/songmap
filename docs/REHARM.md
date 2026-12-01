@@ -15,6 +15,17 @@ one or two golden moments of each four-bar phrase; the melody is never altered) 
 melody note may bend by a sixth-step or two onto a golden chord tone). Only the harmony changes, so what you hear change is
 the gold. The comments at the top of the score list every golden moment.
 
+## What to aim for, and what the tool does today
+
+The user prefers golden chords about 10–25% of the time, on syncopated off-beats or in quick pulses, comping and arpeggios,
+short, right before a Western chord, and a bit quieter than the chords around them ([the composing guide](../.claude/skills/songmap-compose/reference/golden.md)).
+
+The tool does not follow all of that yet. Measured on the fifteen tunes: `touched` uses 3–21% (14% on average), which suits;
+`steeped` uses 8–41% (32%), which is too much for most. Golden chords mostly start on a beat (23 of 180 off the beat in
+`touched`, 62 of 417 in `steeped`), last 0.8 s in the middle case, and are held at the level of the other chords. So start from
+`touched`, then edit the score: shorten the golden chords, move them to off-beats, put them in a comping or arpeggio figure,
+and ghost them.
+
 ## How a golden chord is chosen
 
 1. **Proposals.** For each change X → Y, the passing engine (`theory/passing.py`) gives the golden chords on the path between

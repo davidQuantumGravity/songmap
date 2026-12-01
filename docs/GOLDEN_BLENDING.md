@@ -751,6 +751,10 @@ golden triad. [Exhaustive.] A hybrid scale is necessarily irregular: hybrids are
 
 ## 9. Golden modal mixture by projection (colour chords)
 
+> **In practice** (author's listening feedback, December 2026): the definition allows strong beats and held chords, but in
+> Western-led music prefer π(X) short, off the beat and quiet, just before the next Western chord, with golden chords about
+> 10–25% of the time in all. See [the composing guide](../.claude/skills/songmap-compose/reference/golden.md).
+
 **Definition.** In a Western key, replace a diatonic triad X by its projection π(X) as a colour chord, on a strong beat
 or held, rather than as a passing chord. It is the golden analogue of borrowing iv or ♭VI: the chord keeps one note of X
 and bends the other two by a sixth-step each (§6.1).

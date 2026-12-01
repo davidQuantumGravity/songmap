@@ -19,6 +19,8 @@ Its catalog, [catalog.txt](.claude/skills/songmap-compose/catalog.txt), lists ev
 5. `songmap listen FILE`: the automated ear. Fix the clashes, crowding and repetition it reports.
 6. `songmap render FILE -o songs/<collection>/renders/<name>`, then read `review.json` and `qa.json`, look at `qa.png`, and revise by replacing section lines.
 
+**Golden chords.** In Western-led music keep them to about 10–25% of the time: short, a bit quieter than their neighbours, on syncopated off-beats or in quick pulses, comping and arpeggios, right before a Western chord. Use strong beats less often, and keep strings on them soft. Read [golden.md](.claude/skills/songmap-compose/reference/golden.md) first.
+
 Express music as song-map text. Don't change engine code to get a musical result.
 
 ## Working on the engine

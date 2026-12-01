@@ -9,7 +9,7 @@ You write **musical decisions as text**, in a `.sm` song map. The engine does th
 
 Good scores come from **composing first and typing second**. Every composition or musical revision requires deliberate musical decisions, **one instrument at a time: notes first, expression second, then review in the ensemble** (§2.1). Follow the method in §2, make it alive with §3, balance it with §4, and use the references for depth:
 
-For this user's melody revisions, golden compositions, motif auditions and listening presentations, read [listening-feedback.md](reference/listening-feedback.md). Preserve praised bass/harmony/comping, write a memorable line with breathing space, and keep unfamiliar pitches supported by calmer timbres and measured lead levels. Scale membership and technical QA do not establish that a melody sounds good. A/B auditioning is useful when it resolves a real melodic choice, not a required gate for every task.
+For this user's melody revisions, golden compositions, motif auditions and listening presentations, read [listening-feedback.md](reference/listening-feedback.md). In Western-led music keep golden chords to about 10–25% of the time: short, quiet, on syncopated off-beats or in pulses, comping and arpeggios, right before a Western chord ([golden.md](reference/golden.md)). Preserve praised bass/harmony/comping, write a memorable line with breathing space, and keep unfamiliar pitches supported by calmer timbres and measured lead levels. Scale membership and technical QA do not establish that a melody sounds good. A/B auditioning is useful when it resolves a real melodic choice, not a required gate for every task.
 
 | Read | When |
 |---|---|
@@ -18,7 +18,7 @@ For this user's melody revisions, golden compositions, motif auditions and liste
 | [reference/melody.md](reference/melody.md) | writing motifs and phrases, bar math, scale degrees in major and minor, developing a theme |
 | [reference/rhythm.md](reference/rhythm.md) | grooves, swing, ghost notes, fills, builds, bass lines, arpeggios |
 | [reference/instruments.md](reference/instruments.md) | each instrument's sound and settings, ambience and sound-design moves, arrangement |
-| [reference/golden.md](reference/golden.md) | golden harmony in 36-ET inside a Western song: spelling, five techniques, rules that keep it tasteful, the rub check |
+| [reference/golden.md](reference/golden.md) | golden harmony in 36-ET inside a Western song: how much, where and how loud, spelling, five techniques, rules that keep it tasteful, the rub check |
 | [reference/listening-feedback.md](reference/listening-feedback.md) | feedback-driven melody and balance, golden suspensions/ninths, motif A/B tests, chord-following binaural layers and compact synchronized presentation |
 | [composition contexts](../../../docs/composition/README.md) | recurring units, through-composed passages, mixed layers, transitions and concise node briefs; use current `.sm` grammar, with future editor behavior clearly marked in the linked design |
 | [examples/](examples/) | three complete, rendered and balanced scores to imitate (§8) |

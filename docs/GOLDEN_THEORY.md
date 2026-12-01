@@ -349,6 +349,7 @@ Voice lines for each are in [GOLDEN_PROGRESSIONS.md](GOLDEN_PROGRESSIONS.md) und
 ### 4.4 Composition workflow
 1. Write a Western progression, or pick one from the dictionary.
 2. Insert golden passing chords where §2.4 or §2.6 guarantees them, using `~g` placeholders in SongMap ([GOLDEN_HARMONY.md §5.4](GOLDEN_HARMONY.md)).
+   Keep them to about 10–25% of the time, short, syncopated, a bit quieter than their neighbours, and right before a Western chord (author's listening feedback, December 2026; [the composing guide](../.claude/skills/songmap-compose/reference/golden.md)).
 3. Choose the world per section by timbre: harmonic for rational home, golden spectrum for golden home.
 4. For bliss sections, use §4.3 with chain voicing and the beat recipes. Avoid strict rational pulse.
 5. Verify with the analysis tools: tension curve, beat spectrum, roughness.

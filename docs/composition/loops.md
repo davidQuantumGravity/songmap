@@ -19,7 +19,8 @@ properties, or author a separate occurrence. Keep phrase rests and release space
 - Treat a kit as one playable musician. During a fill, remove impossible simultaneous
   hits and preserve the bass relationship. More cymbals are not an automatic climax.
 - On later returns, develop the arrangement around a liked motif before replacing
-  it. Keep unfamiliar golden pitches supported by calm timbre and restrained level.
+  it. Keep unfamiliar golden pitches supported by calm timbre and restrained level,
+  and golden chords to about 10-25% of the loop: short, off the beat, before a Western chord.
 
 Current `.sm` tools: named lane maps, named motifs, section maps, `with`, `xN`,
 nested `for`, `if cycle == ...`, `every 4 bars` and `bar -1`. Definitions copy values

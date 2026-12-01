@@ -10,6 +10,17 @@ The user later approved the golden cathedral piece, `songs/golden_cathedral/as_a
 
 Intricacy should come from developed phrases, counterpoint, replies, voice leading and changes of texture. Keep a recognizable idea through those changes. More notes, more modes and a different patch on the same loop do not establish development.
 
+## Golden chords: short, syncopated, quiet, before a Western chord
+
+December 2026, after the user compared original and golden versions of 48 progressions and 15 tunes. Full guidance, recipes and a way to measure it: [golden.md](golden.md).
+
+- The user loves golden chords about 10–25% of the time, rather than 30–50%.
+- They like them on syncopated off-beats, in quick pulses, comping patterns or arpeggios.
+- Don't stay on a golden chord long, and don't put it on a strong beat as often. Play it right before going into a Western chord.
+- Golden chords in shrill strings are a bit jarring when too loud. When in doubt, play golden chords a bit quieter, so that they are subtle.
+
+These are preferences for Western-led music, not bans: a brief for a golden home, a set blend or a held golden color still comes first.
+
 ## Write a melody with an audible hierarchy
 
 - Establish a small set of anchor tones and a memorable rhythmic/intervallic cell. Let repeated notes and altered answers make the line recognizable before adding more of the scale.
@@ -31,7 +42,7 @@ For sevenths and ninths, voice the close relationships across registers and choo
 
 Plan modulation around retained notes, a pivot gesture or an audible melodic transformation. Rewrite absolute chords and letter notes when moving a degree-based theme to a new key. A mode change should have a musical role beyond demonstrating its pitch list.
 
-If a blend percentage is requested, audit harmonic duration and state the basis, including how an unscored decay is treated. The adagio's 75% Western / 25% golden split was one brief, not a general default. Entirely golden pieces and other blends remain valid.
+If a blend percentage is requested, audit harmonic duration and state the basis, including how an unscored decay is treated. The adagio's 75% Western / 25% golden split was one brief. Without a requested blend, keep Western-led music at about 10–25% golden. Entirely golden pieces and other blends remain valid when asked for.
 
 ## Calmer timbres and ensemble balance
 

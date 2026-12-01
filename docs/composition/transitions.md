@@ -15,6 +15,8 @@ For a key change, verify the destination is established and preserve 36-ET when
 golden writing is requested.
 
 For a drum fill, author the whole kit's last bar and following downbeat together.
+To lead into a Western chord with gold, use a short, quiet golden chord on the off-beat
+just before it (a comping hit, pulse or arpeggio), and give the arrival the strong beat.
 For a golden suspension, decide which voice holds, where it resolves and what
 supports it. For a continuous passage, an internal arrival may need only a changed
 register, silence or shared-tone handoff rather than an inserted section.
