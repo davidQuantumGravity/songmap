@@ -295,7 +295,7 @@ why: Seven roots fall by fifths through the whole key, major melting into minor:
 minor: yes
 chords: Dm7 G7 Cmaj7 Fmaj7 Bm7b5 E7 Am7 Am7
 end: Am7
-a: c+2 a4 | f4 a r | b4. g8 e4 | g2 r4 | a4. g8 f4 | a2 r4 | a4 c+ b | a2 r4
+a: c+2 a4 | f4 a r | b4. g8 e4 | g2 r4 | a4. b8 f4 | g#2 r4 | a4 c+ b | a2 r4
 b: f4 a e+ | d+2 r4 | g4. b8 g4 | e2 r4 | d+4 b f | g#2 b4 | c+4 a e | a2 r4
 tune: a b a
 last: a2.
