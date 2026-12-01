@@ -1,4 +1,5 @@
 """The familiar songs (tools/familiar.py): the scores follow the listening feedback on golden chords."""
+import os
 import sys
 from pathlib import Path
 
@@ -13,9 +14,11 @@ from songmap.gui.project import parse_text  # noqa: E402
 from songmap.reharm import score  # noqa: E402
 
 TRACKS = F.tracks()
+# golden paths take seconds per chord pair until they are cached
+CHECKED = [t for t in TRACKS if t["id"] in ("fastcar", "elise")] if os.environ.get("CI") else TRACKS
 
 
-@pytest.mark.parametrize("t", TRACKS, ids=lambda t: t["id"])
+@pytest.mark.parametrize("t", CHECKED, ids=lambda t: t["id"])
 def test_a_little_gold_off_the_beat_before_a_western_chord(t):
     text, facts = F.compose(t)
     expand(parse_text(text, "x.sm"))

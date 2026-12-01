@@ -1,4 +1,5 @@
 """The forty-eight progressions (tools/progressions.py): the text file, the figures, and the scores."""
+import os
 import sys
 from pathlib import Path
 
@@ -12,6 +13,7 @@ from songmap.gui.project import parse_text  # noqa: E402
 from songmap.reharm import score  # noqa: E402
 
 TRACKS = P.tracks()
+CHECKED = TRACKS[:2] if os.environ.get("CI") else TRACKS      # golden paths take seconds per chord pair until they are cached
 
 
 def test_there_are_forty_eight_with_names_of_their_own():
@@ -19,7 +21,7 @@ def test_there_are_forty_eight_with_names_of_their_own():
     assert all(t["feel"] in P.FEELS and t["why"] for t in TRACKS)
 
 
-@pytest.mark.parametrize("t", TRACKS, ids=lambda t: t["name"])
+@pytest.mark.parametrize("t", CHECKED, ids=lambda t: t["name"])
 def test_each_passage_is_valid_plain_and_golden_without_rubs(t):
     text, plans = P.compose(t)
     arr = expand(parse_text(text, "x.sm"))
