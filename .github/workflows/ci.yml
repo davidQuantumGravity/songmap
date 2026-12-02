@@ -17,7 +17,7 @@ jobs:
   python:
     name: Python ${{ matrix.python }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35                 # the portable suite took 19 minutes in December 2026
     strategy:
       fail-fast: false
       matrix:
